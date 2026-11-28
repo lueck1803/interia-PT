@@ -306,7 +306,7 @@
 	- [ ] zusammen legen
 
 
-- [x] Zähne putzen
+- [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
 - [ ] Carnivoren gießen 
 - [x] wo sind meine grünen Handschuhe?
 	- bei der Gefriertruhe 
