@@ -308,9 +308,10 @@
 
 - [ ] Zähne putzen
 - [ ] Bettwäsche wechseln
-- [ ] Elias antworten
+- [x] Elias antworten
 - [ ] Tastatur wischen 
-- [ ] gitarre
+- [ ] Gitarre wischen 
+- [ ] black waltz üben
 - [x] Nudeln kochen 
 - [ ] Tisch wischen
 - [ ] staub saugen
