@@ -319,14 +319,14 @@
 - [ ] welches Thema nach dem Mathe-Wettbewerb?
 - [ ] Bettwäsche wechseln
 - [x] Elias antworten
-- [ ] Tastatur wischen 
-- [ ] Gitarre wischen 
+- [x] Tastatur wischen 
+- [x] Gitarre wischen 
 - [ ] black waltz üben
 - [x] Nudeln kochen 
 - [ ] Tisch wischen
 - [ ] staub saugen
 - [ ] Küche Arbeitsflächen wischen
-- [ ] spazieren
+- [x] spazieren
 - [x] Zitronen rein
 - [ ] 30°C Wäsche mit Decken 
 	- [x] anstellen 
@@ -336,9 +336,9 @@
 - [ ] wie zeige ich elektrische feldlinien in einem Versuch
 - [ ] Nachschreibetermin Mail lesen
 - [ ] Änderungen im Prüfungsplan anschauen
-- [ ] Glasmüll weg
+- [x] Glasmüll weg
 - [x] Fingernägel schneiden
-	- [ ] ⤷ weg tun
+	- [x] ⤷ weg tun
 - [ ] mein Unterrichteinträge
 - [ ] Küche aufräumen 
 - [x] spülmaschine ausräumen 
