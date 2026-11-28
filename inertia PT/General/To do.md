@@ -315,14 +315,13 @@
 - [ ] Küche Wasserhahn 
 - [ ] Duschen+ rasieren 
 - [ ] Fußabtreter vor der Tür
-- [ ] Handschuh Linker Daumen flicken 
+- [x] Handschuh Linker Daumen flicken 
 - [ ] welches Thema nach dem Mathe-Wettbewerb?
 - [ ] Bettwäsche wechseln
 - [x] Elias antworten
 - [x] Tastatur wischen 
-- [x] Gitarre wischen 
 - [ ] black waltz üben
-- [x] Nudeln kochen 
+- [ ] Nudeln in den Kühlschrank 
 - [ ] Tisch wischen
 - [ ] staub saugen
 - [ ] Küche Arbeitsflächen wischen
