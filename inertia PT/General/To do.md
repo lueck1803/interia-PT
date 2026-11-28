@@ -306,7 +306,7 @@
 	- [ ] zusammen legen
 
 
-- [ ] Zähne putzen
+- [x] Zähne putzen
 - [ ] Bettwäsche wechseln
 - [x] Elias antworten
 - [ ] Tastatur wischen 
