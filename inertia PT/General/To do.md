@@ -308,6 +308,7 @@
 
 - [x] Zähne putzen
 - [ ] Carnivoren gießen 
+- [ ] Handschuh Link l
 - [ ] Bettwäsche wechseln
 - [x] Elias antworten
 - [ ] Tastatur wischen 
