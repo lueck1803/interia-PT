@@ -307,26 +307,23 @@
 
 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
+- [ ] Tintenroller aus experimentiertüte
 - [ ] Carnivoren gießen 
 - [x] wo sind meine grünen Handschuhe?
 	- bei der Gefriertruhe 
-- [x] Erklärungen zu den Themen in die 8d Gruppe schicken 
 - [ ] Dusche weiter schrubben 
 - [ ] Küche Wasserhahn 
 - [ ] Duschen+ rasieren 
 - [ ] Fußabtreter vor der Tür
-- [x] Handschuh Linker Daumen flicken 
 - [ ] welches Thema nach dem Mathe-Wettbewerb?
 - [ ] Bettwäsche wechseln
-- [x] Elias antworten
-- [x] Tastatur wischen 
 - [ ] black waltz üben
 - [ ] Nudeln in den Kühlschrank 
 - [ ] Tisch wischen
 - [ ] staub saugen
 - [ ] Küche Arbeitsflächen wischen
-- [x] spazieren
-- [x] Zitronen rein
+- [ ] spazieren
+- [ ] Zitronen richtigen Platz 
 - [ ] 30°C Wäsche mit Decken 
 	- [x] anstellen 
 	- [x] schleudern 
@@ -335,28 +332,17 @@
 - [ ] wie zeige ich elektrische feldlinien in einem Versuch
 - [ ] Nachschreibetermin Mail lesen
 - [ ] Änderungen im Prüfungsplan anschauen
-- [x] Glasmüll weg
-- [x] Fingernägel schneiden
-	- [x] ⤷ weg tun
 - [ ] mein Unterrichteinträge
 - [ ] Küche aufräumen 
-- [x] spülmaschine ausräumen 
-- [x] Essen
 - [ ] Icon in xournal++ hinzufügen
-- [x] 8d schul.cloud Gruppe erstellen 
-- [ ] flex weg
+- [x] flex weg
 - [ ] versuch mit glasstab und Lineal durchführen 
 - [ ] Einkaufswagen weg
 - [ ] Bestimmungen Spickzettel/Zusammenfassung für 10er und 8er in Physik machen 
 - [ ] Briefkasten 
-- [x] Zeichengeräte im Raum der 5a
-	- [x] im mathefundus holen
 - [ ] Oxana Antworten 
 - [ ] doch noch ein hdmi Kabel bestellen 
 - [ ] staubsaugen 
-- [ ] Amazon 
-	- [ ] usb Kabel bestellen vielleicht auch ein Ladegerät 
-	- [ ] Selfie Stick Kaufen 
 - [ ] gelbe Paprika verarbeiten 
 - [ ] Krafttraining 
 - [ ] Yoga 
@@ -368,11 +354,9 @@
 - [ ] Video mit zwei Luftballons 
 - [ ] und Bestimmungen für Spickzettel 
 - [ ] Luftballons verbunden über Strohhalm klappt. Besser abdichten und roten Luftballon besser aufblasen 
-- [x] Glasrohr sägen
 - [ ] Bandstruktur in nicht Leitern 
 - [ ] valenzband Leitungsband
 - [ ] Eimer für 8a
-- [x] schraube oder draht für den Zirkel der 8a
 - [ ] <font color="#e36c09">Mein Unterrichteinträge</font>
 - [ ] Fotos von tafel physik
 - [ ] AOK 
@@ -381,16 +365,6 @@
 	- sehr toll 😭
 	- so ein wunderbar tolles Heizkissen 
 - [ ] 1. Neues Arbeitsblatt für Physik 10
-- [ ] Versuche mit Materialien testen
-	- [ ] Bas lineal
-	- [ ] Glasstab 
-	- [ ] Tintenroller Hülle 
-- [ ] 30° Wäsche mit Decken
-	- [x] anstellen 
-	- [x] schleudern 
-	- [x] aufhängen 
-	- [ ] zusammen legen
-
 
 - [ ] wie wähle ich am mac Vorschläge im terminal aus
 	- [ ] Mit "⌃ + ⇥"  
@@ -501,9 +475,9 @@
 	- [ ] Hilfe im Unterricht bei Mathe
 	- [ ] Hilfe um Anas, Anuar, Imad, yahya und auch Trae
 	- [ ] ⤷ mündlich von 3 auf 1 noch in diesem halbjahr %% fold %%
-
+ %% fold %%
 - [ ] AOK  %% fold %%
-
+ %% fold %%
 - [ ] Ceranfeld putzen  %% fold %%
 - [ ] Experimente einscannen  %% fold %%
 - [ ] Physik Experiment Beutel sortieren  %% fold %%
