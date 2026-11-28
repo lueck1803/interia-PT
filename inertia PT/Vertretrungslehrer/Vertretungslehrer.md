@@ -1675,7 +1675,7 @@ Uhrzeit 14:00 -16:35Uhr
 #### Pilotprojekt, Offenes Arbeiten im Fach Chemie (Hr Münz + Hr Türk)
 - Herr Münz und Herr Türk stellen mit den Schülern
 	- Alexia, Una und Marisa
-	- Das Pilotprojekt: Sebstreguliertes Lernen in Chemie
+	- Das Pilotprojekt: Selbstreguliertes Lernen in Chemie
 - Parallelunterricht: Mo 8c und 8d
 	- Experimente immer im Chemieraum
 	- Mitnutzung des Bioraums
