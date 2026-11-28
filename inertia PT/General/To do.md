@@ -307,6 +307,7 @@
 
 
 - [x] Zähne putzen
+- [ ] Carnivoren gießen 
 - [ ] Bettwäsche wechseln
 - [x] Elias antworten
 - [ ] Tastatur wischen 
