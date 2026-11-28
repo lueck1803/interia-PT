@@ -309,6 +309,7 @@
 - [x] Zähne putzen
 - [ ] Carnivoren gießen 
 - [ ] Handschuh Linker Daumen flicken 
+- [ ] welches Thema nach dem Mathe-Wettbewerb?
 - [ ] Bettwäsche wechseln
 - [x] Elias antworten
 - [ ] Tastatur wischen 
