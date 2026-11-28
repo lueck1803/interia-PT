@@ -310,6 +310,8 @@
 - [ ] Carnivoren gießen 
 - [ ] wo sind meine grünen Handschuhe?
 - [ ] Erklärungen zu den Themen in die 8d Gruppe schicken 
+- [ ] Dusche weiter schrubben 
+- [ ] Küche Wasserhahn 
 - [ ] Fußabtreter vor der Tür
 - [ ] Handschuh Linker Daumen flicken 
 - [ ] welches Thema nach dem Mathe-Wettbewerb?
