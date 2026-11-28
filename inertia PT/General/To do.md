@@ -309,6 +309,7 @@
 - [x] Zähne putzen
 - [ ] Carnivoren gießen 
 - [ ] wo sind meine grünen Handschuhe?
+- [ ] Erklärungen zu den Themen in die 8d Gruppe schicken 
 - [ ] Fußabtreter vor der Tür
 - [ ] Handschuh Linker Daumen flicken 
 - [ ] welches Thema nach dem Mathe-Wettbewerb?
