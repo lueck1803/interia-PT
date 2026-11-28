@@ -507,7 +507,7 @@ in den anderen Fällen bleibt der Artikel erhalten
 		- Verben: 103
 			- Zeitformen: 107
 				- Präsenz: 107
-				- Präteritum: 109
+				- Präteritum: 109 %% fold %%
 				- Perfekt: 110
 				- Plusquamperfekt: 112
 				- Futur 1 und 2: 113
