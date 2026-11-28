@@ -308,7 +308,8 @@
 
 - [x] Zähne putzen
 - [ ] Carnivoren gießen 
-- [ ] wo sind meine gr>nen Handschuhe?
+- [ ] wo sind meine grünen Handschuhe?
+- [ ] Fußabtreter vor der Tür
 - [ ] Handschuh Linker Daumen flicken 
 - [ ] welches Thema nach dem Mathe-Wettbewerb?
 - [ ] Bettwäsche wechseln
