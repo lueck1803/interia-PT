@@ -308,7 +308,7 @@
 
 - [ ] Zähne putzen
 - [ ] Bettwäsche wechseln
-- [ ] Nudeln kochen 
+- [x] Nudeln kochen 
 - [ ] Tisch wischen
 - [ ] staub saugen
 - [ ] Küche Arbeitsflächen wischen
