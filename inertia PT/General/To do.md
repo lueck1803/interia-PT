@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
+- [ ] Eltern Bild von der heuzde
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
 - [ ] Tintenroller aus experimentiertüte
 - [ ] Carnivoren gießen 
