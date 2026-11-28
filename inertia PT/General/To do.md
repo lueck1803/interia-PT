@@ -331,7 +331,7 @@
 	- [ ] ⤷ weg tun
 - [ ] mein Unterrichteinträge
 - [ ] Küche aufräumen 
-- [ ] spülmaschine ausräumen 
+- [x] spülmaschine ausräumen 
 - [x] Essen
 - [ ] Icon in xournal++ hinzufügen
 - [x] 8d schul.cloud Gruppe erstellen 
