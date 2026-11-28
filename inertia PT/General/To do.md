@@ -309,6 +309,8 @@
 - [ ] Zähne putzen
 - [ ] Bettwäsche wechseln
 - [ ] Elias antworten
+- [ ] Tastatur wischen 
+- [ ] gitarre
 - [x] Nudeln kochen 
 - [ ] Tisch wischen
 - [ ] staub saugen
