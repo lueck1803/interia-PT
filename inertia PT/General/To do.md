@@ -309,6 +309,7 @@
 - [x] Zähne putzen
 - [ ] Carnivoren gießen 
 - [ ] wo sind meine grünen Handschuhe?
+	- [ ] bei der Gefriertruhe 
 - [ ] Erklärungen zu den Themen in die 8d Gruppe schicken 
 - [ ] Dusche weiter schrubben 
 - [ ] Küche Wasserhahn 
