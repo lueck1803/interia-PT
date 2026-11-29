@@ -1705,7 +1705,7 @@ Uhrzeit 14:00 -16:35Uhr
 		- nicht so viel Druck
 - Frage von herr Siede
 	- "Entlastung für lehrer?"
-	- Herr türk war länger nicht da. Es war so möglich, auch zusammen mit einer Vertretungslehrkraft den Unterricht aufrecht zu erhalten
+	- Herr türk war länger nicht da. Es war so möglich, auch zusammen mit einer Vertretungslehrkraft für zwei Klassen ohne Abstriche den Unterricht aufrecht zu erhalten
 	- Team teachting
 	- Herr Siede: 
 		- hat es hospitiert 3/4h
