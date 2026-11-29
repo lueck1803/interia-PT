@@ -1732,7 +1732,7 @@ Uhrzeit 14:00 -16:35Uhr
 		- kein Druck 
 		- einzelne Themen nochmal vorstellen
 - Frage von Anette:
-	- kommen die lieber zum Arbeiten?
+	- „Kommen die Schüler lieber zum Arbeiten?“
 	- machen die auch ihre Arbeit?
 	- Türk: sehen wir dann wenn wir das ganze evaluieren
 #### Mitteilugn der Schulleitung
