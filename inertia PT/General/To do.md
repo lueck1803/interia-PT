@@ -316,7 +316,7 @@
 - [ ] Duschen+ rasieren 
 - [ ] Fußabtreter vor der Tür
 - [ ] welches Thema nach dem Mathe-Wettbewerb?
-- [ ] Bettwäsche wechseln
+- [x] Bettwäsche wechseln
 - [ ] black waltz üben
 - [x] Nudeln in den Kühlschrank 
 - [ ] Tisch wischen
@@ -324,11 +324,6 @@
 - [ ] Küche Arbeitsflächen wischen
 - [ ] spazieren
 - [ ] Zitronen richtigen Platz 
-- [ ] 30°C Wäsche mit Decken 
-	- [x] anstellen 
-	- [x] schleudern 
-	- [x] aufhängen 
-	- [ ] zusammen legen
 - [ ] wie zeige ich elektrische feldlinien in einem Versuch
 - [ ] Nachschreibetermin Mail lesen
 - [ ] Änderungen im Prüfungsplan anschauen
@@ -337,11 +332,9 @@
 - [ ] Icon in xournal++ hinzufügen
 - [x] flex weg
 - [ ] versuch mit glasstab und Lineal durchführen 
-- [ ] Einkaufswagen weg
 - [ ] Bestimmungen Spickzettel/Zusammenfassung für 10er und 8er in Physik machen 
 - [ ] Briefkasten 
 - [ ] Oxana Antworten 
-- [ ] doch noch ein hdmi Kabel bestellen 
 - [ ] staubsaugen 
 - [ ] gelbe Paprika verarbeiten 
 - [ ] Krafttraining 
@@ -356,7 +349,7 @@
 - [ ] Luftballons verbunden über Strohhalm klappt. Besser abdichten und roten Luftballon besser aufblasen 
 - [ ] Bandstruktur in nicht Leitern 
 - [ ] valenzband Leitungsband
-- [ ] Eimer für 8a
+- [x] Eimer für 8a
 - [ ] <font color="#e36c09">Mein Unterrichteinträge</font>
 - [ ] Fotos von tafel physik
 - [ ] AOK 
@@ -471,7 +464,7 @@
 
 - Saif anschreiben wegen Tutorenrolle
 	- [ ] Hausaufgabe: Mathewettbewerb B2025 und B2024 rechnen
-	- [ ] soll mir Seine lösungen zeigen -> sauber aufschreiben
+	- [ ] soll mir Seine lösungen zeigen -> sauber aufschreiben %% fold %%
 	- [ ] Hilfe im Unterricht bei Mathe
 	- [ ] Hilfe um Anas, Anuar, Imad, yahya und auch Trae
 	- [ ] ⤷ mündlich von 3 auf 1 noch in diesem halbjahr %% fold %%
