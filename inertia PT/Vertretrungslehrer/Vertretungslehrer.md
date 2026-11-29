@@ -1753,7 +1753,7 @@ Uhrzeit 14:00 -16:35Uhr
 - Quellen (für die gesamte Präsentation)
 
 ###### schriftliche prüfungen
-- von bis im interimsgebäude statt
+- 10. Mai bis 14. Mai 2027 im interimsgebäude statt
 - hängt nächste Woche mo/di aus
 - zeitplan wird per mail herumgeschickt
 	- mit den verschiedenen Diensten
