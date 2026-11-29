@@ -1691,8 +1691,8 @@ Uhrzeit 14:00 -16:35Uhr
 		- 3 Teste und keine "richtige Arbeit"
 		- Test wiederholen wenn weniger als 12 punkte
 		- mehr chance ne gute note zu bekommen
-		- die möglichkeit 
-		- schreiben test getrennt, geschlossene Tür, in einem Raum mit Herrn Türk und anderem Raum Herr Münz
+		- die möglichkeit ?
+		- die beiden Klassen schreiben test getrennt, geschlossene Tür, in einem Raum mit Herrn Türk und anderem Raum Herr Münz
 		- Test bestanden?
 			- Falls nein, dann in anderem Raum nachschreiben
 			- möglichst individuell und flexibel halten
