@@ -335,7 +335,7 @@
 - [ ] Bestimmungen Spickzettel/Zusammenfassung für 10er und 8er in Physik machen 
 - [ ] Briefkasten 
 - [ ] Oxana Antworten 
-- [ ] staubsaugen 
+- [ ] staubsaugen k
 - [ ] gelbe Paprika verarbeiten 
 - [ ] Krafttraining 
 - [ ] Yoga 
