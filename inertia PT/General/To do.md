@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [x] Eltern Bild von der Heizdecke schicken 
+- [ ] Spülmaschine ausräumen 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
 - [ ] Tintenroller aus experimentiertüte
 - [ ] Carnivoren gießen 
