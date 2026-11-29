@@ -1735,7 +1735,7 @@ Uhrzeit 14:00 -16:35Uhr
 	- „Kommen die Schüler lieber zum Arbeiten?“
 	- machen die auch ihre Arbeit?
 	- Türk: sehen wir dann wenn wir das ganze evaluieren
-#### Mitteilugn der Schulleitung
+#### Mitteilung der Schulleitung
 ##### einicke
 ###### zu den portfolios (abgabe Mittwoch)
 - es reicht bis Mittwoch wenn eines von beidem da ist.
@@ -1758,7 +1758,7 @@ Uhrzeit 14:00 -16:35Uhr
 - zeitplan wird per mail herumgeschickt
 	- mit den verschiedenen Diensten
 
-##### hisch
+##### hirsch
 - hj zeugnisse
 - noten direkt eintragen über losd - direkt über Schul-id
 - altes verfahren über ENC wird auf dauer abgeschafft
