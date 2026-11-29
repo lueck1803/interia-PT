@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Eltern Bild von der Heizdecke schicken 
+- [x] Eltern Bild von der Heizdecke schicken 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
 - [ ] Tintenroller aus experimentiertüte
 - [ ] Carnivoren gießen 
@@ -318,7 +318,7 @@
 - [ ] welches Thema nach dem Mathe-Wettbewerb?
 - [ ] Bettwäsche wechseln
 - [ ] black waltz üben
-- [ ] Nudeln in den Kühlschrank 
+- [x] Nudeln in den Kühlschrank 
 - [ ] Tisch wischen
 - [ ] staub saugen
 - [ ] Küche Arbeitsflächen wischen
