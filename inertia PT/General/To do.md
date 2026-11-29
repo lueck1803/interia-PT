@@ -335,7 +335,7 @@
 - [ ] Bestimmungen Spickzettel/Zusammenfassung für 10er und 8er in Physik machen 
 - [ ] Briefkasten 
 - [ ] Oxana Antworten 
-- [ ] staubsaugen k
+- [ ] staubsaugen 
 - [ ] gelbe Paprika verarbeiten 
 - [ ] Krafttraining 
 - [ ] Yoga 
@@ -495,7 +495,7 @@
 	- Handy-Problematik %% fold %%
 - [ ] Entwicklungsgespräche Mittwoch eintragen die mir Nicole genannt hat  %% fold %%
  %% fold %%
-- [x] Email von HNO lesen  %% fold %%
+- [x] Email von HNO lesen
 	- [ ] Mo. 30.11.2026  um 15:00 
 
 - [ ] Situation in 8c beruht auf Gegenseitigkeit, sind in der Pause befreundet. Nutzen das als Spiel um Unterrichtszeit zu schinden
