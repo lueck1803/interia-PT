@@ -1687,7 +1687,7 @@ Uhrzeit 14:00 -16:35Uhr
 - Meinung der schüler
 	- Una: 
 		- Freunde auch aus anderen Klassen mit denen man sich besser versteht
-		- durch 2 
+		- durch 2 betreuende Lehrer, mehr Möglichkeiten, um um Unterstützung und Erklärungen zu bitten 
 		- 3 Teste und keine "richtige Arbeit"
 		- Test wiederholen wenn weniger als 12 punkte
 		- mehr chance ne gute note zu bekommen
