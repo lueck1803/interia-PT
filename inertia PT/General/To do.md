@@ -306,7 +306,10 @@
 	- [ ] zusammen legen
 
 
-
+- [x] M8b aktuell 
+- [x] P8b aktuell 
+- [ ] P10a
+- [ ] 
 - [ ] Briefkasten 
 - [ ] anna wegen dem Link fragen
 - [ ] Toilette putzen 
@@ -369,7 +372,7 @@
 	- [x] AOK ident verfahren einrichten
 	- [x] Geld überweisen
 	- [ ] "Wie war ihr Krankenhausaufenthalt?" an der Befragung teilnehmen
-	- [ ] abheften
+	- [x] abheften
 - [ ] in das curriculum für mathe 5te klasse schauen
 - [ ] Portemonnaie nähen
 - [ ] Zeug so packen dass ich von der Schule direkt zum Nordbahnhof fahren kann. 13:15
