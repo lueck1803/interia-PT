@@ -359,8 +359,11 @@
 - [ ] Ohrenstöpsel desinfizieren 
 - [ ] Kopfhörer desinfizieren 
 - [ ] AOK 
-	- [ ] Brief
-	- [ ] nachrichten in AOK App lesen
+	- [x] Brief
+	- [x] nachrichten in AOK App lesen
+	- [x] AOK ident verfahren einrichten
+	- [ ] Geld überweisen
+	- [ ] "Wie war ihr Krankenhausaufenthalt?" an der Befragung teilnehmen
 - [ ] in das curriculum für mathe 5te klasse schauen
 - [x] HNO Termin eintragen 
 - [ ] Zähne putzen 
