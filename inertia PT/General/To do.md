@@ -312,8 +312,10 @@
 - [ ] Toilette putzen 
 - [ ] AOK anrufen, wegen Pflichtversicherung herausgefallen
 - [ ] bei Frau Brückmann wegen Versicherung nachhaken 
-- [ ] Konto checken
+- [x] Konto checken
 	- [ ] Geld von dataprotect?
+		- [ ] Kontoauszüge checken
+	- [x] Kontoauszüge herunterladen
 - [x] Tastatur wischen
 	- [x] PC
 	- [x] Laptop
@@ -368,7 +370,7 @@
 	- [x] Brief
 	- [x] nachrichten in AOK App lesen
 	- [x] AOK ident verfahren einrichten
-	- [ ] Geld überweisen
+	- [x] Geld überweisen
 	- [ ] "Wie war ihr Krankenhausaufenthalt?" an der Befragung teilnehmen
 	- [ ] abheften
 - [ ] in das curriculum für mathe 5te klasse schauen
