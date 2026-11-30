@@ -308,6 +308,7 @@
 
 - [ ] anna wegen dem Link fragen
 - [ ] Toilette putzen 
+- [ ] bei Frau Brückmann wegen Versicherung nachhaken 
 - [ ] Tastatur wischen
 	- [ ] PC
 	- [ ] Laptop
