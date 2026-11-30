@@ -359,7 +359,7 @@
 - [ ] HNO Termin eintragen 
 - [ ] Zähne putzen 
 - [ ] Briefkasten 
-- [ ] Eltern anrufen wegen Ohrenarzt 
+- [x] Eltern anrufen wegen Ohrenarzt 
 - [ ] Portemonnaie nähen
 - [ ] Bart schneiden und rasieren 
 - [x] frau Einicke ne Mail schreiben da ich um 13:15 zum Bahnhof müsste fragen wie lange es dauert bzw. Ob in den Zeitslots die Besprechung mit drin ist.
