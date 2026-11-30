@@ -313,7 +313,7 @@
 	- [ ] Brief
 	- [ ] nachrichten in AOK App lesen
 - [ ] in das curriculum für mathe 5te klasse schauen
-- [ ] HNO Termin eintragen 
+- [x] HNO Termin eintragen 
 - [ ] Zähne putzen 
 - [ ] Briefkasten 
 - [ ] Eltern anrufen wegen Ohrenarzt 
