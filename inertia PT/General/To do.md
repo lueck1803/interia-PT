@@ -316,9 +316,6 @@
 	- [ ] Geld von dataprotect?
 		- [ ] Kontoauszüge checken
 	- [x] Kontoauszüge herunterladen
-- [x] Tastatur wischen
-	- [x] PC
-	- [x] Laptop
 - [ ] jamils Email lesen Noteneingabe 1. Halbjahr %% fold %%
     Liebes Kollegium, %% fold %%
 	die Eingabe der Noten, Fehlzeiten, Bemerkungen etc. für das 1. Halbjahr startet am 09.12.2026. Neu ist, dass ihr die Noten wahlweise im ENC oder direkt in der LUSD über die Schul-ID eintragen könnt. %% fold %%
@@ -374,10 +371,7 @@
 	- [ ] "Wie war ihr Krankenhausaufenthalt?" an der Befragung teilnehmen
 	- [ ] abheften
 - [ ] in das curriculum für mathe 5te klasse schauen
-- [x] Zähne putzen 
-- [x] Eltern anrufen wegen Ohrenarzt 
 - [ ] Portemonnaie nähen
-- [x] Bart schneiden und rasieren 
 - [ ] Zeug so packen dass ich von der Schule direkt zum Nordbahnhof fahren kann. 13:15
 - [ ] Reparatur Anleitung für Maus anschauen 
 	- [ ] testen ob man mit Heißluft Fön die pads lösen kann
@@ -397,7 +391,6 @@
 		- [ ] komplett 
 - [ ] Spülmaschine ausräumen 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
-- [ ] Tintenroller aus experimentiertüte
 - [ ] Carnivoren gießen 
 - [ ] Dusche weiter schrubben 
 - [ ] Küche Wasserhahn 
@@ -408,7 +401,6 @@
 - [ ] Tisch wischen
 - [ ] staub saugen
 - [ ] Küche Arbeitsflächen wischen
-- [ ] spazieren
 - [ ] Zitronen richtigen Platz 
 - [ ] wie zeige ich elektrische feldlinien in einem Versuch
 - [ ] Nachschreibetermin Mail lesen
@@ -418,7 +410,6 @@
 - [ ] Icon in xournal++ hinzufügen
 - [ ] versuch mit glasstab und Lineal durchführen 
 - [ ] Bestimmungen Spickzettel/Zusammenfassung für 10er und 8er in Physik machen 
-- [ ] Briefkasten 
 - [ ] Oxana Antworten 
 - [ ] staubsaugen 
 - [ ] gelbe Paprika verarbeiten 
@@ -434,10 +425,8 @@
 - [ ] Luftballons verbunden über Strohhalm klappt. Besser abdichten und roten Luftballon besser aufblasen 
 - [ ] Bandstruktur in nicht Leitern 
 - [ ] valenzband Leitungsband
-- [x] Eimer für 8a
 - [ ] <font color="#e36c09">Mein Unterrichteinträge</font>
 - [ ] Fotos von tafel physik
-- [ ] AOK 
 - [ ] Protokoll 
 - [x] Heizkissen testen 
 	- sehr toll 😭
@@ -458,9 +447,7 @@
 - [ ] sofa schäumen 
 - [ ] Fußabstreifer saugen 
 - [ ] Nasenhaare 
-- [ ] Spaziergang 
 - [ ] To-do sortieren
-- [ ] Briefkasten 
 
 
 
@@ -534,7 +521,7 @@
 		- [ ] Hinweis nur die parallel zur Zugkraft wirkende kraft darf berücksichtigt werden 
 		- [ ] deshalb ist es effektiv nur die Querschnittsfläche 
 	- [ ] Formel herleiten mit spritze
-		- [ ] Formel soll auf spicker 
+		- [ ] Formel soll auf spicker  %% fold %%
 	- [ ] Aufgabe mit kommunizierende Röhren stellen  %% fold %%
 	- [ ] reicht der Druck von Schlittschuhen aus um eis zu verflüssigen? %% fold %%
 		- [ ] Ausschnitt vom pt Diagramm von Wasser  %% fold %%
