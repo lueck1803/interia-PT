@@ -309,6 +309,7 @@
 
 
 - [ ] obsidian am Laptop checken
+- [ ] <font color="#548dd4">test</font>
 
 - [ ] jamils Email lesen Noteneingabe 1. Halbjahr %% fold %%
       Liebes Kollegium, %% fold %%
