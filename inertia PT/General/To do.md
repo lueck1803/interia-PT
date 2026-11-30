@@ -306,7 +306,8 @@
 	- [ ] zusammen legen
 
 - [ ] AOK 
-- [ ] Mathe-Wettbewerbe 18 bis 21
+- [ ] Mathe-Wettbewerbe 18 bis 21 anschauen 
+- [ ] 
 - [ ] fach nach Elias Portfolio checken
 - [ ] allen nochmal sagen dass sie mir ihr Portfolio digital schicken müssen
 - [ ] fragen wie es aussieht mit den Anzahl an Tests die wir bekommen für Mathe-Wettbewerb 
