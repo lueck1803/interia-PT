@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] AOK 
+- [ ] Zeug so packen dass ich von der Schule direkt zum nordba
 - [ ] Reparatur Anleitung für Maus anschauen 
 	- [ ] testen ob man mit Heißluft Fön die pads lösen kann
 - [ ] Multimeter aufschrauben und checken
