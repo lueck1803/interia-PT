@@ -310,6 +310,7 @@
 - [ ] Briefkasten 
 - [ ] anna wegen dem Link fragen
 - [ ] Toilette putzen 
+- [ ] AOK anrufen, wegen Pflichtversicherung herausgefallen
 - [ ] bei Frau Brückmann wegen Versicherung nachhaken 
 - [ ] Konto checken
 	- [ ] Geld von dataprotect?
