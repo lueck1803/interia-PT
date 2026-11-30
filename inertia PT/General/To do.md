@@ -306,7 +306,51 @@
 	- [ ] zusammen legen
 
 - [ ] Ohrenstöpsel desinfizieren 
-- [ ] jamils Email lesen Noteneingabe 1. Halbjahr
+- [ ] jamils Email lesen Noteneingabe 1. Halbjahr %% fold %%
+      Liebes Kollegium,
+
+	die Eingabe der Noten, Fehlzeiten, Bemerkungen etc. für das 1. Halbjahr startet am 09.12.2026. Neu ist, dass ihr die Noten wahlweise im ENC oder direkt in der LUSD über die Schul-ID eintragen könnt.
+	
+	Fristen
+	
+	Jahrgänge    
+	Dateneingabe
+	Kopfnoten
+	5 - 8
+	09.12.2026 - 13.01.2027
+	bis 06.01.2027
+	9 - 10
+	09.12.2026 - 06.01.2027   
+	bis 30.12.2026
+	
+	Kopfnoten
+	Die Kopfnoten tragt ihr wie gewohnt im Schulportal im Modul "Kopfnoten" ein. Die Frist endet früher, damit die Klassenlehrkräfte genügend Zeit zum Übertragen haben.
+	
+	Zwei Wege zur Dateneingabe
+	ENC: wie bisher
+	Direkt in die LUSD über die Schul-ID (neu): https://login.schulid.hessen.de
+	Bitte entscheidet euch für einen Weg.
+	Tragt ihr in den ENC ein, werden die Daten nach Ablauf der Frist in die LUSD importiert.
+	Tragt ihr direkt in die LUSD ein und lasst den ENC leer, ist das in Ordnung. Die LUSD-Daten werden nicht durch leere ENC-Felder überschrieben.
+	Nutzt ihr beide Wege, können Konflikte (z.B. unterschiedliche Noten) entstehen. Dann wird vorrangig der Eintrag in der LUSD über die Schul-ID übernommen.
+	
+	IK-Klassen
+	Die Zeugnisnoten gehen direkt an die Klassenlehrkräfte. Die Zeugnisse werden nicht über die LUSD erstellt.
+	
+	Unterstützungsangebot
+	Sebastian Münz hat den Weg über die Schul-ID bereits im letzten Schuljahr getestet und zeigt euch gerne im Rahmen von Mikrofortbildungen, wie die Dateneingabe über die Schul-ID funktioniert.
+	Donnerstag, 17.12., Mittagspause
+	Montag, 21.12., Mittagspause
+	Dienstag, 22.12., 4. Stunde
+	jeweils im Besprechungsraum. Sucht euch einen für euch passenden Termin aus und bringt bitte ein Endgerät, euren Login für die Schul-ID und eure Noten etc. mit.
+	
+	Anleitung im Anhang
+	Die angehängte Datei zeigt Schritt für Schritt ausführlich, wie ihr direkt in die LUSD eintragt. Abschnitt 1.1 sollte dabei ausreichend für unsere Belange sein.
+	
+	Bei Fragen meldet euch gerne bei mir. Ich schicke ich diese Mail am 09.12. nochmal als Erinnerung.
+	
+	Viele Grüße
+	Jamil
 - [ ] Kopfhörer desinfizieren 
 - [ ] AOK 
 	- [ ] Brief
@@ -425,7 +469,7 @@
 	- [ ] was wir heute über Materie wissen 
 	- [ ] Leiter und nicht Leiter 
 	- [ ] Schulvideos zur Ladungstrennung anschauen 
-- [ ] Hausaufgabe für Physik 
+- [ ] Hausaufgabe für Physik  %% fold %%
 - [ ] als PDF exportieren und in hier gehts um mich Ordner packen und psychologie
 	- [ ] japanische 1-Minutenregel 
 	- [ ] Laotze 
@@ -468,7 +512,7 @@
 	- [ ] kraft auf Magdeburger Halbkugeln 
 		- [ ] Zeichnung 
 		- [ ] verweis auf Video 
-		- [ ] macht eine Abschätzung 
+		- [ ] macht eine Abschätzung  %% fold %%
 		- [ ] F die in dem Video gemessen wurde versuchen zu berechnen
 		- [ ] Hinweis nur die parallel zur Zugkraft wirkende kraft darf berücksichtigt werden 
 		- [ ] deshalb ist es effektiv nur die Querschnittsfläche 
