@@ -464,7 +464,7 @@ Handschriftliche Anmerkung:
 
 ~={Gold}Akkusativ=~
 <u>sg:</u> der -> den 
-
+ %% fold %%
 in den anderen Fällen bleibt der Artikel erhalten
  
 #### 26-05-04
@@ -475,7 +475,7 @@ in den anderen Fällen bleibt der Artikel erhalten
 - Blätter zeigen lassen, die zuletzt in Deutsch gemacht wurden
 - paul D:
 	- Seite 93 Aufgabe 1
-	- Seite 95 Aufgabe 2
+	- Seite 95 Aufgabe 2 %% fold %%
 	- Seite 96 Alle Aufgaben
 	- Seite 97 Aufgabe 7
 - das Buch was die Klasse nutzt ist älter
