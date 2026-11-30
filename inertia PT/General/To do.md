@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] AOK 
+- [ ] frau Einicke ne Mail schreiben da ich um 13:15 zum Bahnhof müsste fragen wie lange es dauert bzw. Ob in den Zeitslots die Besprechung mit drin ist.
 - [ ] Zeug so packen dass ich von der Schule direkt zum Nordbahnhof fahren kann. 13:15
 - [ ] Reparatur Anleitung für Maus anschauen 
 	- [ ] testen ob man mit Heißluft Fön die pads lösen kann
@@ -314,6 +315,11 @@
 - [ ] Mathe-Wettbewerbe 18 bis 21 anschauen und mich für einen entscheiden
 - [x] fach nach Elias Portfolio checken
 - [ ] allen nochmal sagen dass sie mir ihr Portfolio digital schicken müssen
+	- [ ] checken welche ich digital habe
+	- [x] elias
+	- [x] lina
+		- [ ] (hat sie mir auch die Gliederung geschickt?)
+		- [ ] Dateien zusammen 
 - [ ] fragen wie es aussieht mit den Anzahl an Tests die wir bekommen für Mathe-Wettbewerb 
 - [ ] Spülmaschine ausräumen 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
