@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] Ohrenstöpsel desinfizieren 
+- [ ] jamils Email lesen Noteneingabe 1. Halbjahr
 - [ ] Kopfhörer desinfizieren 
 - [ ] AOK 
 	- [ ] Brief
