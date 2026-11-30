@@ -310,6 +310,7 @@
 - [ ] Zähne putzen 
 - [ ] Briefkasten 
 - [ ] Eltern anrufen wegen Ohrenarzt 
+- [ ] Portemonnaie nähen
 - [ ] frau Einicke ne Mail schreiben da ich um 13:15 zum Bahnhof müsste fragen wie lange es dauert bzw. Ob in den Zeitslots die Besprechung mit drin ist.
 - [ ] Zeug so packen dass ich von der Schule direkt zum Nordbahnhof fahren kann. 13:15
 - [ ] Reparatur Anleitung für Maus anschauen 
