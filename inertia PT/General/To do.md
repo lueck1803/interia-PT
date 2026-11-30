@@ -307,7 +307,7 @@
 
 - [ ] AOK 
 - [ ] Multimeter aufschrauben und checken
-	- [ ] warum steht da immer 200 mA odee mV und huhu
+	- [ ] warum steht da immer 200 mA oder mV und nicht 100. Ist das der maximal Wert 
 - [ ] Mathe-Wettbewerbe 18 bis 21 anschauen und mich für einen entscheiden
 - [x] fach nach Elias Portfolio checken
 - [ ] allen nochmal sagen dass sie mir ihr Portfolio digital schicken müssen
