@@ -305,6 +305,10 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] B2022 23 mal drucken
+- [ ] fach nach Elias Portfolio checken
+- [ ] allen nochmal sagen dass sie mir ihr Portfolio digital schicken müssen
+- [ ] fragen wie es aussieht mit den Anzahl an Tests die wir bekommen für Mathe-Wettbewerb 
 - [ ] Spülmaschine ausräumen 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
 - [ ] Tintenroller aus experimentiertüte
