@@ -324,8 +324,8 @@
 	- [ ] checken welche ich digital habe
 	- [x] elias
 	- [x] lina
-		- [ ] (hat sie mir auch die Gliederung geschickt?)
-		- [ ] Dateien zusammen führen 
+		- [x] (hat sie mir auch die Gliederung geschickt?)
+		- [x] Dateien zusammen führen 
 	- [ ] samiha
 	- [ ] Maya 
 - [ ] fragen wie es aussieht mit den Anzahl an Tests die wir bekommen für Mathe-Wettbewerb 
