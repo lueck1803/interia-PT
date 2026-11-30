@@ -307,6 +307,7 @@
 
 
 - [ ] anna wegen dem Link fragen
+- [ ] Toilette putzen 
 - [ ] Tastatur wischen
 	- [ ] PC
 	- [ ] Laptop
