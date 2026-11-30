@@ -305,6 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] AOK 
 - [ ] B2022 23 mal drucken
 - [ ] fach nach Elias Portfolio checken
 - [ ] allen nochmal sagen dass sie mir ihr Portfolio digital schicken müssen
