@@ -306,6 +306,55 @@
 	- [ ] zusammen legen
 
 
+
+
+- [ ] obsidian am Laptop checken
+
+- [ ] jamils Email lesen Noteneingabe 1. Halbjahr %% fold %%
+      Liebes Kollegium, %% fold %%
+ %% fold %%
+	die Eingabe der Noten, Fehlzeiten, Bemerkungen etc. für das 1. Halbjahr startet am 09.12.2026. Neu ist, dass ihr die Noten wahlweise im ENC oder direkt in der LUSD über die Schul-ID eintragen könnt. %% fold %%
+	
+	Fristen
+	
+	Jahrgänge    
+	Dateneingabe
+	Kopfnoten
+	5 - 8
+	09.12.2026 - 13.01.2027
+	bis 06.01.2027
+	9 - 10
+	09.12.2026 - 06.01.2027   
+	bis 30.12.2026
+	
+	Kopfnoten
+	Die Kopfnoten tragt ihr wie gewohnt im Schulportal im Modul "Kopfnoten" ein. Die Frist endet früher, damit die Klassenlehrkräfte genügend Zeit zum Übertragen haben.
+	
+	Zwei Wege zur Dateneingabe
+	ENC: wie bisher
+	Direkt in die LUSD über die Schul-ID (neu): https://login.schulid.hessen.de
+	Bitte entscheidet euch für einen Weg.
+	Tragt ihr in den ENC ein, werden die Daten nach Ablauf der Frist in die LUSD importiert.
+	Tragt ihr direkt in die LUSD ein und lasst den ENC leer, ist das in Ordnung. Die LUSD-Daten werden nicht durch leere ENC-Felder überschrieben.
+	Nutzt ihr beide Wege, können Konflikte (z.B. unterschiedliche Noten) entstehen. Dann wird vorrangig der Eintrag in der LUSD über die Schul-ID übernommen.
+	
+	IK-Klassen
+	Die Zeugnisnoten gehen direkt an die Klassenlehrkräfte. Die Zeugnisse werden nicht über die LUSD erstellt.
+	
+	Unterstützungsangebot
+	Sebastian Münz hat den Weg über die Schul-ID bereits im letzten Schuljahr getestet und zeigt euch gerne im Rahmen von Mikrofortbildungen, wie die Dateneingabe über die Schul-ID funktioniert.
+	Donnerstag, 17.12., Mittagspause
+	Montag, 21.12., Mittagspause
+	Dienstag, 22.12., 4. Stunde
+	jeweils im Besprechungsraum. Sucht euch einen für euch passenden Termin aus und bringt bitte ein Endgerät, euren Login für die Schul-ID und eure Noten etc. mit.
+	
+	Anleitung im Anhang
+	Die angehängte Datei zeigt Schritt für Schritt ausführlich, wie ihr direkt in die LUSD eintragt. Abschnitt 1.1 sollte dabei ausreichend für unsere Belange sein.
+	
+	Bei Fragen meldet euch gerne bei mir. Ich schicke ich diese Mail am 09.12. nochmal als Erinnerung.
+	
+	Viele Grüße
+	Jamil
 - [ ] neuen Ausweis beantragen gültig bis 10.04.2027
 - [ ] Ohrenstöpsel desinfizieren 
 - [ ] Kopfhörer desinfizieren 
@@ -477,17 +526,17 @@
 		- [ ] Formel soll auf spicker 
 	- [ ] Aufgabe mit kommunizierende Röhren stellen 
 	- [ ] reicht der Druck von Schlittschuhen aus um eis zu verflüssigen?
-		- [ ] Ausschnitt vom pt Diagramm von Wasser 
+		- [ ] Ausschnitt vom pt Diagramm von Wasser  %% fold %%
 	- [ ] archimedisches Prinzip herleiten auf das blatt mit
 		- [ ] Formel soll auf spicker
 	- [ ] aufgabenblatt mit
 		- [ ] https://youtube.com/shorts/HZjRoKgDnow?is=sqo3Yfb1ULT8O9VP
 - [ ] Bernoulli effect experiment basteln  %% fold %%
-	- [ ] Zeichnung machen
-	- https://youtu.be/5LKDAW7Xx4Y?is=z25yxQvF7xa6ewT_
-	- [ ] experiment venturi effekt
+	- [ ] Zeichnung machen %% fold %%
+	- https://youtu.be/5LKDAW7Xx4Y?is=z25yxQvF7xa6ewT_ %% fold %%
+	- [ ] experiment venturi effekt %% fold %%
 
-- Saif anschreiben wegen Tutorenrolle
+- Saif anschreiben wegen Tutorenrolle %% fold %%
 	- [ ] Hausaufgabe: Mathewettbewerb B2025 und B2024 rechnen
 	- [ ] soll mir Seine lösungen zeigen -> sauber aufschreiben %% fold %%
 	- [ ] Hilfe im Unterricht bei Mathe
