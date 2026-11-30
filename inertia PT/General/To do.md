@@ -306,9 +306,12 @@
 	- [ ] zusammen legen
 
 
+
+- [ ] Tastatur wischen
+	- [ ] PC
+	- [ ] Laptop
 - [ ] jamils Email lesen Noteneingabe 1. Halbjahr %% fold %%
-      Liebes Kollegium, %% fold %%
- %% fold %%
+    Liebes Kollegium, %% fold %%
 	die Eingabe der Noten, Fehlzeiten, Bemerkungen etc. für das 1. Halbjahr startet am 09.12.2026. Neu ist, dass ihr die Noten wahlweise im ENC oder direkt in der LUSD über die Schul-ID eintragen könnt. %% fold %%
 	
 	Fristen
@@ -523,8 +526,8 @@
 		- [ ] deshalb ist es effektiv nur die Querschnittsfläche 
 	- [ ] Formel herleiten mit spritze
 		- [ ] Formel soll auf spicker 
-	- [ ] Aufgabe mit kommunizierende Röhren stellen 
-	- [ ] reicht der Druck von Schlittschuhen aus um eis zu verflüssigen?
+	- [ ] Aufgabe mit kommunizierende Röhren stellen  %% fold %%
+	- [ ] reicht der Druck von Schlittschuhen aus um eis zu verflüssigen? %% fold %%
 		- [ ] Ausschnitt vom pt Diagramm von Wasser  %% fold %%
 	- [ ] archimedisches Prinzip herleiten auf das blatt mit
 		- [ ] Formel soll auf spicker
