@@ -306,7 +306,7 @@
 	- [ ] zusammen legen
 
 
-
+- [ ] anna wegen dem Link fragen
 - [ ] Tastatur wischen
 	- [ ] PC
 	- [ ] Laptop
@@ -364,13 +364,11 @@
 	- [ ] Geld überweisen
 	- [ ] "Wie war ihr Krankenhausaufenthalt?" an der Befragung teilnehmen
 - [ ] in das curriculum für mathe 5te klasse schauen
-- [x] HNO Termin eintragen 
 - [ ] Zähne putzen 
 - [ ] Briefkasten 
 - [ ] Eltern anrufen wegen Ohrenarzt 
 - [ ] Portemonnaie nähen
 - [ ] Bart schneiden und rasieren 
-- [x] frau Einicke ne Mail schreiben da ich um 13:15 zum Bahnhof müsste fragen wie lange es dauert bzw. Ob in den Zeitslots die Besprechung mit drin ist.
 - [ ] Zeug so packen dass ich von der Schule direkt zum Nordbahnhof fahren kann. 13:15
 - [ ] Reparatur Anleitung für Maus anschauen 
 	- [ ] testen ob man mit Heißluft Fön die pads lösen kann
@@ -384,8 +382,10 @@
 		- [x] (hat sie mir auch die Gliederung geschickt?)
 		- [x] Dateien zusammen führen 
 	- [ ] samiha
+		- [ ] Deckblatt 
+		- [ ] Kurzbeschreibung 
 	- [ ] Maya 
-- [x] fragen wie es aussieht mit den Anzahl an Tests die wir bekommen für Mathe-Wettbewerb 
+		- [ ] komplett 
 - [ ] Spülmaschine ausräumen 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
 - [ ] Tintenroller aus experimentiertüte
