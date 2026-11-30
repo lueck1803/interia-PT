@@ -306,7 +306,7 @@
 	- [ ] zusammen legen
 
 
-- [ ] n
+- [ ] neuen Ausweis beantragen gültig bis 10.04.2027
 - [ ] Ohrenstöpsel desinfizieren 
 - [ ] Kopfhörer desinfizieren 
 - [ ] AOK 
