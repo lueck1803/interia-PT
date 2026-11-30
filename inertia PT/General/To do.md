@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] AOK 
+- [ ] in das curriculum für mathe 5te klasse schauen
 - [ ] HNO Termin eintragen 
 - [ ] Zähne putzen 
 - [ ] Briefkasten 
