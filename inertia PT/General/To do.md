@@ -307,7 +307,7 @@
 
 - [ ] AOK 
 - [ ] Reparatur Anleitung für Maus anschauen 
-	- [ ] testen ob man mit Heißluft Fön die pa
+	- [ ] testen ob man mit Heißluft Fön die pads lösen kann
 - [ ] Multimeter aufschrauben und checken
 	- [ ] warum steht da immer 200 mA oder mV und nicht 100. Ist das der maximal Wert 
 - [ ] Mathe-Wettbewerbe 18 bis 21 anschauen und mich für einen entscheiden
