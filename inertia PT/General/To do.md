@@ -366,9 +366,9 @@
 	- [ ] Geld überweisen
 	- [ ] "Wie war ihr Krankenhausaufenthalt?" an der Befragung teilnehmen
 - [ ] in das curriculum für mathe 5te klasse schauen
-- [ ] Zähne putzen 
+- [x] Zähne putzen 
 - [ ] Briefkasten 
-- [ ] Eltern anrufen wegen Ohrenarzt 
+- [x] Eltern anrufen wegen Ohrenarzt 
 - [ ] Portemonnaie nähen
 - [x] Bart schneiden und rasieren 
 - [ ] Zeug so packen dass ich von der Schule direkt zum Nordbahnhof fahren kann. 13:15
