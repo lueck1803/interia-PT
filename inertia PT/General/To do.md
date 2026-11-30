@@ -308,9 +308,10 @@
 
 
 
-- [ ] obsidian am Laptop checken
-- [ ] <font color="#548dd4">test</font>
+ %% fold %%
 
+
+- [x] obsidian am Laptop checken %% fold %%
 - [ ] jamils Email lesen Noteneingabe 1. Halbjahr %% fold %%
       Liebes Kollegium, %% fold %%
  %% fold %%
