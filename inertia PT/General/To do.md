@@ -306,9 +306,13 @@
 	- [ ] zusammen legen
 
 
+
+- [ ] Briefkasten 
 - [ ] anna wegen dem Link fragen
 - [ ] Toilette putzen 
 - [ ] bei Frau Brückmann wegen Versicherung nachhaken 
+- [ ] Konto checken
+	- [ ] Geld von dataprotect?
 - [x] Tastatur wischen
 	- [x] PC
 	- [x] Laptop
@@ -359,15 +363,15 @@
 - [ ] neuen Ausweis beantragen gültig bis 10.04.2027
 - [ ] Ohrenstöpsel desinfizieren 
 - [ ] Kopfhörer desinfizieren 
-- [ ] AOK 
+- [ ] <font color="#00b050">AOK</font> 
 	- [x] Brief
 	- [x] nachrichten in AOK App lesen
 	- [x] AOK ident verfahren einrichten
 	- [ ] Geld überweisen
 	- [ ] "Wie war ihr Krankenhausaufenthalt?" an der Befragung teilnehmen
+	- [ ] abheften
 - [ ] in das curriculum für mathe 5te klasse schauen
 - [x] Zähne putzen 
-- [ ] Briefkasten 
 - [x] Eltern anrufen wegen Ohrenarzt 
 - [ ] Portemonnaie nähen
 - [x] Bart schneiden und rasieren 
