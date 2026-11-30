@@ -469,7 +469,7 @@
 	- [ ] kraft auf Magdeburger Halbkugeln 
 		- [ ] Zeichnung 
 		- [ ] verweis auf Video 
-		- [ ] macht eine Abschätzung 
+		- [ ] macht eine Abschätzung  %% fold %%
 		- [ ] F die in dem Video gemessen wurde versuchen zu berechnen
 		- [ ] Hinweis nur die parallel zur Zugkraft wirkende kraft darf berücksichtigt werden 
 		- [ ] deshalb ist es effektiv nur die Querschnittsfläche 
