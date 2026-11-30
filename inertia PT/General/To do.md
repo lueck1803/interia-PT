@@ -306,12 +306,6 @@
 	- [ ] zusammen legen
 
 
-
-
- %% fold %%
-
-
-- [x] obsidian am Laptop checken %% fold %%
 - [ ] jamils Email lesen Noteneingabe 1. Halbjahr %% fold %%
       Liebes Kollegium, %% fold %%
  %% fold %%
