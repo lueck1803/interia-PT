@@ -370,7 +370,7 @@
 - [ ] Briefkasten 
 - [ ] Eltern anrufen wegen Ohrenarzt 
 - [ ] Portemonnaie nähen
-- [ ] Bart schneiden und rasieren 
+- [x] Bart schneiden und rasieren 
 - [ ] Zeug so packen dass ich von der Schule direkt zum Nordbahnhof fahren kann. 13:15
 - [ ] Reparatur Anleitung für Maus anschauen 
 	- [ ] testen ob man mit Heißluft Fön die pads lösen kann
