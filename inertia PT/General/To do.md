@@ -307,9 +307,21 @@
 
 
 - [x] M8b aktuell 
+	- [ ] noch Fotos hinzufügen 
 - [x] P8b aktuell 
-- [ ] P10a
-- [ ] 
+	- [ ] noch Fotos hinzufügen 
+- [ ] M8a aktuell 
+	- [ ] noch Fotos hinzufügen 
+- [ ] P8a aktuell 
+	- [ ] noch Fotos hinzufügen 
+- [ ] P8c aktuell 
+	- [ ] noch Fotos hinzufügen 
+- [ ] P10a aktuell
+	- [ ] noch Fotos hinzufügen 
+- [ ] P10b aktuell
+	- [ ] noch Fotos hinzufügen 
+- [ ] M5a aktuell 
+	- [ ] noch Fotos hinzufügen 
 - [ ] Briefkasten 
 - [ ] anna wegen dem Link fragen
 - [ ] Toilette putzen 
@@ -318,12 +330,12 @@
 - [x] Konto checken
 	- [ ] Geld von dataprotect?
 		- [ ] Kontoauszüge checken
-	- [x] Kontoauszüge herunterladen
+	- [x] Kontoauszüge herunterladen %% fold %%
 - [ ] jamils Email lesen Noteneingabe 1. Halbjahr %% fold %%
     Liebes Kollegium, %% fold %%
 	die Eingabe der Noten, Fehlzeiten, Bemerkungen etc. für das 1. Halbjahr startet am 09.12.2026. Neu ist, dass ihr die Noten wahlweise im ENC oder direkt in der LUSD über die Schul-ID eintragen könnt. %% fold %%
 	
-	Fristen
+	Fristen %% fold %%
 	
 	Jahrgänge    
 	Dateneingabe
