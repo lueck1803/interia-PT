@@ -305,6 +305,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] Ohrenstöpsel desinfizieren 
+- [ ] Kopfhörer desinfizieren 
 - [ ] AOK 
 	- [ ] Brief
 	- [ ] nachrichten in AOK App lesen
