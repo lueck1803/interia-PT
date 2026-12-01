@@ -305,6 +305,10 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+
+
+
 - [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen 
 - [ ] Bewertungsbogen für präsi besorgen 
 	- [ ] bas Schulportal?
