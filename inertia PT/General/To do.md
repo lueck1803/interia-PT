@@ -316,7 +316,7 @@
 - [ ] mir so nen bewertungsbogen für die Präsi kopieren
 - [ ] tablet für Viktoria mit google übersetzer/google lense bereitlegen
 
-- [ ] autotype ebay ändern
+- [x] autotype ebay ändern
 
 - [ ] 5er Mathebuch einpacken 
 
