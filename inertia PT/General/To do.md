@@ -305,6 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] kein swamphell mehr nur noch black Waltz und Heroes to us
 - [ ] Bewertungsbogen für präsi besorgen 
 	- [ ] bas Schulportal?
 - [ ] wo sind meine Kopfhörer?
