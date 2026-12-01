@@ -2803,15 +2803,29 @@ Lukas Walter
 	- Arbeiterverwaltung
 		- Mitspracherecht der Arbeiter
 		- betriebe gehörten der Gesellschaft
-	- ähnlichkeit zum westen
+	- Freiheitliche wirtschaft ähnlichkeit zum westen
+	- 1980 bruch der Wirtschaft
+	- zeitzeugen
+		- FAP produzierte Fahrzeuge (opa)
+		- opa wurde auch zum zeugen des zerfalls von jugoslawien
+		- opa geflüchtet
 - Fragen:
-	- 
+	- was ist FAP
+	- Wie war das Gesellschaftliche Gefüge? 
+	- in anderen kommunistischen Staaten - wurde religion bekämpft
+	- vor was ist der Opa geflüchtet? wohin?
+	- was war der Grund für den wirtschaftlichen zusammenbruch?
+	- nur tit
 - nachteile:
 	- etwas leise
 	- Arbeitsverwaltung, statt Arbeiterverwaltung
 	- etwas schnell
 	- zu viel von den karten abgelesen
-	- liest eigentlich n
+	- liest eigentlich nur die punkte von der Tafel ab - macht sie später aber besser
+	- zeitzeugen, folie, zu viel text auf einer folie
+	- text unsicher
+	- schriftart wechselt
+	- rechtschreibfehler auf der folie "ärmere menschen"
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
