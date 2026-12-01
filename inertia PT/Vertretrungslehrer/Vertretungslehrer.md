@@ -2845,7 +2845,11 @@ Lukas Walter
 		- powerpoint voller rechtschreibfehler
 		- versteht die gliederung nicht:
 			- 1950-1980
-		- zugang zu westlichen gütern
+			- struktur unklar
+		- zugang zu westlichen gütern wann?
+		- Reihenfolge nicht verstanden
+		- struktur fehlt
+		- vortragsstil: flüssiger vortrag mit karteikarten
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
