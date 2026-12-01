@@ -307,7 +307,9 @@
 
 
 
-- [ ] unbedingt nochmal mathewettbewerb 2019/2018 drucken - dort nochmal die Aufgaben anschauen
+- [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
+- [ ] mathewettbewerb nach drucken
+	- [ ] 2020
 
 - [ ] mir so nen bewertungsbogen für die Präsi kopieren
 - [ ] tablet für Viktoria mit google übersetzer/google lense bereitlegen
@@ -318,6 +320,7 @@
 
 - [ ] shortcuts obsidian mac headings
 - [ ] tastatur wischen
+- [ ] sport
 
 
 - [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen 
