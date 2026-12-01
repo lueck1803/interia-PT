@@ -2795,8 +2795,14 @@ Lukas Walter
 
 ## Vorträge
 
-## Maya
-### Fragen
+### Lina
+#### Fragen
+- Was können Eltern tun, wenn ihr Kind sie anlügt?
+- Können Kinder auch ohne feste Regeln selbstständig werden?
+- Was passiert, wenn Eltern ihrem Kind keine Fehler erlauben?
+
+### Maya
+##### Fragen
 - Findest du es ethisch vertretbar, einem Patienten, also nicht im Rahmen einer Medikamentenstudie, ein Placebo zu geben?
 	- unter welchen Bedingungen wäre das ok und welchen Bedingungen nicht?
 	- Bedingungen wären:
