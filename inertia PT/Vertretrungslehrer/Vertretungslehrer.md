@@ -2891,7 +2891,6 @@ Lukas Walter
 	- zu leise
 	- powerpoint selbst  verbesserungswürdig
 		- mehr abbildungen
-	- 
 - eigene Kritik:
 	- viel abgelesen
 	- wusste viele antworten nicht
