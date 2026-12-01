@@ -321,7 +321,8 @@
 		-   ![[../../Pasted image 20261201221306.png|450]]
 	- [ ] kreis
 		- $A_{Kreis}=\pi\cdot r^2$
-		- ![[../../01_Pi-Definition_mittels_Flächeninhalt.]] 
+		- ![[../Vertretrungslehrer/Mathe/01_Pi-Definition_mittels_Flächeninhalt.svg.png|400]]
+		- $\frac{\pi}{4}=\frac{A_{Kreis}}{A_{Quadrat}}$
 
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
 - [ ] mathewettbewerb nach drucken
