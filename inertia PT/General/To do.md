@@ -309,7 +309,9 @@
 
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
 - [ ] mathewettbewerb nach drucken
-	- [ ] 2020
+	- [ ] 2 mal 2019
+	- [ ] 4 mal 2020
+	- [ ] 3 mal 2022
 
 - [ ] mir so nen bewertungsbogen für die Präsi kopieren
 - [ ] tablet für Viktoria mit google übersetzer/google lense bereitlegen
