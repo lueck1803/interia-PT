@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] Bewertungsbogen für präsi besorgen 
+	- [ ] bas Schulportal?
 - [ ] mit mentees über präsi sprechen 
 	- [ ] samiha 
 	- [ ] Elias 
