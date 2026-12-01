@@ -2875,7 +2875,7 @@ Lukas Walter
 	- warum hat man beim stern-gerlach experiment silberatome verwendet?
 	- kannst du am Stern-Gerlach experiment noch verdeutlichen, was passiert, wenn ich mich für einen der strahle entscheide
 	- was ist dekohärenz?
-	- was kannst du uns zur aktuellen forschung art ?
+	- was kannst du uns zur aktuellen forschung art?
 - Bemerkungen:
 	- zu leise
 	- zu undeutlich gesprochen
@@ -2883,6 +2883,11 @@ Lukas Walter
 		- ich dachte er trägt gleich
 	- unklare führung
 	- nicht klar was 
+- eigene Kritik:
+	- viel abgelesen
+	- wusste viele antworten nicht
+	- wusste bestimmte fachbegriffe nicht
+	- zeitplanung
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
