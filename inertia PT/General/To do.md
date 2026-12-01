@@ -309,6 +309,7 @@
 	- [ ] samiha 
 	- [ ] Elias 
 - [ ] mit Mentees vor Präsentation sprechen und von beiden die Präsentation schicken lassen 
+	- beide Vorträge waren zu kurz
 	- [ ] lina
 	- [ ] maya 
 - [ ] Meditation, Ordnung und Reduktion 
