@@ -342,6 +342,8 @@
 	- [x] lina
 	- [x] maya 
 - [ ] Meditation, Ordnung und Reduktion 
+
+- [ ] M8b heute ergänzen
 - [x] M8b aktuell 
 	- [ ] noch Fotos hinzufügen 
 - [x] P8b aktuell 
