@@ -305,7 +305,10 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] mit samiha 
+- [ ] mit mentees über prasi sprechen 
+	- [ ] samiha 
+	- [ ] Elias 
+- [ ] mit lina und 
 - [x] M8b aktuell 
 	- [ ] noch Fotos hinzufügen 
 - [x] P8b aktuell 
