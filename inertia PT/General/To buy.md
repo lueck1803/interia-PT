@@ -23,8 +23,9 @@
 # Aldi
 ## Jetzt
 - Einkaufswagen 
-- [x] Toast 
-- [ ] Schmelzkäse Scheiben 
+- [ ] Toast 
+- [ ] Aufstrich 
+- [x] Schmelzkäse Scheiben 
 - [x] bier
 - [x] backpapier 
 - [x] Spülmaschinenpulver 

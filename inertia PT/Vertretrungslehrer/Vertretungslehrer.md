@@ -2794,6 +2794,15 @@ Lukas Walter
 - lina mi 2.12 10:30-11:15
 
 ## Vorträge
+
+## Maya
+### Fragen
+- Findest du es ethisch vertretbar, einem Patienten, also nicht im Rahmen einer Medikamentenstudie, ein Placebo zu geben?
+	- unter welchen Bedingungen wäre das ok und welchen Bedingungen nicht?
+	- Bedingungen wären:
+		- der arzt teil dem patient mit, dass es sich um ein placebo handelt
+		- der Patient hat Nebenwirkungen / spätfolgen vom Medikament
+
 ### Samiha
 - Medienkompetenz: konnte nicht die Präsentation auf den anderen (Bildschirm schieben)
 - wurde aufgeklärt darüber dass sie 10 min zeit hat 
