@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
+- [ ] mit samiha 
 - [x] M8b aktuell 
 	- [ ] noch Fotos hinzufügen 
 - [x] P8b aktuell 
