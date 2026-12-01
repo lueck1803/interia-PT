@@ -312,10 +312,10 @@
 	- [ ] parallelogramm
 		- $A_{Parallelogramm}=g\cdot h_{g}$
 		- ![[../../Pasted image 20261201222440.png|250]]
-		- ![[../../Pasted image 20261201222510.png]]
+		- ![[../../Parallelogram_area_animated.gif]]
 	- [ ] trapez 
 		- $A_{Trapze}=\frac{(a+c)\cdot h}{2}$ 
-		- ![[../../Pasted image 20261201222045.png]]
+		- ![[../../Animation_Trapezfläche_zu_Parallelogramm_ergänzt.gif]]
 	- [ ] dreieck 
 		- $A_{Dreieck}=\frac{1}{2} g\cdot h_{g}$
 		-   ![[../../Pasted image 20261201221306.png|450]]
