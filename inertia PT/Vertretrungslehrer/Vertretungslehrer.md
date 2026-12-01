@@ -2869,12 +2869,18 @@ Lukas Walter
 	- was beschreibt die Quantenmechanik? 
 - fragen:
 	- was ist der Spin?
-	- 
+	- warum hast du den Spin  als beispiel gewählt?
+	- was wäre denn ein anderes beispiel statt des spins?
+	- was bedeutet dein titel bild?
+	- warum hat man beim stern-gerlach experiment silberatome verwendet?
+	- kannst du am Stern-Gerlach experiment noch verdeutlichen, was passiert, wenn ich mich für einen der strahle entscheide
 - Bemerkungen:
 	- zu leise
 	- zu undeutlich gesprochen
 	- liest zu viel von den karteikarten ab
-	- 
+		- ich dachte er trägt gleich
+	- unklare führung
+	- nicht klar was 
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
