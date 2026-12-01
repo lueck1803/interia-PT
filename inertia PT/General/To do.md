@@ -320,7 +320,7 @@
 
 - [ ] 5er Mathebuch einpacken 
 
-- [ ] shortcuts obsidian mac headings
+- [x] shortcuts obsidian mac headings
 - [ ] tastatur wischen
 - [ ] sport
 
