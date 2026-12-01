@@ -308,7 +308,9 @@
 - [ ] mit mentees über prasi sprechen 
 	- [ ] samiha 
 	- [ ] Elias 
-- [ ] mit lina und 
+- [ ] mit vor Präsentation sprechen mit und von beiden 
+	- [ ] lina
+	- [ ] maya 
 - [x] M8b aktuell 
 	- [ ] noch Fotos hinzufügen 
 - [x] P8b aktuell 
