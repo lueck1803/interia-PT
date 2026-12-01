@@ -307,6 +307,7 @@
 
 - [ ] Bewertungsbogen für präsi besorgen 
 	- [ ] bas Schulportal?
+- [ ] wo sind meine Kopfhörer?
 - [ ] mit mentees über präsi sprechen 
 	- [ ] samiha 
 	- [ ] Elias 
