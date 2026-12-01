@@ -2849,7 +2849,14 @@ Lukas Walter
 		- zugang zu westlichen gütern wann?
 		- Reihenfolge nicht verstanden
 		- struktur fehlt
-		- vortragsstil: flüssiger vortrag mit karteikarten
+		- vortragsstil:
+			- flüssiger vortrag mit karteikarten
+			- weitgehend frei, überwiegend text von karteikarten abgelesen
+		- thema wurde nur in den grundzügen erfasst
+		- nicht mehr ausreichende verantwortung /kenntnis bei der befragung, kein tieferes verständnis
+		- roter faden -  
+		- es steht was von sozialismus, wusste nicht was sozialismus
+		- wenig selbst kritik
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
