@@ -316,33 +316,25 @@
 
 - [ ] 5er Mathebuch einpacken 
 
-- [ ] in Therapie packen 
-- [ ] Sommer sehr einsam, sehr durcheinander, Perspektive schwierig 
-- [ ] viel Verantwortung durch Schule, kam immer mehr dazu
-- [ ] ohne Medikamente hätte ich es nicht geschafft 
-- [ ] konnte über die Wochen immer mehr schaffen und bin auch in einen Rhythmus gekommen 
-- [ ] Wochenende platt
-- [ ] ist jetzt aber besser geworden 
-- [ ] unter der Woche Schlafdefizit 
-- [ ] denke auch das 
-
+- [ ] shortcuts 
 
 
 - [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen 
 - [ ] Bewertungsbogen für präsi besorgen 
-	- [ ] bas Schulportal?
-- [ ] wo sind meine Kopfhörer?
+	- bas Schulportal? ⟹ nein
+	- liegt in den Räumen aus
+- [x] wo sind meine Kopfhörer?
 - [ ] mit mentees über präsi sprechen 
 	- [ ] samiha 
 	- [ ] Elias 
 - [ ] tu Brief öffnen
 - [ ] wann bekomme ich nächstes landes Ticket?
-- [ ] mit Mentees vor Präsentation sprechen und von beiden die Präsentation schicken lassen 
+- [x] mit Mentees vor Präsentation sprechen und von beiden die Präsentation schicken lassen 
 	- beide Vorträge waren zu kurz, messt die Zeit 
 	- sprecht freier und deutlicher, übt das Vortragen
 	- wenig Text auf Folien, und groß und deutlich 
-	- [ ] lina
-	- [ ] maya 
+	- [x] lina
+	- [x] maya 
 - [ ] Meditation, Ordnung und Reduktion 
 - [x] M8b aktuell 
 	- [ ] noch Fotos hinzufügen 
@@ -362,7 +354,7 @@
 	- [ ] noch Fotos hinzufügen 
 - [ ] Briefkasten 
 - [ ] anna wegen dem Link fragen
-- [ ] Toilette putzen 
+- [ ] Toilette putzen  %% fold %%
 - [ ] AOK anrufen, wegen Pflichtversicherung herausgefallen
 - [ ] bei Frau Brückmann wegen Versicherung nachhaken 
 - [x] Konto checken

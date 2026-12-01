@@ -2985,6 +2985,15 @@ Aber 🤷‍♂️, so bin ich halt, warum sollte ich irgendwie Drumherum reden
 # Familie
 - 
 # Psychiater
+## 2026-12-01
+- Sommer sehr einsam, sehr durcheinander, Perspektive schwierig 
+- viel Verantwortung durch Schule, kam immer mehr dazu
+- ohne Medikamente hätte ich es nicht geschafft 
+- konnte über die Wochen immer mehr schaffen und bin auch in einen Rhythmus gekommen 
+- Wochenende platt
+- ist jetzt aber besser geworden 
+- unter der Woche Schlafdefizit 
+- denke auch das 
 ## Medikamente
 ### 26-06-04
 - versucht die 30 mg aufzuteilen:
