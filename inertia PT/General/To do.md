@@ -305,13 +305,15 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] mit mentees über prasi sprechen 
+- [ ] mit mentees über präsi sprechen 
 	- [ ] samiha 
 	- [ ] Elias 
+- [ ] tu Brief öffnen
+- [ ] wann bekomme ich nächstes landes Ticket?
 - [ ] mit Mentees vor Präsentation sprechen und von beiden die Präsentation schicken lassen 
-	- beide Vorträge waren zu kurz
-	- sprecht freier und deutlicher 
-	- wenig Text
+	- beide Vorträge waren zu kurz, messt die Zeit 
+	- sprecht freier und deutlicher, übt das Vortragen
+	- wenig Text auf Folien, und groß und deutlich 
 	- [ ] lina
 	- [ ] maya 
 - [ ] Meditation, Ordnung und Reduktion 
