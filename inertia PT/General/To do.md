@@ -306,6 +306,13 @@
 	- [ ] zusammen legen
 
 
+- [ ] Wie merke ich mir die Flächeninhaltsformeln von
+	- [ ] rechteck
+	- [ ] quadrat
+	- [ ] parallelogramm
+	- [ ] trapez
+	- [ ] dreieck
+	- [ ] kreis
 
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
 - [ ] mathewettbewerb nach drucken
