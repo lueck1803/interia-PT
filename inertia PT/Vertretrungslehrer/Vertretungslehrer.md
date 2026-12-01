@@ -2819,7 +2819,6 @@ Lukas Walter
 	- woher kam der nationalismus?
 	- wann hat tito gelebt?: 1930 
 	- wie unterscheidet sich kommunismus und sozialismus?
-	- 
 - nachteile:
 	- etwas leise
 	- Arbeitsverwaltung, statt Arbeiterverwaltung
@@ -2830,6 +2829,11 @@ Lukas Walter
 	- text unsicher
 	- schriftart wechselt
 	- rechtschreibfehler auf der folie "ärmere menschen", wirtschaftliche Krise
+	- unterschied kommunismus / sozialismus 
+	- hat deutschland als kommunistischen Staat bezeichnet - nicht die ddr
+	- hat an nordkorea gedachtet 
+	- hat nicht an die sowjetunion gedacht
+	- kommunismus: planwirtschaft
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
