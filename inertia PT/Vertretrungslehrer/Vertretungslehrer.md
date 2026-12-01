@@ -2874,6 +2874,8 @@ Lukas Walter
 	- was bedeutet dein titel bild?
 	- warum hat man beim stern-gerlach experiment silberatome verwendet?
 	- kannst du am Stern-Gerlach experiment noch verdeutlichen, was passiert, wenn ich mich für einen der strahle entscheide
+	- was ist dekohärenz?
+	- was kannst du uns zur aktuellen forschung art ?
 - Bemerkungen:
 	- zu leise
 	- zu undeutlich gesprochen
