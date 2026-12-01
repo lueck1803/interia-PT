@@ -305,6 +305,10 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] 5er Mathebuch einpacken 
+
+- [ ] in Therapie packen 
 - [ ] Sommer sehr einsam, sehr durcheinander, Perspektive schwierig 
 - [ ] viel Verantwortung durch Schule, kam immer mehr dazu
 - [ ] ohne Medikamente hätte ich es nicht geschafft 
