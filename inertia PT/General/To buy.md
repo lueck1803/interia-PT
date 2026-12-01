@@ -24,6 +24,7 @@
 ## Jetzt
 - Einkaufswagen 
 - [ ] Toast 
+- [ ] Aufstrich 
 - [x] Schmelzkäse Scheiben 
 - [x] bier
 - [x] backpapier 
