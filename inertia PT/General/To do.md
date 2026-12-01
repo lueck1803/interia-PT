@@ -311,7 +311,7 @@
 	- [ ] quadrat
 	- [ ] parallelogramm
 	- [ ] trapez
-	- [ ] dreieck
+	- [ ] dreieck ![[../../Pasted image 20261201221306.png|450]]
 	- [ ] kreis
 
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
