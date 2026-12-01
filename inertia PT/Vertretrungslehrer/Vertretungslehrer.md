@@ -2815,7 +2815,11 @@ Lukas Walter
 	- in anderen kommunistischen Staaten - wurde religion bekämpft
 	- vor was ist der Opa geflüchtet? wohin?
 	- was war der Grund für den wirtschaftlichen zusammenbruch?
-	- nur tit
+	- nur titos tot?
+	- woher kam der nationalismus?
+	- wann hat tito gelebt?: 1930 
+	- wie unterscheidet sich kommunismus und sozialismus?
+	- 
 - nachteile:
 	- etwas leise
 	- Arbeitsverwaltung, statt Arbeiterverwaltung
@@ -2825,7 +2829,7 @@ Lukas Walter
 	- zeitzeugen, folie, zu viel text auf einer folie
 	- text unsicher
 	- schriftart wechselt
-	- rechtschreibfehler auf der folie "ärmere menschen"
+	- rechtschreibfehler auf der folie "ärmere menschen", wirtschaftliche Krise
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
