@@ -310,6 +310,8 @@
 	- [ ] Elias 
 - [ ] mit Mentees vor Präsentation sprechen und von beiden die Präsentation schicken lassen 
 	- beide Vorträge waren zu kurz
+	- sprecht freier und deutlicher 
+	- wenig Text
 	- [ ] lina
 	- [ ] maya 
 - [ ] Meditation, Ordnung und Reduktion 
