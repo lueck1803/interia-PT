@@ -316,7 +316,8 @@
 
 - [ ] 5er Mathebuch einpacken 
 
-- [ ] shortcuts 
+- [ ] shortcuts obsidian mac headings
+- [ ] tastatur wischen
 
 
 - [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen 
