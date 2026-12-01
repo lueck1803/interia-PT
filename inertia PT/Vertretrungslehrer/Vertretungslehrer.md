@@ -2883,6 +2883,15 @@ Lukas Walter
 		- ich dachte er trägt gleich
 	- unklare führung
 	- nicht klar was 
+	- nicht einfach genug
+- Note
+	- tat ihr/leandro leid
+	- zu schwerer vortrag
+	- monoton abgelesen
+	- zu leise
+	- powerpoint selbst  verbesserungswürdig
+		- mehr abbildungen
+	- 
 - eigene Kritik:
 	- viel abgelesen
 	- wusste viele antworten nicht
