@@ -310,11 +310,15 @@
 	- [ ] rechteck
 	- [ ] quadrat
 	- [ ] parallelogramm
+		- $A_{Parallelogramm}=g\cdot h_{g}$
+		- ![[../../Pasted image 20261201222440.png|250]]
+		- ![[../../Pasted image 20261201222510.png]]
 	- [ ] trapez 
 		- $A_{Trapze}=\frac{(a+c)\cdot h}{2}$ 
+		- ![[../../Pasted image 20261201222045.png]]
 	- [ ] dreieck 
 		- $A_{Dreieck}=\frac{1}{2} g\cdot h_{g}$
-		      ![[../../Pasted image 20261201221306.png|450]]
+		-   ![[../../Pasted image 20261201221306.png|450]]
 	- [ ] kreis
 
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
