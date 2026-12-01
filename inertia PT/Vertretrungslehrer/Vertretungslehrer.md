@@ -2795,7 +2795,23 @@ Lukas Walter
 
 ## Vorträge
 ### Samiha
-- 
+- Medienkompetenz: konnte nicht die Präsentation auf den anderen (Bildschirm schieben)
+- wurde aufgeklärt darüber dass sie 10 min zeit hat 
+- notes:
+	- jugoslawien, tito, kommunistischer staat
+	- 1950-1980
+	- Arbeiterverwaltung
+		- Mitspracherecht der Arbeiter
+		- betriebe gehörten der Gesellschaft
+	- ähnlichkeit zum westen
+- Fragen:
+	- 
+- nachteile:
+	- etwas leise
+	- Arbeitsverwaltung, statt Arbeiterverwaltung
+	- etwas schnell
+	- zu viel von den karten abgelesen
+	- liest eigentlich n
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
