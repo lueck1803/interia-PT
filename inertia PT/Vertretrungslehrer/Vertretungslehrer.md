@@ -2787,11 +2787,102 @@ Lukas Walter
 - 
 # Abschluss 10
 
-- Vorträge 
-	- samiha di 1.12. 11:30-12:15
-	- elias di 1.12 12:15-13:00
-	- maya mi 2.12 9:45-10:30
-	- lina mi 2.12 10:30-11:15
+## Vorträge Termine
+- samiha di 1.12. 11:30-12:15
+- elias di 1.12 12:15-13:00
+- maya mi 2.12 9:45-10:30
+- lina mi 2.12 10:30-11:15
+
+## Vorträge
+### Samiha
+- Medienkompetenz: konnte nicht die Präsentation auf den anderen (Bildschirm schieben)
+- wurde aufgeklärt darüber dass sie 10 min zeit hat 
+- notes:
+	- jugoslawien, tito, kommunistischer staat
+	- 1950-1980
+	- Arbeiterverwaltung
+		- Mitspracherecht der Arbeiter
+		- betriebe gehörten der Gesellschaft
+	- Freiheitliche wirtschaft ähnlichkeit zum westen
+	- 1980 bruch der Wirtschaft
+	- zeitzeugen
+		- FAP produzierte Fahrzeuge (opa)
+		- opa wurde auch zum zeugen des zerfalls von jugoslawien
+		- opa geflüchtet
+- Fragen:
+	- was ist FAP
+	- Wie war das Gesellschaftliche Gefüge? 
+	- in anderen kommunistischen Staaten - wurde religion bekämpft
+	- vor was ist der Opa geflüchtet? wohin?
+	- was war der Grund für den wirtschaftlichen zusammenbruch?
+	- nur titos tot?
+	- woher kam der nationalismus?
+	- wann hat tito gelebt?: 1930 
+	- wie unterscheidet sich kommunismus und sozialismus?
+	- wie hat es tito geschafft die staaten vereinigt?
+- nachteile:
+	- etwas leise
+	- Arbeitsverwaltung, statt Arbeiterverwaltung
+	- etwas schnell
+	- zu viel von den karten abgelesen
+	- liest eigentlich nur die punkte von der Tafel ab - macht sie später aber besser
+	- zeitzeugen, folie, zu viel text auf einer folie
+	- text unsicher
+	- schriftart wechselt
+	- rechtschreibfehler auf der folie "ärmere menschen", wirtschaftliche Krise
+	- unterschied kommunismus / sozialismus 
+	- hat deutschland als kommunistischen Staat bezeichnet - nicht die ddr
+	- hat an nordkorea gedachtet 
+	- hat nicht an die sowjetunion gedacht
+	- kommunismus: planwirtschaft
+	- wusste nicht, was der Einigungsgrund des landes war.
+- eigene kritik
+	- besser informieren über unterschied kommunismus/sozialismus
+	- Zeitplan
+
+- Note:
+	- medieneinsatz:
+		- wusste nicht, dass wie man die präsentation auf dem laptop
+		- powerpoint voller rechtschreibfehler
+		- versteht die gliederung nicht:
+			- 1950-1980
+			- struktur unklar
+		- zugang zu westlichen gütern wann?
+		- Reihenfolge nicht verstanden
+		- struktur fehlt
+		- vortragsstil:
+			- flüssiger vortrag mit karteikarten
+			- weitgehend frei, überwiegend text von karteikarten abgelesen
+		- thema wurde nur in den grundzügen erfasst
+		- nicht mehr ausreichende verantwortung /kenntnis bei der befragung, kein tieferes verständnis
+		- roter faden gefehlt. 
+		- titos daten
+		- es steht was von sozialismus, wusste nicht was sozialismus
+		- wenig selbst kritik
+	- gut:
+		- keine Ki animierten fotos
+		- gute fotos aus der zeit
+### Elias
+- fühlt sich fit
+- Hat die präsentation von selbst geöffnet
+- Vortrag:
+	- was beschreibt die Quantenmechanik? 
+- fragen:
+	- was ist der Spin?
+	- warum hast du den Spin  als beispiel gewählt?
+	- was wäre denn ein anderes beispiel statt des spins?
+	- was bedeutet dein titel bild?
+	- warum hat man beim stern-gerlach experiment silberatome verwendet?
+	- kannst du am Stern-Gerlach experiment noch verdeutlichen, was passiert, wenn ich mich für einen der strahle entscheide
+	- was ist dekohärenz?
+	- was kannst du uns zur aktuellen forschung art ?
+- Bemerkungen:
+	- zu leise
+	- zu undeutlich gesprochen
+	- liest zu viel von den karteikarten ab
+		- ich dachte er trägt gleich
+	- unklare führung
+	- nicht klar was 
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
