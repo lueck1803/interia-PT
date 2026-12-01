@@ -2842,6 +2842,7 @@ Lukas Walter
 
 - Note:
 	- medieneinsatz:
+		- wusste nicht, dass wie man die präsentation auf dem laptop
 		- powerpoint voller rechtschreibfehler
 		- versteht die gliederung nicht:
 			- 1950-1980
@@ -2854,9 +2855,15 @@ Lukas Walter
 			- weitgehend frei, überwiegend text von karteikarten abgelesen
 		- thema wurde nur in den grundzügen erfasst
 		- nicht mehr ausreichende verantwortung /kenntnis bei der befragung, kein tieferes verständnis
-		- roter faden -  
+		- roter faden gefehlt. 
+		- titos daten
 		- es steht was von sozialismus, wusste nicht was sozialismus
 		- wenig selbst kritik
+	- gut:
+		- keine Ki animierten fotos
+		- gute fotos aus der zeit
+### Elias
+- 
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
