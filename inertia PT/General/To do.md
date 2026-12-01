@@ -331,7 +331,7 @@
 	- [ ] Geld von dataprotect?
 		- [ ] Kontoauszüge checken
 	- [x] Kontoauszüge herunterladen %% fold %%
-- [ ] jamils Email lesen Noteneingabe 1. Halbjahr %% fold %%
+- [ ] jamils Email lesen Noteneingabe 1. Halbjahr
     Liebes Kollegium, %% fold %%
 	die Eingabe der Noten, Fehlzeiten, Bemerkungen etc. für das 1. Halbjahr startet am 09.12.2026. Neu ist, dass ihr die Noten wahlweise im ENC oder direkt in der LUSD über die Schul-ID eintragen könnt. %% fold %%
 	
