@@ -2863,7 +2863,18 @@ Lukas Walter
 		- keine Ki animierten fotos
 		- gute fotos aus der zeit
 ### Elias
-- 
+- fühlt sich fit
+- Hat die präsentation von selbst geöffnet
+- Vortrag:
+	- was beschreibt die Quantenmechanik? 
+- fragen:
+	- was ist der Spin?
+	- 
+- Bemerkungen:
+	- zu leise
+	- zu undeutlich gesprochen
+	- liest zu viel von den karteikarten ab
+	- 
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
