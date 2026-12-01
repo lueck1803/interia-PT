@@ -305,6 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] Bewertungsbogen besorgen 
 - [ ] mit mentees über präsi sprechen 
 	- [ ] samiha 
 	- [ ] Elias 
