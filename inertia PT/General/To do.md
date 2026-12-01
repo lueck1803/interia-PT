@@ -308,9 +308,10 @@
 - [ ] mit mentees über prasi sprechen 
 	- [ ] samiha 
 	- [ ] Elias 
-- [ ] mit vor Präsentation sprechen mit und von beiden 
+- [ ] mit Mentees vor Präsentation sprechen und von beiden die Präsentation schicken lassen 
 	- [ ] lina
 	- [ ] maya 
+- [ ] Meditation, Ordnung und Reduktion 
 - [x] M8b aktuell 
 	- [ ] noch Fotos hinzufügen 
 - [x] P8b aktuell 
