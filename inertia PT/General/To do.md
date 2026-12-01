@@ -310,7 +310,7 @@
 - [ ] unbedingt nochmal mathewettbewerb 2019/2018 drucken - dort nochmal die Aufgaben anschauen
 
 - [ ] mir so nen bewertungsbogen für die Präsi kopieren
-- [ ] tablet fü
+- [ ] tablet für Viktoria mit google übersetzer/google lense bereitlegen
 
 - [ ] 5er Mathebuch einpacken 
 
