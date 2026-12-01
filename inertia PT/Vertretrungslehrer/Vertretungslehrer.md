@@ -2819,6 +2819,7 @@ Lukas Walter
 	- woher kam der nationalismus?
 	- wann hat tito gelebt?: 1930 
 	- wie unterscheidet sich kommunismus und sozialismus?
+	- wie hat es tito geschafft die staaten vereinigt?
 - nachteile:
 	- etwas leise
 	- Arbeitsverwaltung, statt Arbeiterverwaltung
@@ -2834,6 +2835,17 @@ Lukas Walter
 	- hat an nordkorea gedachtet 
 	- hat nicht an die sowjetunion gedacht
 	- kommunismus: planwirtschaft
+	- wusste nicht, was der Einigungsgrund des landes war.
+- eigene kritik
+	- besser informieren über unterschied kommunismus/sozialismus
+	- Zeitplan
+
+- Note:
+	- medieneinsatz:
+		- powerpoint voller rechtschreibfehler
+		- versteht die gliederung nicht:
+			- 1950-1980
+		- zugang zu westlichen gütern
 ## Karteikartennutzung Tipps
 Da Maya mich gefragt hat, ob ihr Karteikarten bei der Präsentation verwenden **dürft**.  
 Ich würde sagen ihr **müsst.**  
