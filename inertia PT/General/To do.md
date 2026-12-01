@@ -320,6 +320,8 @@
 		- $A_{Dreieck}=\frac{1}{2} g\cdot h_{g}$
 		-   ![[../../Pasted image 20261201221306.png|450]]
 	- [ ] kreis
+		- $A_{Kreis}=\pi\cdot r^2$
+		- ![[../../01_Pi-Definition_mittels_Flächeninhalt.]] 
 
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
 - [ ] mathewettbewerb nach drucken
