@@ -305,7 +305,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] einkaufen gehen
+- [x] einkaufen gehen
+- [ ] Schmelzsicherungen
 - [ ] nedim antworten 
 - [ ] mentees schreiben wegen Termin 
 - [ ] Fotos von bewertungskriterien als PDF in Gruppe schicken 
