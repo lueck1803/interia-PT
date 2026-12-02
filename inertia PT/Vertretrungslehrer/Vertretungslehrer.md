@@ -2802,8 +2802,17 @@ Lukas Walter
 - Was passiert, wenn Eltern ihrem Kind keine Fehler erlauben?
 
 ### Maya
-### Notes
-- 
+#### Notes
+- unsere Gedanken den körper beeinflussen
+- zu wenig über das Thema gesprochen
+- bespricht die gliederung, aber zeigt keine gliederung
+- folie 3: 
+	- grüne ellispe ist doch ein grund, warum steht es in der mitte
+
+#### allgemeines
+- recht frei gesprochen
+	- man merkt, dass sie den vortrag gelernt hat
+	- aber sehr schön
 ##### Fragen
 - Findest du es ethisch vertretbar, einem Patienten, also nicht im Rahmen einer Medikamentenstudie, ein Placebo zu geben?
 	- unter welchen Bedingungen wäre das ok und welchen Bedingungen nicht?
