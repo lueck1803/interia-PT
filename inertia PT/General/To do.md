@@ -308,10 +308,10 @@
 - [x] einkaufen gehen
 - [ ] Einkauf eintragen 
 - [ ] Schmelzsicherungen
-- [ ] nedim antworten 
-- [ ] mentees schreiben wegen Termin 
-- [ ] Fotos von bewertungskriterien als PDF in Gruppe schicken 
-- [ ] Berichte an die Eltern von Elias und espen
+- [x] nedim antworten 
+- [x] mentees schreiben wegen Termin 
+- [x] Fotos von bewertungskriterien als PDF in Gruppe schicken 
+- [x] Berichte an die Eltern von Elias und espen
 - [ ] Akteneintrag 
 - [ ] definitiv Schülern mehr Druck machen
 - [ ] klarer und konsequenter sein
