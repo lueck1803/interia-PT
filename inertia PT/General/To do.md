@@ -306,24 +306,7 @@
 	- [ ] zusammen legen
 
 
-- [ ] Wie merke ich mir die Flächeninhaltsformeln von
-	- [ ] rechteck
-	- [ ] quadrat
-	- [ ] parallelogramm
-		- $A_{Parallelogramm}=g\cdot h_{g}$
-		- ![[../../Pasted image 20261201222440.png|250]]
-		- ![[../../Parallelogram_area_animated.gif]]
-	- [ ] trapez 
-		- $A_{Trapze}=\frac{(a+c)\cdot h}{2}$ 
-		- ![[../../Animation_Trapezfläche_zu_Parallelogramm_ergänzt.gif]]
-	- [ ] dreieck 
-		- $A_{Dreieck}=\frac{1}{2} g\cdot h_{g}$
-		-   ![[../../Pasted image 20261201221306.png|450]]
-	- [ ] kreis
-		- $A_{Kreis}=\pi\cdot r^2$
-		- ![[../Vertretrungslehrer/Mathe/01_Pi-Definition_mittels_Flächeninhalt.svg.png|400]]
-		- $\frac{A_{Kreis}}{A_{Quadrat}}=\frac{\pi}{4}$
-}Unk
+- [ ] Punkte Skala Mathe Wettbewerb in Gruppe schicken 
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
 - [ ] mathewettbewerb nach drucken
 	- [ ] 2 mal 2019
@@ -369,7 +352,7 @@
 	- [ ] noch Fotos hinzufügen 
 - [ ] P8a aktuell 
 	- [ ] noch Fotos hinzufügen 
-- [ ] P8c aktuell 
+- [ ] P8c aktuell  %% fold %%
 	- [ ] noch Fotos hinzufügen 
 - [ ] P10a aktuell
 	- [ ] noch Fotos hinzufügen 
