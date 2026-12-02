@@ -2824,8 +2824,7 @@ Lukas Walter
 - top beispiele 
 	- nur zwei beispiele und alles klar daran erklären
 	- konkret 
-- 
-- 
+- stimming - nervosität
 #### Fragen
 - Was können Eltern tun, wenn ihr Kind sie anlügt?
 - Können Kinder auch ohne feste Regeln selbstständig werden?
