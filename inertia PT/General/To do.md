@@ -308,6 +308,7 @@
 - [ ] einkaufen gehen
 - [ ] nedim antworten 
 - [ ] mentees schreiben wegen Termin 
+- [ ] Fotos von bewertungskriterien als PDF in Gruppe schicken 
 - [ ] Berichte an die Eltern von Elias und espen
 - [ ] Akteneintrag 
 - [ ] definitiv Schülern mehr Druck machen
