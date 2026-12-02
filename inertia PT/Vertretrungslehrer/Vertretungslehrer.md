@@ -2796,18 +2796,70 @@ Lukas Walter
 ## Vorträge
 
 ### Lina
+#### notizen
+- vertrauensverhältnis in der eltern kind beziehung
+- 
+
+#### wertungensnotizen
+- rechtschreibfehler auf der Titelfolie
+- fummelt aus nervosität an ihr herum
+- ihr auftreten im allgemeinen
+- ist etwas unsicher darüber wie sie spricht und was sie sagen soll
+- redet etwas langsam und stockend
+- hätte bilder zur veranschaulichung haben können
+- folien zu viel text
+	- ihre folien sind mehr wie ein handout
+- hat nicht meine hinweise umgesetzt
+- folie 5 text so klein
+	- <font color="#00fa9a">plus punkt erwähnt eine quelle - bayrischer berater</font>
+- Inhaltlich finde ich es sehr gut
+- braucht sehr lange durch ihren vortragsstyl
+- sehr gut durchdacht der vortrag, also inhaltlich
+- weniger text auf den folien
+- sehr gute beispiele bei folie 7
+- <font color="#ff0000">hat meine verbesserungshinweise pro folie nur sporadisch umgesetzt</font>
+- sehr gut bei folie 8
 #### Fragen
 - Was können Eltern tun, wenn ihr Kind sie anlügt?
 - Können Kinder auch ohne feste Regeln selbstständig werden?
 - Was passiert, wenn Eltern ihrem Kind keine Fehler erlauben?
 
+- fach ethik - wo siehst du den bezug zur ethik?
+
 ### Maya
-##### Fragen
+#### Notes
+- unsere Gedanken den körper beeinflussen
+- zu wenig über das Thema gesprochen
+- bespricht die gliederung, aber zeigt keine gliederung
+- du hast meine änderungshinweise die ich mühevoll geschrieben habe gar nicht aufgebaut
+- folie 3: 
+	- grüne ellispe ist doch ein grund, warum steht es in der mitte
+- folie 4:
+	- ebenso
+
+
+#### wertungsnotes
+- recht frei gesprochen
+	- man merkt, dass sie den vortrag gelernt hat
+	- aber sehr schön
+- könnte mehr mit den folien arbeiten
+- <font color="#ff0000">hat die fehler nicht korrigiert, die ich ihr genannt habe</font> keine einzige anmerkung.... nächstes mal gebe ich mir nicht so viel mühe...
+- inhaltlich sehr gut
+- <font color="#00b050">bemerkung folie 5 war oben abgeschnitten, da kann sie nix für</font>
+- bulletpoints haben sich über dei folien geändert
+- sehr guter bezug zur ethik
+#### Fragen
+- hast du Handlungsanweisungen bzw. Verbesserungsvorschläge für unser Gesundheitssystem?
+- du hast gesagt, dass man niemals ein placebo an den patienten geben darf aus ethischen gründen.
 - Findest du es ethisch vertretbar, einem Patienten, also nicht im Rahmen einer Medikamentenstudie, ein Placebo zu geben?
 	- unter welchen Bedingungen wäre das ok und welchen Bedingungen nicht?
 	- Bedingungen wären:
 		- der arzt teil dem patient mit, dass es sich um ein placebo handelt
 		- der Patient hat Nebenwirkungen / spätfolgen vom Medikament
+
+- Tritt der nocebo Effekt auch außerhalb direkter Medizin Anwendung auf. 
+	- Zb im Zusammenhang mit Technik. 
+	- Und hast du dafür Beispiele?
 
 ### Samiha
 - Medienkompetenz: konnte nicht die Präsentation auf den anderen (Bildschirm schieben)
