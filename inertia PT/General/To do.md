@@ -323,7 +323,7 @@
 		- $A_{Kreis}=\pi\cdot r^2$
 		- ![[../Vertretrungslehrer/Mathe/01_Pi-Definition_mittels_Flächeninhalt.svg.png|400]]
 		- $\frac{A_{Kreis}}{A_{Quadrat}}=\frac{\pi}{4}$
-
+}Unk
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
 - [ ] mathewettbewerb nach drucken
 	- [ ] 2 mal 2019
