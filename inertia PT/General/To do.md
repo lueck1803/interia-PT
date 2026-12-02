@@ -305,7 +305,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
+- [ ] einkaufen gehen
+- [ ] Bericht 
 - [ ] definitiv Schülern mehr Druck machen
 - [ ] klarer und konsequenter sein
 - [ ] Deadlines einfordern 
