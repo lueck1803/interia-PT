@@ -2797,8 +2797,11 @@ Lukas Walter
 
 ### Lina
 #### notizen
+- vertrauensverhältnis in der eltern kind beziehung
+- 
 
 #### wertungensnotizen
+- rechtschreibfehler auf der Titelfolie
 #### Fragen
 - Was können Eltern tun, wenn ihr Kind sie anlügt?
 - Können Kinder auch ohne feste Regeln selbstständig werden?
@@ -2809,6 +2812,7 @@ Lukas Walter
 - unsere Gedanken den körper beeinflussen
 - zu wenig über das Thema gesprochen
 - bespricht die gliederung, aber zeigt keine gliederung
+- du hast meine änderungshine
 - folie 3: 
 	- grüne ellispe ist doch ein grund, warum steht es in der mitte
 - folie 4:
