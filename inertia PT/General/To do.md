@@ -306,7 +306,10 @@
 	- [ ] zusammen legen
 
 - [ ] einkaufen gehen
-- [ ] Bericht 
+- [ ] nedim antworten 
+- [ ] mentees sch
+- [ ] Berichte an die Eltern von Elias und espen
+- [ ] Akteneintrag 
 - [ ] definitiv Schülern mehr Druck machen
 - [ ] klarer und konsequenter sein
 - [ ] Deadlines einfordern 
