@@ -2802,12 +2802,18 @@ Lukas Walter
 - Was passiert, wenn Eltern ihrem Kind keine Fehler erlauben?
 
 ### Maya
+### Notes
+- 
 ##### Fragen
 - Findest du es ethisch vertretbar, einem Patienten, also nicht im Rahmen einer Medikamentenstudie, ein Placebo zu geben?
 	- unter welchen Bedingungen wäre das ok und welchen Bedingungen nicht?
 	- Bedingungen wären:
 		- der arzt teil dem patient mit, dass es sich um ein placebo handelt
 		- der Patient hat Nebenwirkungen / spätfolgen vom Medikament
+
+- Tritt der nocebo Effekt auch außerhalb direkter Medizin Anwendung auf. 
+	- Zb im Zusammenhang mit Technik. 
+	- Und hast du dafür Beispiele?
 
 ### Samiha
 - Medienkompetenz: konnte nicht die Präsentation auf den anderen (Bildschirm schieben)
