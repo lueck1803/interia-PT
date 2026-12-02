@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [x] einkaufen gehen
+- [ ] Einkauf eintragen 
 - [ ] Schmelzsicherungen
 - [ ] nedim antworten 
 - [ ] mentees schreiben wegen Termin 
