@@ -2819,6 +2819,12 @@ Lukas Walter
 - sehr gute beispiele bei folie 7
 - <font color="#ff0000">hat meine verbesserungshinweise pro folie nur sporadisch umgesetzt</font>
 - sehr gut bei folie 8
+
+- präsentationsfolien gut
+- top beispiele 
+	- nur zwei beispiele und alles klar daran erklären
+	- konkret 
+- stimming - nervosität
 #### Fragen
 - Was können Eltern tun, wenn ihr Kind sie anlügt?
 - Können Kinder auch ohne feste Regeln selbstständig werden?
