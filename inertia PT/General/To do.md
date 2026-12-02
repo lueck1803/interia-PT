@@ -307,7 +307,7 @@
 
 - [ ] einkaufen gehen
 - [ ] nedim antworten 
-- [ ] mentees sch
+- [ ] mentees schreiben wegen Termin 
 - [ ] Berichte an die Eltern von Elias und espen
 - [ ] Akteneintrag 
 - [ ] definitiv Schülern mehr Druck machen
