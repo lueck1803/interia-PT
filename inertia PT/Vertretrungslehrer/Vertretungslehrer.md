@@ -2796,6 +2796,9 @@ Lukas Walter
 ## Vorträge
 
 ### Lina
+#### notizen
+
+#### wertungensnotizen
 #### Fragen
 - Was können Eltern tun, wenn ihr Kind sie anlügt?
 - Können Kinder auch ohne feste Regeln selbstständig werden?
@@ -2810,7 +2813,7 @@ Lukas Walter
 	- grüne ellispe ist doch ein grund, warum steht es in der mitte
 - folie 4:
 	- ebenso
-- 
+
 
 #### wertungsnotes
 - recht frei gesprochen
