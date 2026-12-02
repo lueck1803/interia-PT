@@ -2808,12 +2808,21 @@ Lukas Walter
 - bespricht die gliederung, aber zeigt keine gliederung
 - folie 3: 
 	- grüne ellispe ist doch ein grund, warum steht es in der mitte
+- folie 4:
+	- ebenso
+- 
 
-#### allgemeines
+#### wertungsnotes
 - recht frei gesprochen
 	- man merkt, dass sie den vortrag gelernt hat
 	- aber sehr schön
-##### Fragen
+- könnte mehr mit den folien arbeiten
+- <font color="#ff0000">hat die fehler nicht korrigiert, die ich ihr genannt habe</font> keine einzige anmerkung.... nächstes mal gebe ich mir nicht so viel mühe...
+- inhaltlich sehr gut
+- <font color="#00b050">bemerkung folie 5 war oben abgeschnitten, da kann sie nix für</font>
+- bulletpoints haben sich über dei folien geändert
+#### Fragen
+- hast du Handlungsanweisungen bzw. Verbesserungsvo
 - Findest du es ethisch vertretbar, einem Patienten, also nicht im Rahmen einer Medikamentenstudie, ein Placebo zu geben?
 	- unter welchen Bedingungen wäre das ok und welchen Bedingungen nicht?
 	- Bedingungen wären:
