@@ -2811,7 +2811,14 @@ Lukas Walter
 	- ihre folien sind mehr wie ein handout
 - hat nicht meine hinweise umgesetzt
 - folie 5 text so klein
-	- plus punkt erwähnt eine quelle - bayrischer berater
+	- <font color="#00fa9a">plus punkt erwähnt eine quelle - bayrischer berater</font>
+- Inhaltlich finde ich es sehr gut
+- braucht sehr lange durch ihren vortragsstyl
+- sehr gut durchdacht der vortrag, also inhaltlich
+- weniger text auf den folien
+- sehr gute beispiele bei folie 7
+- <font color="#ff0000">hat meine verbesserungshinweise pro folie nur sporadisch umgesetzt</font>
+- sehr gut bei folie 8
 #### Fragen
 - Was können Eltern tun, wenn ihr Kind sie anlügt?
 - Können Kinder auch ohne feste Regeln selbstständig werden?
