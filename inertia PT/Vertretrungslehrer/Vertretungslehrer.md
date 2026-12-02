@@ -2802,17 +2802,29 @@ Lukas Walter
 
 #### wertungensnotizen
 - rechtschreibfehler auf der Titelfolie
+- fummelt aus nervosität an ihr herum
+- ihr auftreten im allgemeinen
+- ist etwas unsicher darüber wie sie spricht und was sie sagen soll
+- redet etwas langsam und stockend
+- hätte bilder zur veranschaulichung haben können
+- folien zu viel text
+	- ihre folien sind mehr wie ein handout
+- hat nicht meine hinweise umgesetzt
+- folie 5 text so klein
+	- plus punkt erwähnt eine quelle - bayrischer berater
 #### Fragen
 - Was können Eltern tun, wenn ihr Kind sie anlügt?
 - Können Kinder auch ohne feste Regeln selbstständig werden?
 - Was passiert, wenn Eltern ihrem Kind keine Fehler erlauben?
+
+- fach ethik - wo siehst du den bezug zur ethik?
 
 ### Maya
 #### Notes
 - unsere Gedanken den körper beeinflussen
 - zu wenig über das Thema gesprochen
 - bespricht die gliederung, aber zeigt keine gliederung
-- du hast meine änderungshine
+- du hast meine änderungshinweise die ich mühevoll geschrieben habe gar nicht aufgebaut
 - folie 3: 
 	- grüne ellispe ist doch ein grund, warum steht es in der mitte
 - folie 4:
