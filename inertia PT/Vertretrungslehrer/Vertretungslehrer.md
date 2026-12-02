@@ -2821,8 +2821,10 @@ Lukas Walter
 - inhaltlich sehr gut
 - <font color="#00b050">bemerkung folie 5 war oben abgeschnitten, da kann sie nix für</font>
 - bulletpoints haben sich über dei folien geändert
+- sehr guter bezug zur ethik
 #### Fragen
-- hast du Handlungsanweisungen bzw. Verbesserungsvo
+- hast du Handlungsanweisungen bzw. Verbesserungsvorschläge für unser Gesundheitssystem?
+- du hast gesagt, dass man niemals ein placebo an den patienten geben darf aus ethischen gründen.
 - Findest du es ethisch vertretbar, einem Patienten, also nicht im Rahmen einer Medikamentenstudie, ein Placebo zu geben?
 	- unter welchen Bedingungen wäre das ok und welchen Bedingungen nicht?
 	- Bedingungen wären:
