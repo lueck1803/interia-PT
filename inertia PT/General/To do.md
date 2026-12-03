@@ -305,13 +305,11 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] tablet für Viktoria mit google übersetzer/google lense bereitlegen
 - [x] einkaufen gehen
 - [ ] Einkauf eintragen 
 - [ ] Schmelzsicherungen
-- [x] nedim antworten 
-- [x] mentees schreiben wegen Termin 
-- [x] Fotos von bewertungskriterien als PDF in Gruppe schicken 
-- [x] Berichte an die Eltern von Elias und espen
 - [ ] Akteneintrag 
 - [ ] definitiv Schülern mehr Druck machen
 - [ ] klarer und konsequenter sein
@@ -319,14 +317,9 @@
 - [ ] Punkte Skala Mathe Wettbewerb in Gruppe schicken 
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
 
-- [ ] mir so nen bewertungsbogen für die Präsi kopieren
-- [ ] tablet für Viktoria mit google übersetzer/google lense bereitlegen
 
-- [x] autotype ebay ändern
 
-- [ ] 5er Mathebuch einpacken 
 
-- [x] shortcuts obsidian mac headings
 - [ ] tastatur wischen
 - [ ] sport
 
@@ -354,9 +347,9 @@
 	- [ ] noch Fotos hinzufügen 
 - [x] P8b aktuell 
 	- [ ] noch Fotos hinzufügen 
-- [ ] M8a aktuell 
-	- [ ] noch Fotos hinzufügen 
-- [ ] P8a aktuell 
+- [ ] M8a aktuell  %% fold %%
+	- [ ] noch Fotos hinzufügen  %% fold %%
+- [ ] P8a aktuell  %% fold %%
 	- [ ] noch Fotos hinzufügen  %% fold %%
 - [ ] P8c aktuell  %% fold %%
 	- [ ] noch Fotos hinzufügen  %% fold %%
