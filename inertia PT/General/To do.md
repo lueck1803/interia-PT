@@ -366,7 +366,7 @@
 - [ ] Bewertungsbogen für präsi besorgen  %% fold %%
 	- bas Schulportal? ⟹ nein %% fold %%
 	- liegt in den Räumen aus
-- [ ] mit mentees über präsi sprechen 
+- [ ] mit mentees über präsi sprechen  %% fold %%
 	- [ ] samiha 
 	- [ ] lina
 	- [ ] maya 
