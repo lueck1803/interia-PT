@@ -310,7 +310,8 @@
 
 
 - [ ] tablet für Viktoria mit google übersetzer/google lense bereitlegen
-- [x] einkaufen gehen
+- [ ] Schere gerade biegen 
+- [ ] Notizen für Gespräche mit Mentees machen 
 - [ ] Einkauf eintragen 
 - [ ] Schmelzsicherungen
 - [ ] Akteneintrag 
