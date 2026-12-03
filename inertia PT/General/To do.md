@@ -307,6 +307,8 @@
 
 
 
+- [ ] Gesicht waschen
+- [ ] Zähne putzen
 - [ ] Geodreieck kleben 
 	- [x] aus Rucksack holen
 	- [ ] kleben
