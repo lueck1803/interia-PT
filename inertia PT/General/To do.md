@@ -308,10 +308,13 @@
 
 - [ ] Handtuch in Wäsche 
 - [ ] langes usb c Kabel wieder zur Lampe 
+- [ ] Karton weg 
 - [ ] Paket öffnen 
 	- [x] HDMI Kabel 
-	- [x] Selfie Stick 
-	- [x] Ladegerät 
+	- Selfie Stick 
+		- [ ] ausprobieren 
+	- Ladegerät
+		- funktioniert echt super und es ist ein tolles Kabel dabei 
 - [x] Gesicht waschen
 - [x] Zähne putzen
 - [ ] Geodreieck kleben 
