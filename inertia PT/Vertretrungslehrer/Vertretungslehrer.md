@@ -2745,6 +2745,8 @@ Lukas Walter
 ## 5a
 
 ### 2026-12-03 Vater von Espen 
+- Diagnose Espen nicht bekannt ADHS
+	- steht es irgendwo in unterlagen
 - 
 ### 20.11.26
 - Espen
