@@ -310,11 +310,11 @@
 - [ ] Geodreieck kleben 
 	- [x] aus Rucksack holen
 - [ ] Mathewettbewerbe einscannen
-- [ ] Portfolios an Frau Einicke schicken
-	- [ ] Elias
-	- [ ] Maya
-	- [ ] Lina
-	- [ ] Samiha
+- [x] Portfolios an Frau Einicke schicken
+	- [x] Elias
+	- [x] Maya
+	- [x] Lina
+	- [x] Samiha
 - [ ] Schrottwichteln 
 	- [ ] wen habe ich?
 	- [ ] was gebe ich?
