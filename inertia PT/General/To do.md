@@ -307,7 +307,7 @@
 
 
 
-
+- [ ] Mathe-Wettbewerb so
 - [ ] Geodreieck kleben 
 - [x] tablet für Viktoria mit google übersetzer/google lense bereitlegen
 - [ ] Schere gerade biegen 
