@@ -309,22 +309,13 @@
 
 - [ ] Geodreieck kleben 
 	- [x] aus Rucksack holen
-- [ ] Mathewettbewerbe einscannen
-- [ ] Mathewettbewerb Lösungen und Bewertungen
-	- [ ] Takerklammern
-	- [ ] schneiden
-	- [ ] einscannen
-- [x] Portfolios an Frau Einicke schicken
-	- [x] Elias
-	- [x] Maya
-	- [x] Lina
-	- [x] Samiha
+	- [ ] kleben
 - [ ] Schrottwichteln 
 	- [ ] wen habe ich?
 	- [ ] was gebe ich?
 - [ ] was ist mit meiner Amazon Lieferung?
-- [ ] Mathehefter sortieren
-	- [ ] Trennen nach 5 und 8
+- [ ] Mathehefter sortieren %% fold %%
+	- [ ] Trennen nach 5 und 8 %% fold %%
 	- [ ] Mathewettbewerb raus
 - [ ] Rucksack aussaugen
 - [ ] papier aus Rucksack und wegräumen
@@ -360,12 +351,14 @@
 
 
 - [ ] tastatur wischen
+	- [ ] Laptop
+	- [ ] PC
 - [ ] sport
 
  %% fold %%
 - [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen  %% fold %%
 - [ ] Bewertungsbogen für präsi besorgen  %% fold %%
-	- bas Schulportal? ⟹ nein
+	- bas Schulportal? ⟹ nein %% fold %%
 	- liegt in den Räumen aus
 - [ ] mit mentees über präsi sprechen 
 	- [ ] samiha 

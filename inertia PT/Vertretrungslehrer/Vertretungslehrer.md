@@ -2747,7 +2747,7 @@ Lukas Walter
 ### 2026-12-03 Vater von Espen 
 - Diagnose Espen nicht bekannt ADHS
 	- steht es irgendwo in unterlagen
-- 
+- Vater spricht am Wochende mit Espen
 ### 20.11.26
 - Espen
 - Elias
