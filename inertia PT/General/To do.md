@@ -581,7 +581,7 @@
 - [ ] fragen ob oli eigenes hmdi kabel mitgebracht hat?  %% fold %%
 - [ ] beim nächsten Mal mein usb c - HDMI Kabel mitbringen 
 
-- [ ] Aufgabenblatt:
+- [ ] Aufgabenblatt: %% fold %%
 	- [ ] kraft auf Magdeburger Halbkugeln 
 		- [ ] Zeichnung 
 		- [ ] verweis auf Video 
