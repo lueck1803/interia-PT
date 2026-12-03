@@ -598,7 +598,7 @@
 		- [ ] F die in dem Video gemessen wurde versuchen zu berechnen
 		- [ ] Hinweis nur die parallel zur Zugkraft wirkende kraft darf berücksichtigt werden 
 		- [ ] deshalb ist es effektiv nur die Querschnittsfläche 
-	- [ ] Formel herleiten mit spritze
+	- [ ] Formel herleiten mit spritze %% fold %%
 		- [ ] Formel soll auf spicker  %% fold %%
 	- [ ] Aufgabe mit kommunizierende Röhren stellen  %% fold %%
 	- [ ] reicht der Druck von Schlittschuhen aus um eis zu verflüssigen? %% fold %%
