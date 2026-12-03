@@ -308,7 +308,10 @@
 
 
 - [ ] Geodreieck kleben 
-	- [ ] aus Rucksack holen
+	- [x] aus Rucksack holen
+- [ ] Mathewettbewerbe einscannen
+- [ ] was ist mit meiner Amazon Lieferung?
+- [ ] Rucksack aussaugen
 - [ ] papier aus Rucksack und wegräumen
 - [ ] Mathewettbewerb aus Rucksack und sortieren
 - [ ] Platz neben Drucker aufräumen

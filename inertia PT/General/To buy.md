@@ -2,7 +2,8 @@
 - [ ] fön (falls im Aldi )
 - [ ] halloween kostüm
 - [ ] Bügelbrettbezug
-# Stadt %% fold %%
+# Stadt
+- [ ] Geodreieck
 - [ ] satz dünner pics kaufen, so dünn wie repair tool
 - [ ] mini rasierschaum
 - [x] Backofenreiniger 
@@ -12,7 +13,7 @@
 - [x] Strohhalme 
 - [ ] neue Whiteboard marker 
 # Internet 
-- [ ] Usb ⇔ Usb-c Kabel (2m)
+- [x] Usb ⇔ Usb-c Kabel (2m)
 - [ ] Schweißgerät *Parkside PFDS 120 A2*
 
 # Baumarkt 
@@ -23,8 +24,9 @@
 # Aldi
 ## Jetzt
 - Einkaufswagen 
-- [ ] Toast 
-- [ ] Aufstrich 
+- [ ] Kaffee?
+- [x] Toast 
+- [x] Aufstrich 
 - [x] Schmelzkäse Scheiben 
 - [x] bier
 - [x] backpapier 
