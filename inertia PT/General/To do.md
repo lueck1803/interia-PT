@@ -308,6 +308,9 @@
 
 - [ ] Handtuch in Wäsche 
 - [ ] Paket öffnen 
+	- [x] HDMI Kabel 
+	- [x] Selfie Stick 
+	- [ ] Ladegerät 
 - [x] Gesicht waschen
 - [x] Zähne putzen
 - [ ] Geodreieck kleben 
