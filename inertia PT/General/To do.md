@@ -306,11 +306,16 @@
 	- [ ] zusammen legen
 
 
+
+
+
 - [ ] tablet für Viktoria mit google übersetzer/google lense bereitlegen
 - [x] einkaufen gehen
 - [ ] Einkauf eintragen 
 - [ ] Schmelzsicherungen
 - [ ] Akteneintrag 
+	- [ ] Elias
+	- [ ] Espen
 - [ ] definitiv Schülern mehr Druck machen
 - [ ] klarer und konsequenter sein
 - [ ] Deadlines einfordern 
