@@ -309,7 +309,8 @@
 - [ ] Handtuch in Wäsche 
 - [ ] langes usb c Kabel wieder zur Lampe 
 - [ ] Karton weg 
-- [ ] Einkaufswagen 
+- [ ] Einkaufswagen weg
+- [ ] Duolingo Animationen aus 
 - [ ] Paket öffnen 
 	- [x] HDMI Kabel 
 	- Selfie Stick 
