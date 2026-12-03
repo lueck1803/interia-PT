@@ -308,10 +308,14 @@
 
 
 - [ ] Geodreieck kleben 
+	- [ ] aus Rucksack holen
+- [ ] papier aus Rucksack und wegräumen
+- [ ] Mathewettbewerb aus Rucksack und sortieren
+- [ ] Platz neben Drucker aufräumen
 - [ ] Kaffee auffüllen 
 - [ ] vor der Heizung saugen 
 - [ ] Toilette putzen 
-- [ ] Schere gerade biegen 
+- [x] Schere gerade biegen 
 - [ ] <font color="#ff0000">morgen 5a auch in 1./2.</font>
 - [ ] Notizen für Gespräche mit Mentees machen 
 - [ ] Einkauf eintragen 
