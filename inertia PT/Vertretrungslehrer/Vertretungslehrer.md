@@ -2550,6 +2550,8 @@ Deshalb ging die Sirene 3 mal!
 - Metin, Ilayda Minel:
 	- Email: bjk1903274@gmail.com
 	- Nummer (Vater): 0152 014 993 73
+- Müller, Espen:
+	- 
 - Souhaib:
 	- Nummer: 0171 838 605 1
 ## 5d (Hj2 2026)
@@ -2617,9 +2619,9 @@ Das ist eine Pausenaufsicht zwischen der 4/5 Stunde auf dem Hofbereich 3.
 		- ⤷ auch die zielscheiben kommen in die Akte
 #### saif <font color="#7cfc00">8:15</font> %% fold %%
 - kann auf jedenfall was %% fold %%
-	- ⤷ ruht sich darauf aus
-	- ⤷ reicht ihm wenn er auf die letzte Sekunde etwas abliefert, ist ihm gut genug
-	- ⤷ das geht auf Dauer nicht gut
+	- ⤷ ruht sich darauf aus %% fold %%
+	- ⤷ reicht ihm wenn er auf die letzte Sekunde etwas abliefert, ist ihm gut genug %% fold %%
+	- ⤷ das geht auf Dauer nicht gut %% fold %%
 	- er ist zu mehr fähig 
 	- schlauerkopf, sagt auch frau güldner
 - jüngster von 8?
@@ -2740,6 +2742,10 @@ Freundliche Grüße
 Lukas Walter
 
 ## 5a
+
+### 2026-12-03 Vater von Espen
+
+- 
 
 ### 20.11.26
 - Espen
