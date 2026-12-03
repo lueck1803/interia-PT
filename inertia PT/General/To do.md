@@ -306,6 +306,8 @@
 	- [ ] zusammen legen
 
 
+
+- [ ] spannstab schwarze gitarre lockern
 - [ ] Handtuch in Wäsche 
 - [ ] langes usb c Kabel wieder zur Lampe 
 - [ ] Karton weg 
@@ -328,7 +330,7 @@
 - [x] was ist mit meiner Amazon Lieferung?
 - [ ] Mathehefter sortieren %% fold %%
 	- [ ] Trennen nach 5 und 8 %% fold %%
-	- [ ] Mathewettbewerb raus
+	- [ ] Mathewettbewerb raus %% fold %%
 - [ ] Rucksack aussaugen
 - [ ] papier aus Rucksack und wegräumen
 - [ ] Mathewettbewerb aus Rucksack und sortieren
