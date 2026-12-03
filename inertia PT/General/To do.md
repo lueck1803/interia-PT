@@ -458,18 +458,7 @@
 - [ ] Multimeter aufschrauben und checken
 	- [ ] warum steht da immer 200 mA oder mV und nicht 100. Ist das der maximal Wert 
 - [ ] Mathe-Wettbewerbe 18 bis 21 anschauen und mich für einen entscheiden
-- [x] allen nochmal sagen dass sie mir ihr Portfolio digital schicken müssen
-	- [ ] checken welche ich digital habe
-	- [x] elias
-	- [x] lina
-		- [x] (hat sie mir auch die Gliederung geschickt?)
-		- [x] Dateien zusammen führen 
-	- [x] samiha
-		- [x] Deckblatt 
-		- [x] Kurzbeschreibung 
-	- [x] Maya 
-		- [x] komplett 
-- [ ] Spülmaschine ausräumen 
+- [x] Spülmaschine ausräumen 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
 - [ ] Carnivoren gießen 
 - [ ] Dusche weiter schrubben 
@@ -589,7 +578,7 @@
 	- [ ] Berechnung mit Magdeburger Halbkugeln mal selbst rechnen
 	- [ ] Abschätzung machen wie viel Unterdruck mal mit dem Mund aufbaut 
 
-- [ ] fragen ob oli eigenes hmdi kabel mitgebracht hat? 
+- [ ] fragen ob oli eigenes hmdi kabel mitgebracht hat?  %% fold %%
 - [ ] beim nächsten Mal mein usb c - HDMI Kabel mitbringen 
 
 - [ ] Aufgabenblatt:
