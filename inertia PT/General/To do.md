@@ -328,32 +328,27 @@
 - [ ] Bewertungsbogen für präsi besorgen 
 	- bas Schulportal? ⟹ nein
 	- liegt in den Räumen aus
-- [x] wo sind meine Kopfhörer?
 - [ ] mit mentees über präsi sprechen 
 	- [ ] samiha 
+	- [ ] lina
+	- [ ] maya 
 	- [ ] Elias 
 - [ ] tu Brief öffnen
 - [ ] wann bekomme ich nächstes landes Ticket?
-- [x] mit Mentees vor Präsentation sprechen und von beiden die Präsentation schicken lassen 
-	- beide Vorträge waren zu kurz, messt die Zeit 
-	- sprecht freier und deutlicher, übt das Vortragen
-	- wenig Text auf Folien, und groß und deutlich 
-	- [x] lina
-	- [x] maya 
 - [ ] Meditation, Ordnung und Reduktion 
 
 - [ ] M8b heute ergänzen
 - [x] M8b aktuell 
-	- [ ] noch Fotos hinzufügen 
-- [x] P8b aktuell 
-	- [ ] noch Fotos hinzufügen 
+	- [ ] noch Fotos hinzufügen  %% fold %%
+- [x] P8b aktuell  %% fold %%
+	- [ ] noch Fotos hinzufügen  %% fold %%
 - [ ] M8a aktuell  %% fold %%
 	- [ ] noch Fotos hinzufügen  %% fold %%
 - [ ] P8a aktuell  %% fold %%
 	- [ ] noch Fotos hinzufügen  %% fold %%
 - [ ] P8c aktuell  %% fold %%
 	- [ ] noch Fotos hinzufügen  %% fold %%
-- [ ] P10a aktuell
+- [ ] P10a aktuell %% fold %%
 	- [ ] noch Fotos hinzufügen 
 - [ ] P10b aktuell
 	- [ ] noch Fotos hinzufügen 
