@@ -308,7 +308,7 @@
 
 - [ ] Handtuch in Wäsche 
 - [ ] Gesicht waschen
-- [ ] Zähne putzen
+- [ ] Zähne putzen/
 - [ ] Geodreieck kleben 
 	- [x] aus Rucksack holen
 	- [ ] kleben
