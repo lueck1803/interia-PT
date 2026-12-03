@@ -310,7 +310,7 @@
 - [ ] Paket öffnen 
 	- [x] HDMI Kabel 
 	- [x] Selfie Stick 
-	- [ ] Ladegerät 
+	- [x] Ladegerät 
 - [x] Gesicht waschen
 - [x] Zähne putzen
 - [ ] Geodreieck kleben 
