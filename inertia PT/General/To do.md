@@ -319,7 +319,7 @@
 - [ ] definitiv Schülern mehr Druck machen
 - [ ] klarer und konsequenter sein
 - [ ] Deadlines einfordern 
-- [ ] Punkte Skala Mathe Wettbewerb in Gruppe schicken 
+- [x] Punkte Skala Mathe Wettbewerb in Gruppe schicken 
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
 
 
