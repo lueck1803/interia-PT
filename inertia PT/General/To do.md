@@ -306,7 +306,7 @@
 	- [ ] zusammen legen
 
 
-
+- [ ] Handtuch in Wäsche 
 - [ ] Gesicht waschen
 - [ ] Zähne putzen
 - [ ] Geodreieck kleben 
