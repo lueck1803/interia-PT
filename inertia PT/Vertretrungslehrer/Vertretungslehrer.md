@@ -363,7 +363,7 @@ Das Verb **"helfen"** verlangt immer den **Dativ** für die Person, der geholfen
 - **"der Mutter"** ist das **indirekte Objekt** (Dativobjekt), also die Person, der geholfen wird.
 
 Die Präposition **"bei"** verlangt ebenfalls den **Dativ**.
-
+ %% fold %%
 - **"der Hausarbeit"** ist das **Objekt der Präposition "bei"** und steht daher auch im Dativ.
 
 In dem Satz „Ich helfe der Mutter bei der Hausarbeit“ stehen beide Wörter ==im **Dativ** (dem 3. Fall)==. [1](https://www.grundschulkoenig.de/die-4-faelle/?srsltid=AfmBOopWSYOGbQjmONILAl0plv-lYIQnqhNzW1FfYqsGWdHuNR1LBg-C)
@@ -488,7 +488,7 @@ in den anderen Fällen bleibt der Artikel erhalten
 - Mitarbeit:
 	- noble, sara, daisy, ömer, lisa marie gut
 	- hasenat und sherin haben hefte draußen gehabt, haben aber nichts gemacht  %% fold %%
-	- rest Katastrophe: %% fold %%
+	- rest Katastrophe:
 		- finlay: bewirft mich und andere 
 		- anas
 		- rayan und glordi bewerfen delsa
