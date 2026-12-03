@@ -310,6 +310,14 @@
 - [ ] Geodreieck kleben 
 	- [x] aus Rucksack holen
 - [ ] Mathewettbewerbe einscannen
+- [ ] Portfolios an Frau Einicke schicken
+	- [ ] Elias
+	- [ ] Maya
+	- [ ] Lina
+	- [ ] Samiha
+- [ ] Schrottwichteln 
+	- [ ] wen habe ich?
+	- [ ] was gebe ich?
 - [ ] was ist mit meiner Amazon Lieferung?
 - [ ] Rucksack aussaugen
 - [ ] papier aus Rucksack und wegräumen
@@ -318,6 +326,19 @@
 - [ ] Kaffee auffüllen 
 - [ ] vor der Heizung saugen 
 - [ ] Toilette putzen 
+- [ ] Mail von Jamil: %% fold %%
+    Liebe Kolleginnen und Kollegen, %% fold %%
+	in der 2. Pause am 02.12. wurde das Rolltor des Kiosks beschädigt. Die Befestigung auf einer Seite wurde fast vollständig aus der Wand gerissen. %% fold %%
+	
+	Aus diesem Grund bleibt das Schülercafé in den Pausen bis zur Reparatur, mindestens aber bis zu den Weihnachtsferien, geschlossen. Die Maßnahme dient vorrangig der Sicherheit und dem Schutz unserer Schülerinnen und Schüler sowie dem Schutz des Kiosks.
+	
+	Aufsichten, die bisher im Schülercafé eingesetzt waren, werden bei Bedarf als Vertretungsaufsichten eingesetzt. Bitte beachtet dazu die Angaben im Vertretungsplan.
+	
+	Die Schülerinnen und Schüler werden von uns informiert. Der Vorfall wird derzeit aufgearbeitet.
+	
+	Viele Grüße
+	Jamil
+
 - [x] Schere gerade biegen 
 - [ ] <font color="#ff0000">morgen 5a auch in 1./2.</font>
 - [ ] Notizen für Gespräche mit Mentees machen 
@@ -329,18 +350,14 @@
 - [ ] definitiv Schülern mehr Druck machen
 - [ ] klarer und konsequenter sein
 - [ ] Deadlines einfordern 
-- [x] Punkte Skala Mathe Wettbewerb in Gruppe schicken 
-- [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
-
-
 
 
 - [ ] tastatur wischen
 - [ ] sport
 
-
-- [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen 
-- [ ] Bewertungsbogen für präsi besorgen 
+ %% fold %%
+- [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen  %% fold %%
+- [ ] Bewertungsbogen für präsi besorgen  %% fold %%
 	- bas Schulportal? ⟹ nein
 	- liegt in den Räumen aus
 - [ ] mit mentees über präsi sprechen 
@@ -352,7 +369,7 @@
 - [ ] wann bekomme ich nächstes landes Ticket?
 - [ ] Meditation, Ordnung und Reduktion 
 
-- [ ] M8b heute ergänzen
+- [ ] M8b heute ergänzen %% fold %%
 - [x] M8b aktuell 
 	- [ ] noch Fotos hinzufügen  %% fold %%
 - [x] P8b aktuell  %% fold %%
@@ -369,7 +386,7 @@
 	- [ ] noch Fotos hinzufügen 
 - [ ] M5a aktuell 
 	- [ ] noch Fotos hinzufügen 
-- [ ] Briefkasten 
+- [x] Briefkasten 
 - [ ] anna wegen dem Link fragen
 - [ ] Toilette putzen  %% fold %%
 - [ ] AOK anrufen, wegen Pflichtversicherung herausgefallen
@@ -434,23 +451,22 @@
 	- [x] abheften
 - [ ] in das curriculum für mathe 5te klasse schauen
 - [ ] Portemonnaie nähen
-- [ ] Zeug so packen dass ich von der Schule direkt zum Nordbahnhof fahren kann. 13:15
 - [ ] Reparatur Anleitung für Maus anschauen 
 	- [ ] testen ob man mit Heißluft Fön die pads lösen kann
 - [ ] Multimeter aufschrauben und checken
 	- [ ] warum steht da immer 200 mA oder mV und nicht 100. Ist das der maximal Wert 
 - [ ] Mathe-Wettbewerbe 18 bis 21 anschauen und mich für einen entscheiden
-- [ ] allen nochmal sagen dass sie mir ihr Portfolio digital schicken müssen
+- [x] allen nochmal sagen dass sie mir ihr Portfolio digital schicken müssen
 	- [ ] checken welche ich digital habe
 	- [x] elias
 	- [x] lina
 		- [x] (hat sie mir auch die Gliederung geschickt?)
 		- [x] Dateien zusammen führen 
-	- [ ] samiha
-		- [ ] Deckblatt 
-		- [ ] Kurzbeschreibung 
-	- [ ] Maya 
-		- [ ] komplett 
+	- [x] samiha
+		- [x] Deckblatt 
+		- [x] Kurzbeschreibung 
+	- [x] Maya 
+		- [x] komplett 
 - [ ] Spülmaschine ausräumen 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
 - [ ] Carnivoren gießen 
