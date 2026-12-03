@@ -311,7 +311,6 @@
 - [ ] Kaffee auffüllen 
 - [ ] vor der Heizung saugen 
 - [ ] Toilette putzen 
-- [x] tablet für Viktoria mit google übersetzer/google lense bereitlegen
 - [ ] Schere gerade biegen 
 - [ ] <font color="#ff0000">morgen 5a auch in 1./2.</font>
 - [ ] Notizen für Gespräche mit Mentees machen 

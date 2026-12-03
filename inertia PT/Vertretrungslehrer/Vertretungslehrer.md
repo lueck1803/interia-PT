@@ -355,7 +355,7 @@ In dem Satz **"Ich helfe der Mutter bei der Hausarbeit."** stehen die Wörter wi
 
 - **"der Mutter"** → **Dativ**
 - **"der Hausarbeit"** → **Dativ**
-
+ %% fold %%
 ###### Warum?
 
 Das Verb **"helfen"** verlangt immer den **Dativ** für die Person, der geholfen wird.
