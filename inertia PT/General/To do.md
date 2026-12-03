@@ -315,7 +315,7 @@
 - [ ] Schrottwichteln 
 	- [ ] wen habe ich?
 	- [ ] was gebe ich?
-- [ ] was ist mit meiner Amazon Lieferung?
+- [x] was ist mit meiner Amazon Lieferung?
 - [ ] Mathehefter sortieren %% fold %%
 	- [ ] Trennen nach 5 und 8 %% fold %%
 	- [ ] Mathewettbewerb raus
@@ -323,7 +323,7 @@
 - [ ] papier aus Rucksack und wegräumen
 - [ ] Mathewettbewerb aus Rucksack und sortieren
 - [ ] Platz neben Drucker aufräumen
-- [ ] Kaffee auffüllen 
+- [x] Kaffee auffüllen 
 - [ ] vor der Heizung saugen 
 - [ ] Toilette putzen  %% fold %%
 - [ ] Mail von Jamil: %% fold %%
