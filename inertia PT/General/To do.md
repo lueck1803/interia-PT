@@ -310,6 +310,10 @@
 - [ ] Geodreieck kleben 
 	- [x] aus Rucksack holen
 - [ ] Mathewettbewerbe einscannen
+- [ ] Mathewettbewerb Lösungen und Bewertungen
+	- [ ] Takerklammern
+	- [ ] schneiden
+	- [ ] einscannen
 - [x] Portfolios an Frau Einicke schicken
 	- [x] Elias
 	- [x] Maya
@@ -319,13 +323,16 @@
 	- [ ] wen habe ich?
 	- [ ] was gebe ich?
 - [ ] was ist mit meiner Amazon Lieferung?
+- [ ] Mathehefter sortieren
+	- [ ] Trennen nach 5 und 8
+	- [ ] Mathewettbewerb raus
 - [ ] Rucksack aussaugen
 - [ ] papier aus Rucksack und wegräumen
 - [ ] Mathewettbewerb aus Rucksack und sortieren
 - [ ] Platz neben Drucker aufräumen
 - [ ] Kaffee auffüllen 
 - [ ] vor der Heizung saugen 
-- [ ] Toilette putzen 
+- [ ] Toilette putzen  %% fold %%
 - [ ] Mail von Jamil: %% fold %%
     Liebe Kolleginnen und Kollegen, %% fold %%
 	in der 2. Pause am 02.12. wurde das Rolltor des Kiosks beschädigt. Die Befestigung auf einer Seite wurde fast vollständig aus der Wand gerissen. %% fold %%
