@@ -318,10 +318,6 @@
 - [ ] Deadlines einfordern 
 - [ ] Punkte Skala Mathe Wettbewerb in Gruppe schicken 
 - [ ] dort nochmal die Aufgaben anschauen - welche möchte ich mit 8a besprechen
-- [ ] mathewettbewerb nach drucken
-	- [ ] 2 mal 2019
-	- [ ] 4 mal 2020
-	- [ ] 3 mal 2022
 
 - [ ] mir so nen bewertungsbogen für die Präsi kopieren
 - [ ] tablet für Viktoria mit google übersetzer/google lense bereitlegen
@@ -361,7 +357,7 @@
 - [ ] M8a aktuell 
 	- [ ] noch Fotos hinzufügen 
 - [ ] P8a aktuell 
-	- [ ] noch Fotos hinzufügen 
+	- [ ] noch Fotos hinzufügen  %% fold %%
 - [ ] P8c aktuell  %% fold %%
 	- [ ] noch Fotos hinzufügen  %% fold %%
 - [ ] P10a aktuell
