@@ -307,6 +307,7 @@
 
 
 - [ ] Handtuch in Wäsche 
+- [ ] Paket öffnen 
 - [x] Gesicht waschen
 - [x] Zähne putzen
 - [ ] Geodreieck kleben 
