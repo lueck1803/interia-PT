@@ -307,6 +307,7 @@
 
 
 - [ ] Handtuch in Wäsche 
+- [ ] langes usb c Kabel wieder zur Lampe 
 - [ ] Paket öffnen 
 	- [x] HDMI Kabel 
 	- [x] Selfie Stick 
