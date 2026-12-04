@@ -353,9 +353,7 @@
 	Viele Grüße
 	Jamil
 
-- [ ] <font color="#ff0000">morgen 5a auch in 1./2.</font>
 - [ ] Notizen für Gespräche mit Mentees machen 
-- [ ] Einkauf eintragen 
 - [ ] Schmelzsicherungen
 - [ ] Akteneintrag 
 	- [ ] Elias
@@ -364,7 +362,7 @@
 - [ ] klarer und konsequenter sein
 - [ ] Deadlines einfordern 
 
-
+ %% fold %%
 - [ ] tastatur wischen %% fold %%
 	- [ ] Laptop %% fold %%
 	- [ ] PC
