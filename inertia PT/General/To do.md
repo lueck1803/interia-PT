@@ -307,6 +307,7 @@
 
 
 - [ ] Zähne putzen
+- [ ] Vitamin D, b12 und zink nehmen 
 - [x] Ali Aktennotiz 
 - [x] Ceranfeld 
 - [ ] Carnivoren gießen
