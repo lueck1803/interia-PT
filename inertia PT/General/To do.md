@@ -306,9 +306,11 @@
 	- [ ] zusammen legen
 
 
-- [ ] Ali Eltern anrufen und Aktennotiz 
-- [x] boxen aufladen 
+- [ ] Ali 
+	- [ ] Eltern anrufen
+	- [x] Aktennotiz 
 - [ ] Ceranfeld 
+- [ ] Carnivoren gießen
 - [ ] Thermometer ausprobieren 
 - [ ] links zu den physik Ordnern ins Schulportal 
 - [ ] Fotos von Prüfung ins Schulportal 
@@ -316,25 +318,14 @@
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal 
 - [ ] spannstab schwarze gitarre lockern
 - [ ] Handtuch in Wäsche 
-- [x] langes usb c Kabel wieder zur Lampe 
-- [x] Karton weg 
 - [ ] Einkaufswagen weg
-- [x] Duolingo Animationen aus 
-- [ ] Paket öffnen 
-	- [x] HDMI Kabel 
-	- Selfie Stick 
-		- [x] ausprobieren 
-	- Ladegerät
-		- funktioniert echt super und es ist ein tolles Kabel dabei 
-- [x] Gesicht waschen
-- [x] Zähne putzen
 - [ ] Geodreieck kleben 
-	- [x] aus Rucksack holen
+	- [x] aus Rucksack holen %% fold %%
 	- [ ] kleben
 - [ ] Schrottwichteln 
-	- [ ] wen habe ich?
-	- [ ] was gebe ich?
-- [x] was ist mit meiner Amazon Lieferung?
+	- [ ] wen habe ich? %% fold %%
+	- [ ] was gebe ich? %% fold %%
+- [x] was ist mit meiner Amazon Lieferung? %% fold %%
 - [ ] Mathehefter sortieren %% fold %%
 	- [ ] Trennen nach 5 und 8 %% fold %%
 	- [ ] Mathewettbewerb raus %% fold %%
@@ -342,7 +333,6 @@
 - [ ] papier aus Rucksack und wegräumen
 - [ ] Mathewettbewerb aus Rucksack und sortieren
 - [ ] Platz neben Drucker aufräumen
-- [x] Kaffee auffüllen 
 - [ ] vor der Heizung saugen 
 - [ ] Toilette putzen  %% fold %%
 - [ ] Mail von Jamil: %% fold %%
@@ -358,7 +348,6 @@
 	Viele Grüße
 	Jamil
 
-- [x] Schere gerade biegen 
 - [ ] <font color="#ff0000">morgen 5a auch in 1./2.</font>
 - [ ] Notizen für Gespräche mit Mentees machen 
 - [ ] Einkauf eintragen 
