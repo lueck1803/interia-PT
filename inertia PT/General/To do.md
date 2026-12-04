@@ -307,7 +307,7 @@
 
 
 - [ ] Zähne putzen
-- [ ] Vitamin D, b12 und zink nehmen 
+- [x] Vitamin D, b12 und zink nehmen 
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"
 - [x] Ali Aktennotiz 
 - [x] Ceranfeld 
