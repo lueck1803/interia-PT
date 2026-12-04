@@ -327,9 +327,7 @@
 - [ ] Geodreieck kleben 
 	- [x] aus Rucksack holen %% fold %%
 	- [ ] kleben
-- [ ] Schrottwichteln 
-	- [ ] wen habe ich? %% fold %%
-	- [ ] was gebe ich? %% fold %%
+- [x] Schrottwichteln 
 - [x] was ist mit meiner Amazon Lieferung? %% fold %%
 - [ ] Mathehefter sortieren %% fold %%
 	- [ ] Trennen nach 5 und 8 %% fold %%
