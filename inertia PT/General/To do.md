@@ -305,6 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
 - [ ] Ali Eltern anrufen und Aktennotiz 
 - [x] boxen aufladen 
 - [ ] Ceranfeld 
@@ -315,14 +316,14 @@
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal 
 - [ ] spannstab schwarze gitarre lockern
 - [ ] Handtuch in Wäsche 
-- [ ] langes usb c Kabel wieder zur Lampe 
-- [ ] Karton weg 
+- [x] langes usb c Kabel wieder zur Lampe 
+- [x] Karton weg 
 - [ ] Einkaufswagen weg
-- [ ] Duolingo Animationen aus 
+- [x] Duolingo Animationen aus 
 - [ ] Paket öffnen 
 	- [x] HDMI Kabel 
 	- Selfie Stick 
-		- [ ] ausprobieren 
+		- [x] ausprobieren 
 	- Ladegerät
 		- funktioniert echt super und es ist ein tolles Kabel dabei 
 - [x] Gesicht waschen
