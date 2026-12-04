@@ -307,9 +307,7 @@
 
 
 - [ ] Zähne putzen
-- [ ] Ali 
-	- [ ] Eltern anrufen
-	- [x] Aktennotiz 
+- [x] Ali Aktennotiz 
 - [ ] Ceranfeld 
 - [ ] Carnivoren gießen
 - [ ] Klamotten Berg 
@@ -355,9 +353,9 @@
 
 - [ ] Notizen für Gespräche mit Mentees machen 
 - [ ] Schmelzsicherungen
-- [ ] Akteneintrag 
-	- [ ] Elias
-	- [ ] Espen
+- [x] Akteneintrag 
+	- [x] Elias
+	- [x] Espen
 - [ ] definitiv Schülern mehr Druck machen
 - [ ] klarer und konsequenter sein
 - [ ] Deadlines einfordern 
