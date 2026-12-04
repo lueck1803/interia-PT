@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Ali 
+- [ ] Ali Eltern anrufen und Aktennotiz 
 - [ ] links zu den physik Ordnern ins Schulportal 
 - [ ] Fotos von Prüfung ins Schulportal 
 - [ ] Bilder von Tafel 
