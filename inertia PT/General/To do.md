@@ -311,6 +311,9 @@
 	- [x] Aktennotiz 
 - [ ] Ceranfeld 
 - [ ] Carnivoren gießen
+- [ ] Klamotten Berg 
+- [ ] Kragen Pulli weg 
+- [ ] Brett spülen
 - [ ] Thermometer ausprobieren 
 - [ ] links zu den physik Ordnern ins Schulportal 
 - [ ] Fotos von Prüfung ins Schulportal 
@@ -361,7 +364,7 @@
 
 
 - [ ] tastatur wischen %% fold %%
-	- [ ] Laptop
+	- [ ] Laptop %% fold %%
 	- [ ] PC
 - [ ] sport
 
