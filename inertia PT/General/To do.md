@@ -306,7 +306,9 @@
 	- [ ] zusammen legen
 
 - [ ] Ali Eltern anrufen und Aktennotiz 
-- [ ] boxen aufladen 
+- [x] boxen aufladen 
+- [ ] Ceranfeld 
+- [ ] Thermometer ausprobieren 
 - [ ] links zu den physik Ordnern ins Schulportal 
 - [ ] Fotos von Prüfung ins Schulportal 
 - [ ] Bilder von Tafel 
