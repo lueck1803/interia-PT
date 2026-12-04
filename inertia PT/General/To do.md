@@ -380,7 +380,7 @@
 - [ ] Meditation, Ordnung und Reduktion 
 
 - [ ] M8b heute ergänzen %% fold %%
-- [x] M8b aktuell 
+- [x] M8b aktuell  %% fold %%
 	- [ ] noch Fotos hinzufügen  %% fold %%
 - [x] P8b aktuell  %% fold %%
 	- [ ] noch Fotos hinzufügen  %% fold %%
