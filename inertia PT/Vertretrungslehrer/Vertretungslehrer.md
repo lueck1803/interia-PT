@@ -334,7 +334,7 @@ In dem Satz **"Das Mädchen kümmert sich um das Pony."** steht **"Pony"** im **
 - **Akkusativ:** _das Pony_ (Objekt, z. B. _"Sie streichelt das Pony."_)
 ##### 6. *Wir fahren mit dem Schiff zu einer Insel*
 In dem Satz _"Wir fahren mit dem Schiff zu einer Insel"_ steht das Wort "Insel" im **Dativ**. [1](https://www.verbformen.de/deklination/substantive/Insel.htm), [2](https://berlinoschule.com/prepositions-of-time-and-place/)
-
+ %% fold %%
 Hier sind die grammatikalischen Gründe:
 
 - **Präposition:** Das Wort "zu" ist eine feste Dativpräposition. Sie verlangt immer den dritten Fall (Wem-Fall).
