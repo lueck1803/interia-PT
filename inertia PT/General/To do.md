@@ -314,7 +314,8 @@
 - [ ] Klamotten Berg 
 - [ ] Kragen Pulli weg 
 - [ ] Brett spülen
-- [ ] Thermometer ausprobieren 
+- [x] Thermometer ausprobieren 
+- [ ] tomaten und Zucchini waschen 
 - [ ] links zu den physik Ordnern ins Schulportal 
 - [ ] Fotos von Prüfung ins Schulportal 
 - [ ] Bilder von Tafel 
