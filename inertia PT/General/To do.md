@@ -368,9 +368,6 @@
 
  %% fold %%
 - [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen  %% fold %%
-- [ ] Bewertungsbogen für präsi besorgen  %% fold %%
-	- bas Schulportal? ⟹ nein %% fold %%
-	- [ ] liegt in den Räumen aus
 - [ ] mit mentees über präsi sprechen  %% fold %%
 	- [ ] samiha 
 	- [ ] lina
