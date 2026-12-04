@@ -306,7 +306,10 @@
 	- [ ] zusammen legen
 
 
-- [ ] links zu den physik Ordnern ins s
+- [ ] links zu den physik Ordnern ins Schulportal 
+- [ ] Fotos von Prüfung ins Schulportal 
+- [ ] Bilder von Tafel 
+- [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal 
 - [ ] spannstab schwarze gitarre lockern
 - [ ] Handtuch in Wäsche 
 - [ ] langes usb c Kabel wieder zur Lampe 
