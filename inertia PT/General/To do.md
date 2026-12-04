@@ -308,11 +308,11 @@
 
 - [ ] Zähne putzen
 - [x] Ali Aktennotiz 
-- [ ] Ceranfeld 
+- [x] Ceranfeld 
 - [ ] Carnivoren gießen
 - [ ] Klamotten Berg 
 - [ ] Kragen Pulli weg 
-- [ ] Brett spülen
+- [x] Brett spülen
 - [x] Thermometer ausprobieren 
 - [ ] tomaten und Zucchini waschen 
 - [ ] links zu den physik Ordnern ins Schulportal 
@@ -320,7 +320,7 @@
 - [ ] Bilder von Tafel 
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal 
 - [ ] spannstab schwarze gitarre lockern
-- [ ] Handtuch in Wäsche 
+- [x] Handtuch in Wäsche 
 - [ ] Einkaufswagen weg
 - [ ] Geodreieck kleben 
 	- [x] aus Rucksack holen %% fold %%
