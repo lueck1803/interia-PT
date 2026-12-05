@@ -315,7 +315,8 @@
 
 - [ ] tastatur wischen
 - [x] handtücher wechseln
-- [ ] sofa decken
+- [ ] sofa decken richten 
+- [ ] Kraftsport 
 - [ ] staub saugen
 - [ ] wischen 
 - [ ] Pesto austragen 
