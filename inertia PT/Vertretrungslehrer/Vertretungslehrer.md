@@ -359,7 +359,7 @@ In dem Satz **"Ich helfe der Mutter bei der Hausarbeit."** stehen die Wörter wi
 ###### Warum?
 
 Das Verb **"helfen"** verlangt immer den **Dativ** für die Person, der geholfen wird.
-
+ %% fold %%
 - **"der Mutter"** ist das **indirekte Objekt** (Dativobjekt), also die Person, der geholfen wird.
 
 Die Präposition **"bei"** verlangt ebenfalls den **Dativ**.
