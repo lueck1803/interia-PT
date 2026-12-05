@@ -361,7 +361,7 @@
 - [ ] tastatur wischen
 	- [ ] Laptop %% fold %%
 	- [ ] PC
-- [ ] sport
+- [ ] sport %% fold %%
 
  %% fold %%
 - [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen  %% fold %%
