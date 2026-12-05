@@ -312,6 +312,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] bass
 - [ ] tastatur wischen
 - [ ] Duschen+rasieren 
 - [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
