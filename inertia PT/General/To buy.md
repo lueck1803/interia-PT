@@ -25,8 +25,8 @@
 ## Jetzt
 - Einkaufswagen 
 - [ ] pizza pizza pizaa
-- [ ] äpfel
-- [ ] bananen
+- [x] äpfel
+- [x] bananen
 - [ ] saft
 - [x] Kaffee?
 - [x] Toast 
