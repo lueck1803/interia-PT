@@ -336,7 +336,7 @@
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal 
 - [ ] spannstab schwarze gitarre lockern
 - [ ] Einkaufswagen weg
-- [ ] Geodreieck kleben 
+- [ ] Geodreieck kleben  %% fold %%
 	- [x] aus Rucksack holen %% fold %%
 	- [ ] kleben
 - [ ] Mathehefter sortieren %% fold %%
