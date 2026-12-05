@@ -308,7 +308,6 @@
 
 - [ ] helle 30° Wäsche
 	- [x] anstellen 
-	- [ ] nochmal anstellen
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
@@ -339,7 +338,7 @@
 - [ ] Bilder von Tafel 
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal 
 - [ ] spannstab schwarze gitarre lockern
-- [ ] Einkaufswagen weg
+- [ ] Einkaufswagen weg %% fold %%
 - [ ] Geodreieck kleben  %% fold %%
 	- [x] aus Rucksack holen %% fold %%
 	- [ ] kleben
