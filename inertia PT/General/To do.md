@@ -318,6 +318,7 @@
 	- [ ] kaufen
 	- [ ] gitarren Gurt 
 	- [ ] was ist mit dem Gutschein 
+	- [ ] plektren
 - [ ] tastatur wischen
 - [ ] Duschen+rasieren 
 - [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
