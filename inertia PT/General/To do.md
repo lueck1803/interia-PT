@@ -314,11 +314,11 @@
 
 
 - [ ] bass töne zum ruhigen part
-- [x] Harley Benton fannef frets 8saiter video schauen 
-	- [ ] kaufen
-	- [ ] gitarren Gurt 
+- [x] Harley Benton fannef frets 8saiter video schauen  %% fold %%
+	- [x] kaufen
+	- [x] gitarren Gurt 
 	- [ ] was ist mit dem Gutschein 
-	- [ ] plektren
+	- [x] plektren
 - [ ] tastatur wischen
 - [ ] Duschen+rasieren 
 - [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
