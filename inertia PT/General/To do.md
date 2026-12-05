@@ -313,6 +313,7 @@
 	- [ ] zusammen legen
 
 - [ ] tastatur wischen
+- [ ] Duschen+rasieren 
 - [x] handtücher wechseln
 - [ ] sofa decken richten 
 - [ ] Kraftsport 
