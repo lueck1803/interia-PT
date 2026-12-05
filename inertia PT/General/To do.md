@@ -314,7 +314,7 @@
 
 - [ ] tastatur wischen
 - [ ] Duschen+rasieren 
-- [ ] Arthur fragen ob ich bei dem Teil vor dem Solo 
+- [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
 - [x] handtücher wechseln
 - [ ] sofa decken richten 
 - [ ] Kraftsport 
