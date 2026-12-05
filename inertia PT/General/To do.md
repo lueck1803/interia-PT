@@ -307,12 +307,14 @@
 
 
 - [ ] helle 30° Wäsche
-	- [ ] anstellen 
+	- [x] anstellen 
+	- [ ] nochmal anstellen
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
 
+- [ ] handtücher wechseln
 - [ ] staub saugen
 - [ ] wischen 
 - [ ] Pesto austragen 
