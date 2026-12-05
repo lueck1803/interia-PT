@@ -391,7 +391,7 @@ In dem Satz „Ich helfe der Mutter bei der Hausarbeit“ stehen beide Wörter =
  %% fold %%
 Das Verb **"helfen"** verlangt immer den **Dativ** für die Person, der geholfen wird.
 
-- **"der Mutter"** ist das **indirekte Objekt** (Dativobjekt), also die Person, der geholfen wird.
+- **"der Mutter"** ist das **indirekte Objekt** (Dativobjekt), also die Person, der geholfen wird. %% fold %%
 
 Die Präposition **"bei"** verlangt ebenfalls den **Dativ**.
 
