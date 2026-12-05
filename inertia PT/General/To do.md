@@ -306,6 +306,9 @@
 	- [ ] zusammen legen
 
 
+- [ ] Pesto austragen 
+- [ ] Paket öffnen 
+- [ ] schneide aparat weg
 - [ ] unbedingt üben
 	- [ ] black waltz
 	- [ ] hereos to us 
@@ -323,13 +326,10 @@
 - [ ] Bilder von Tafel 
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal 
 - [ ] spannstab schwarze gitarre lockern
-- [x] Handtuch in Wäsche 
 - [ ] Einkaufswagen weg
 - [ ] Geodreieck kleben 
 	- [x] aus Rucksack holen %% fold %%
 	- [ ] kleben
-- [x] Schrottwichteln 
-- [x] was ist mit meiner Amazon Lieferung? %% fold %%
 - [ ] Mathehefter sortieren %% fold %%
 	- [ ] Trennen nach 5 und 8 %% fold %%
 	- [ ] Mathewettbewerb raus %% fold %%
