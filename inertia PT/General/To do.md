@@ -306,12 +306,15 @@
 	- [ ] zusammen legen
 
 
-- [ ] helle 30° Wäsche %% fold %%
+- [ ] helle 30° Wäsche
 	- [ ] anstellen 
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] staub saugen
+- [ ] wischen 
 - [ ] Pesto austragen 
 - [ ] Paket öffnen 
 - [ ] schneide aparat weg
@@ -376,7 +379,7 @@
  %% fold %%
 - [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen  %% fold %%
 - [ ] mit mentees über präsi sprechen  %% fold %%
-	- [ ] samiha 
+	- [ ] samiha  %% fold %%
 	- [ ] lina
 	- [ ] maya 
 	- [ ] Elias 
