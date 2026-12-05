@@ -314,7 +314,7 @@
 
 
 - [ ] bass töne zum ruhigen part
-- [ ] Harley Benton fannef frets 8saiter video schauen 
+- [x] Harley Benton fannef frets 8saiter video schauen 
 	- [ ] kaufen
 	- [ ] gitarren Gurt 
 	- [ ] was ist mit dem Gutschein 
