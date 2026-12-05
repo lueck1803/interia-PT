@@ -313,7 +313,7 @@
 	- [ ] zusammen legen
 
 
-- [ ] bass töne zum ruhigen part
+- [x] bass töne zum ruhigen part
 - [x] Harley Benton fannef frets 8saiter video schauen  %% fold %%
 	- [x] kaufen
 	- [x] gitarren Gurt 
