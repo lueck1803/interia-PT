@@ -309,7 +309,7 @@
 - [ ] helle 30° Wäsche
 	- [x] anstellen 
 	- [x] schleudern 
-	- [ ] aufhängen 
+	- [x] aufhängen 
 	- [ ] zusammen legen
 
 

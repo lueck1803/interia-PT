@@ -24,7 +24,7 @@
 # Aldi
 ## Jetzt
 - Einkaufswagen 
-- [ ] pizza pizza pizaa
+- [x] pizza pizza pizaa
 - [x] äpfel
 - [x] bananen
 - [x] saft
