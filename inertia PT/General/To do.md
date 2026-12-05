@@ -306,16 +306,13 @@
 	- [ ] zusammen legen
 
 
-- [x] Zähne putzen
-- [x] Vitamin D, b12 und zink nehmen 
+- [ ] Zähne putzen
+- [ ] Fingernägel
+- [ ] spazieren
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"
-- [x] Ali Aktennotiz 
-- [x] Ceranfeld 
 - [ ] Carnivoren gießen
 - [ ] Klamotten Berg 
 - [ ] Kragen Pulli weg 
-- [x] Brett spülen
-- [x] Thermometer ausprobieren 
 - [ ] tomaten und Zucchini waschen 
 - [ ] links zu den physik Ordnern ins Schulportal 
 - [ ] Fotos von Prüfung ins Schulportal 
