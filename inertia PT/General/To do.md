@@ -306,6 +306,10 @@
 	- [ ] zusammen legen
 
 
+- [ ] unbedingt üben
+	- [ ] black waltz
+	- [ ] hereos to us 
+- [ ] vielleicht noch wat is denn los mit dir anschauen
 - [ ] Zähne putzen
 - [ ] Fingernägel
 - [ ] spazieren

@@ -24,7 +24,10 @@
 # Aldi
 ## Jetzt
 - Einkaufswagen 
-- [ ] Kaffee?
+- [ ] pizza pizza pizaa
+- [ ] äpfel
+- [ ] bananen
+- [x] Kaffee?
 - [x] Toast 
 - [x] Aufstrich 
 - [x] Schmelzkäse Scheiben 
