@@ -306,6 +306,12 @@
 	- [ ] zusammen legen
 
 
+- [ ] helle 30° Wäsche %% fold %%
+	- [ ] anstellen 
+	- [ ] schleudern 
+	- [ ] aufhängen 
+	- [ ] zusammen legen
+
 - [ ] Pesto austragen 
 - [ ] Paket öffnen 
 - [ ] schneide aparat weg
