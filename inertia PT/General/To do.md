@@ -314,7 +314,7 @@
 
 
 - [ ] bass töne zum ruhigen part
-- [ ] Harley Benton fannef frets 8daite
+- [ ] Harley Benton fannef frets 8daiter
 - [ ] tastatur wischen
 - [ ] Duschen+rasieren 
 - [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
