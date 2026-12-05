@@ -313,7 +313,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
+- [ ] tastatur wischen
 - [x] handtücher wechseln
 - [ ] sofa decken
 - [ ] staub saugen
