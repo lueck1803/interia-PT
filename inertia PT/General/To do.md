@@ -314,7 +314,8 @@
 	- [ ] zusammen legen
 
 
-- [ ] handtücher wechseln
+- [x] handtücher wechseln
+- [ ] sofa decken
 - [ ] staub saugen
 - [ ] wischen 
 - [ ] Pesto austragen 
