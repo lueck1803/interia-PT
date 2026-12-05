@@ -307,7 +307,7 @@
 
 
 - [ ] helle 30° Wäsche %% fold %%
-	- [ ] anstellen 
+	- [x] anstellen 
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
