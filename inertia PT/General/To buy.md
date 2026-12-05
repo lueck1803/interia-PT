@@ -27,6 +27,7 @@
 - [ ] pizza pizza pizaa
 - [ ] äpfel
 - [ ] bananen
+- [ ] saft
 - [x] Kaffee?
 - [x] Toast 
 - [x] Aufstrich 
