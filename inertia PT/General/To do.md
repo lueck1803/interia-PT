@@ -309,7 +309,7 @@
 - [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
 	- [ ] nochmal Äquivalenzumformung an die Tafel 
 	- [ ] wie gehe ich mit Ungleichungen um Seite in der Formelsammlung 
-		- [ ] was ist mit teilen durch bruch? ⟹binomi
+		- [ ] was ist mit teilen durch bruch? ⟹<font color="#ff69b4">binomi</font>
 	- [ ] Formelsammlung einscannen 
 	- [ ] Aufgabenblatt zu wie baue ich aus Text eine Gleichung 
 		- [ ] von der Arbeit vom lukas
