@@ -607,7 +607,7 @@ Falls Vortrag gehalten wird, ändert sich das nochmal.
 	- [ ] darf man die AfD wählen? darf man Vertretern der AfD eine "Bühne bieten"? Ist rechts sein teil es demokratischen Spektrums? Ist es Links sein? was ist das überhaupt?
 	- [ ] medizinische studien:
 		- [ ] ist es ethisch vertretbar einer gruppe ein Placebo zu geben
-		- [ ] Wann ist das ok, wann ist das nicht ok?
+		- [ ] Wann ist das ok, wann ist das nicht ok? %% fold %%
 	- [ ] ein film / ausschnitt aus einer diskussion zeigen
 - [ ] Ethik Arbeit anschauen
 ### Gedankenexperimente
