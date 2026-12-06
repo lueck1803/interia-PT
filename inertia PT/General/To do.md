@@ -308,7 +308,7 @@
 - [x] Essen 
 - [x] Nudeln kochen 
 - [x] Wasserkocher entkalken 
-- [ ] Nudeln austragen 
+- [x] Nudeln austragen 
 - [x] Erbsen kochen 
 - [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
 	- [ ] sef deshalb schreiben⟹geht nicht er hat kein Handy
