@@ -363,7 +363,7 @@
 	- [ ] black waltz
 	- [ ] hereos to us 
 - [ ] vielleicht noch wat is denn los mit dir anschauen
-- [x] tomaten und Zucchini waschen 
+- [x] tomaten und Zucchini waschen  %% fold %%
  %% fold %%
 - [ ] Geodreieck kleben  %% fold %%
 	- [x] aus Rucksack holen %% fold %%
