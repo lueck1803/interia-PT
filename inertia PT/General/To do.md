@@ -330,6 +330,7 @@
 		- [ ] Melanie 
 		- [ ] daria
 		- [ ] Abdi 
+		- Shanaja <font color="#ff0000">1</font>
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
 - [x] spazieren
 - [x] rote box aufladen 
