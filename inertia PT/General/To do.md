@@ -312,7 +312,7 @@
 - [ ] Zeug in den Backofen 
 
 - [ ] 30° Wäsche mit Kuschelsocken 
-	- [ ] anstellen 
+	- [x] anstellen 
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
