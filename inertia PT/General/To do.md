@@ -306,6 +306,9 @@
 	- [ ] zusammen legen
 
 - [ ] Essen 
+- [ ] spazieren
+- [ ] Einkaufswagen weg 
+- [ ] Restmüll weg 
 - [ ] brett spülen 
 - [ ] Papiermüll 
 - [ ] tastatur wischen
@@ -331,27 +334,20 @@
 - [ ] Kraftsport 
 - [ ] staub saugen
 - [ ] wischen 
-- [x] Pesto austragen 
-- [x] Paket öffnen 
-- [x] schneide aparat weg
 - [ ] unbedingt üben
 	- [ ] black waltz
 	- [ ] hereos to us 
 - [ ] vielleicht noch wat is denn los mit dir anschauen
 - [ ] Zähne putzen
-- [x] Fingernägel
-- [ ] spazieren
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"
 - [ ] Carnivoren gießen
 - [ ] Klamotten Berg 
-- [x] Kragen Pulli weg 
 - [ ] tomaten und Zucchini waschen 
 - [ ] links zu den physik Ordnern ins Schulportal 
 - [ ] Fotos von Prüfung ins Schulportal  %% fold %%
 - [ ] Bilder von Tafel 
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal  %% fold %%
-- [ ] spannstab schwarze gitarre lockern
-- [ ] Einkaufswagen weg %% fold %%
+- [x] spannstab schwarze gitarre lockern %% fold %%
 - [ ] Geodreieck kleben  %% fold %%
 	- [x] aus Rucksack holen %% fold %%
 	- [ ] kleben
