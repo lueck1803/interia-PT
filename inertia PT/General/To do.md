@@ -305,11 +305,6 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [x] Essen 
-- [x] Nudeln kochen 
-- [x] Wasserkocher entkalken 
-- [x] Nudeln austragen 
-- [x] Erbsen kochen 
 - [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
 	- [ ] sef deshalb schreiben⟹geht nicht er hat kein Handy
 	- [ ] nochmal Äquivalenzumformung an die Tafel 
@@ -332,14 +327,7 @@
 		- Abdi <font color="#ff0000">2</font>
 		- Shanaja <font color="#ff0000">1</font>
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
-- [x] spazieren
-- [x] rote box aufladen 
-- [x] Fußnägel 
 - [ ] schwarze Gitarre wieder auf black waltz stimmen 
-- [x] nudeln kochen
-- [x] im Eingang saugen 
-- [x] guitar pro tabs schließen 
-- [x] Bart
 - [ ] links zu den physik Ordnern ins Schulportal  %% fold %%
 - [ ] Fotos von Prüfung ins Schulportal
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"%% fold %%
@@ -347,33 +335,14 @@
 - [ ] sofa decken richten 
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal  %% fold %%
 - [ ] Kraftsport 
-- [x] staub saugen
 - [ ] wischen 
-- [x] Einkaufswagen weg 
-- [x] Restmüll weg 
-- [x] Klamotten Berg 
-- [x] brett spülen 
-- [x] Papiermüll 
-- [x] Zeug in den Backofen 
-- [x] Spülmaschine ausräumen 
 - [ ] Carnivoren gießen
 - [ ] Wischwasser tauschen 
-- [x] andere Pflanzen gießen 
-- [x] Kaffeesatz
-- [x] Brühgruppe spülen 
-- [x] Zähne putzen
-- [x] Duschen+rasieren 
-- [x] tastatur wischen
-	- [x] Laptop %% fold %%
-	- [x] PC
-- [x] Dusche weiter schrubben 
-- [ ] Küche Wasserhahn 
-- [x] Fußabtreter vor der Tür
-- [x] Zitronen richtigen Platz 
-- [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen
-- [ ] Äpfel waschen 
-- [ ] Kohlrabi waschen 
-- [ ] Teichwasser auffüllen 
+- [ ] Küche Wasserhahn  %% fold %%
+- [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen %% fold %%
+- [ ] Äpfel waschen  %% fold %%
+- [ ] Kohlrabi waschen  %% fold %%
+- [ ] Teichwasser auffüllen  %% fold %%
  %% fold %%
 - [ ] 30° Wäsche mit Kuschelsocken  %% fold %%
 	- [x] anstellen  %% fold %%
