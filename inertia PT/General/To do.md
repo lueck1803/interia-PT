@@ -327,6 +327,7 @@
 - [ ] Küche Wasserhahn 
 - [ ] Fußabtreter vor der Tür
 - [ ] Zitronen richtigen Platz 
+- [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen
 
 - [ ] 30° Wäsche mit Kuschelsocken 
 	- [x] anstellen 
