@@ -308,6 +308,7 @@
 - [x] Essen 
 - [ ] Nudeln kochen 
 - [ ] Wasserkocher entkalken 
+- [ ] Erbsen kochen 
 - [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
 	- [ ] sef deshalb schreiben
 	- [ ] nochmal Äquivalenzumformung an die Tafel 
