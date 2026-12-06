@@ -329,11 +329,12 @@
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
 - [x] spazieren
 - [ ] rote box aufladen 
+- [ ] Fußnägel 
 - [ ] schwarze Gitarre wieder auf black waltz stimmen 
 - [ ] nudeln kochen
 - [ ] im Eingang saugen 
 - [ ] guitar pro tabs schließen 
-- [ ] Bart
+- [x] Bart
 - [ ] links zu den physik Ordnern ins Schulportal  %% fold %%
 - [ ] Fotos von Prüfung ins Schulportal
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"%% fold %%
