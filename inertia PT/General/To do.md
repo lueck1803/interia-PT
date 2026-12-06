@@ -325,11 +325,11 @@
 		- [ ] 8a
 		- [ ] 8b
 	- [ ] 5 Leute korrigieren
-		- [ ] anas
+		- anas <font color="#ff0000">3</font>
 		- [ ] mia
 		- [ ] Melanie 
 		- [ ] daria
-		- [ ] Abdi 
+		- Abdi <font color="#ff0000">2</font>
 		- Shanaja <font color="#ff0000">1</font>
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
 - [x] spazieren
@@ -374,7 +374,7 @@
 - [ ] Äpfel waschen 
 - [ ] Kohlrabi waschen 
 - [ ] Teichwasser auffüllen 
-
+ %% fold %%
 - [ ] 30° Wäsche mit Kuschelsocken  %% fold %%
 	- [x] anstellen  %% fold %%
 	- [x] schleudern 
