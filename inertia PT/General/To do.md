@@ -334,7 +334,7 @@
 
 - [ ] 30° Wäsche mit Kuschelsocken 
 	- [x] anstellen 
-	- [ ] schleudern 
+	- [x] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
