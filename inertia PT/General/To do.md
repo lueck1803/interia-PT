@@ -311,7 +311,9 @@
 	- [ ] wie gehe ich mit Ungleichungen um Seite in der Formelsammlung 
 	- [ ] Formelsammlung einscannen 
 	- [ ] Aufgabenblatt zu wie baue ich aus Text eine Gleichung 
-		- [ ] von der 
+		- [ ] von der Arbeit vom lukas
+		- [ ] Buch 
+		- [ ] Mathe-Wettbewerbe
 - [ ] Mathewettbewerb korrigieren
 	- [ ] Notendatei für Mathewettbewerb anlegen
 		- [ ] 8a
