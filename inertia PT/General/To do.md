@@ -328,6 +328,8 @@
 - [ ] Fußabtreter vor der Tür
 - [ ] Zitronen richtigen Platz 
 - [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen
+- [ ] Äpfel waschen 
+- [ ] Kohlrabi waschen 
 
 - [ ] 30° Wäsche mit Kuschelsocken 
 	- [x] anstellen 
