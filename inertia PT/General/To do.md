@@ -299,11 +299,17 @@
 - <font color="#7cfc00">Selbstbefreiung hören</font> 
 - <font color="#00fa9a">Geschnipselte Äpfel</font> sind immer so <font color="#ff3d3d">schnell weg gefuttert</font>
 - <font color="#00b0f0">den Vertretungsplan checken</font>
-- [ ] Wäsche
+- [ ] Wäsche %% fold %%
 	- [ ] anstellen 
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
+
+- [ ] Essen 
+- [ ] brett spülen 
+- [ ] Papiermüll 
+- [ ] tastatur wischen
+- [ ] Zeug in den Backofen 
 
 - [ ] 30° Wäsche mit Kuschelsocken 
 	- [ ] anstellen 
@@ -312,16 +318,13 @@
 	- [ ] zusammen legen
 
 
-- [ ] helle 30° Wäsche
-	- [x] anstellen 
-	- [x] schleudern 
+- [ ] helle 30° Wäsche %% fold %%
+	- [x] anstellen  %% fold %%
+	- [x] schleudern  %% fold %%
 	- [x] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Essen 
-- [ ] brett spülen 
  %% fold %%
-- [ ] tastatur wischen
 - [ ] Duschen+rasieren 
 - [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
 - [ ] sofa decken richten 
@@ -346,7 +349,7 @@
 - [ ] links zu den physik Ordnern ins Schulportal 
 - [ ] Fotos von Prüfung ins Schulportal  %% fold %%
 - [ ] Bilder von Tafel 
-- [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal 
+- [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal  %% fold %%
 - [ ] spannstab schwarze gitarre lockern
 - [ ] Einkaufswagen weg %% fold %%
 - [ ] Geodreieck kleben  %% fold %%
