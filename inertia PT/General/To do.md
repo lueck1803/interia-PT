@@ -311,10 +311,22 @@
 	- [ ] Notendatei für Mathewettbewerb anlegen
 		- [ ] 8a
 		- [ ] 8b
-	- [ ] 
+	- [ ] 5 Leute korrigieren
+	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
 - [ ] spazieren
+- [ ] Bart
+- [ ] links zu den physik Ordnern ins Schulportal  %% fold %%
+- [ ] Fotos von Prüfung ins Schulportal
+- [ ] Akteneintragsversion machen mit "anderer Schüler/kind"%% fold %%
+- [ ] Bilder von Tafel 
+- [ ] sofa decken richten 
+- [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal  %% fold %%
+- [ ] Kraftsport 
+- [ ] staub saugen
+- [ ] wischen 
 - [ ] Einkaufswagen weg 
 - [ ] Restmüll weg 
+- [ ] Klamotten Berg 
 - [x] brett spülen 
 - [ ] Papiermüll 
 - [x] Zeug in den Backofen 
@@ -353,21 +365,12 @@
 
  %% fold %%
 - [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
-- [ ] sofa decken richten 
-- [ ] Kraftsport 
-- [ ] staub saugen
-- [ ] wischen 
 - [ ] unbedingt üben
 	- [ ] black waltz
 	- [ ] hereos to us 
 - [ ] vielleicht noch wat is denn los mit dir anschauen
-- [ ] Akteneintragsversion machen mit "anderer Schüler/kind"
-- [ ] Klamotten Berg 
 - [x] tomaten und Zucchini waschen 
-- [ ] links zu den physik Ordnern ins Schulportal 
-- [ ] Fotos von Prüfung ins Schulportal  %% fold %%
-- [ ] Bilder von Tafel 
-- [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal  %% fold %%
+ %% fold %%
 - [ ] Geodreieck kleben  %% fold %%
 	- [x] aus Rucksack holen %% fold %%
 	- [ ] kleben
@@ -378,8 +381,8 @@
 - [ ] papier aus Rucksack und wegräumen
 - [ ] Mathewettbewerb aus Rucksack und sortieren
 - [ ] Platz neben Drucker aufräumen
-- [ ] vor der Heizung saugen 
-- [ ] Toilette putzen  %% fold %%
+- [x] vor der Heizung saugen 
+- [x] Toilette putzen  %% fold %%
 - [ ] Mail von Jamil: %% fold %%
     Liebe Kolleginnen und Kollegen, %% fold %%
 	in der 2. Pause am 02.12. wurde das Rolltor des Kiosks beschädigt. Die Befestigung auf einer Seite wurde fast vollständig aus der Wand gerissen. %% fold %%
