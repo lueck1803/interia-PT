@@ -358,7 +358,7 @@
 - [ ] Kohlrabi waschen 
 - [ ] Teichwasser auffüllen 
 
-- [ ] 30° Wäsche mit Kuschelsocken 
+- [ ] 30° Wäsche mit Kuschelsocken  %% fold %%
 	- [x] anstellen 
 	- [x] schleudern 
 	- [x] aufhängen 
