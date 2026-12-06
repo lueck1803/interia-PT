@@ -357,7 +357,7 @@
 - [ ] vielleicht noch wat is denn los mit dir anschauen
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"
 - [ ] Klamotten Berg 
-- [ ] tomaten und Zucchini waschen 
+- [x] tomaten und Zucchini waschen 
 - [ ] links zu den physik Ordnern ins Schulportal 
 - [ ] Fotos von Prüfung ins Schulportal  %% fold %%
 - [ ] Bilder von Tafel 
