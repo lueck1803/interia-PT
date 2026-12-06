@@ -306,12 +306,12 @@
 	- [ ] zusammen legen
 
 - [x] Essen 
-- [ ] Nudeln kochen 
-- [ ] Wasserkocher entkalken 
+- [x] Nudeln kochen 
+- [x] Wasserkocher entkalken 
 - [ ] Nudeln austragen 
-- [ ] Erbsen kochen 
+- [x] Erbsen kochen 
 - [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
-	- [ ] sef deshalb schreiben
+	- [ ] sef deshalb schreiben⟹geht nicht er hat kein Handy
 	- [ ] nochmal Äquivalenzumformung an die Tafel 
 	- [ ] wie gehe ich mit Ungleichungen um Seite in der Formelsammlung 
 		- [ ] was ist mit teilen durch bruch? ⟹<font color="#ff69b4">binomi</font>
@@ -332,10 +332,10 @@
 		- [ ] Abdi 
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
 - [x] spazieren
-- [ ] rote box aufladen 
-- [ ] Fußnägel 
+- [x] rote box aufladen 
+- [x] Fußnägel 
 - [ ] schwarze Gitarre wieder auf black waltz stimmen 
-- [ ] nudeln kochen
+- [x] nudeln kochen
 - [ ] im Eingang saugen 
 - [ ] guitar pro tabs schließen 
 - [x] Bart
@@ -354,7 +354,7 @@
 - [x] brett spülen 
 - [x] Papiermüll 
 - [x] Zeug in den Backofen 
-- [ ] Spülmaschine ausräumen 
+- [x] Spülmaschine ausräumen 
 - [ ] Carnivoren gießen
 - [ ] Wischwasser tauschen 
 - [x] andere Pflanzen gießen 
