@@ -316,6 +316,8 @@
 - [ ] Spülmaschine ausräumen 
 - [ ] Carnivoren gießen
 - [ ] andere Pflanzen gießen 
+- [ ] Zähne putzen
+- [ ] Duschen+rasieren 
 
 - [ ] 30° Wäsche mit Kuschelsocken 
 	- [x] anstellen 
@@ -331,7 +333,6 @@
 	- [ ] zusammen legen
 
  %% fold %%
-- [ ] Duschen+rasieren 
 - [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
 - [ ] sofa decken richten 
 - [ ] Kraftsport 
@@ -341,7 +342,6 @@
 	- [ ] black waltz
 	- [ ] hereos to us 
 - [ ] vielleicht noch wat is denn los mit dir anschauen
-- [ ] Zähne putzen
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"
 - [ ] Klamotten Berg 
 - [ ] tomaten und Zucchini waschen 
