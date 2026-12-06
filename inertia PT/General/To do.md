@@ -327,7 +327,8 @@
 		- [ ] daria
 		- [ ] Abdi 
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
-- [ ] spazieren
+- [x] spazieren
+- [ ] rote box aufladen 
 - [ ] schwarze Gitarre wieder auf black waltz stimmen 
 - [ ] nudeln kochen
 - [ ] im Eingang saugen 
