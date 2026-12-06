@@ -311,13 +311,19 @@
 - [ ] Restmüll weg 
 - [x] brett spülen 
 - [ ] Papiermüll 
-- [ ] tastatur wischen
 - [x] Zeug in den Backofen 
 - [ ] Spülmaschine ausräumen 
 - [ ] Carnivoren gießen
 - [ ] andere Pflanzen gießen 
 - [ ] Zähne putzen
 - [ ] Duschen+rasieren 
+- [ ] tastatur wischen
+	- [ ] Laptop %% fold %%
+	- [ ] PC
+- [ ] Dusche weiter schrubben 
+- [ ] Küche Wasserhahn 
+- [ ] Fußabtreter vor der Tür
+- [ ] Zitronen richtigen Platz 
 
 - [ ] 30° Wäsche mit Kuschelsocken 
 	- [x] anstellen 
@@ -325,11 +331,11 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
+ %% fold %%
 - [ ] helle 30° Wäsche %% fold %%
 	- [x] anstellen  %% fold %%
 	- [x] schleudern  %% fold %%
-	- [x] aufhängen 
+	- [x] aufhängen  %% fold %%
 	- [ ] zusammen legen
 
  %% fold %%
@@ -349,7 +355,6 @@
 - [ ] Fotos von Prüfung ins Schulportal  %% fold %%
 - [ ] Bilder von Tafel 
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal  %% fold %%
-- [x] spannstab schwarze gitarre lockern %% fold %%
 - [ ] Geodreieck kleben  %% fold %%
 	- [x] aus Rucksack holen %% fold %%
 	- [ ] kleben
@@ -377,18 +382,13 @@
 
 - [ ] Notizen für Gespräche mit Mentees machen 
 - [ ] Schmelzsicherungen
-- [x] Akteneintrag 
-	- [x] Elias
-	- [x] Espen
 - [ ] definitiv Schülern mehr Druck machen
 - [ ] klarer und konsequenter sein
 - [ ] Deadlines einfordern 
 
  %% fold %%
-- [ ] tastatur wischen
-	- [ ] Laptop %% fold %%
-	- [ ] PC
-- [ ] sport %% fold %%
+ %% fold %%
+	- [ ] sport %% fold %%
 
  %% fold %%
 - [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen  %% fold %%
@@ -418,7 +418,6 @@
 	- [ ] noch Fotos hinzufügen 
 - [ ] M5a aktuell 
 	- [ ] noch Fotos hinzufügen 
-- [x] Briefkasten 
 - [ ] anna wegen dem Link fragen
 - [ ] Toilette putzen  %% fold %%
 - [ ] AOK anrufen, wegen Pflichtversicherung herausgefallen
@@ -486,26 +485,16 @@
 - [ ] Reparatur Anleitung für Maus anschauen 
 	- [ ] testen ob man mit Heißluft Fön die pads lösen kann
 - [ ] Multimeter aufschrauben und checken
-	- [ ] warum steht da immer 200 mA oder mV und nicht 100. Ist das der maximal Wert 
+	- [x] warum steht da immer 200 mA oder mV und nicht 100. Ist das der maximal Wert 
 - [ ] Mathe-Wettbewerbe 18 bis 21 anschauen und mich für einen entscheiden
 - [x] Spülmaschine ausräumen 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
-- [ ] Carnivoren gießen 
-- [ ] Dusche weiter schrubben 
-- [ ] Küche Wasserhahn 
-- [ ] Duschen+ rasieren 
-- [ ] Fußabtreter vor der Tür
 - [ ] welches Thema nach dem Mathe-Wettbewerb?
 - [ ] black waltz üben
-- [ ] Tisch wischen
-- [ ] staub saugen
-- [ ] Küche Arbeitsflächen wischen
-- [ ] Zitronen richtigen Platz 
 - [ ] wie zeige ich elektrische feldlinien in einem Versuch
 - [ ] Nachschreibetermin Mail lesen
 - [ ] Änderungen im Prüfungsplan anschauen
 - [ ] mein Unterrichteinträge
-- [ ] Küche aufräumen 
 - [ ] Icon in xournal++ hinzufügen
 - [ ] versuch mit glasstab und Lineal durchführen 
 - [ ] Bestimmungen Spickzettel/Zusammenfassung für 10er und 8er in Physik machen 
@@ -610,7 +599,7 @@
 
 - [ ] fragen ob oli eigenes hmdi kabel mitgebracht hat?  %% fold %%
 - [ ] beim nächsten Mal mein usb c - HDMI Kabel mitbringen 
-
+ %% fold %%
 - [ ] Aufgabenblatt: %% fold %%
 	- [ ] kraft auf Magdeburger Halbkugeln 
 		- [ ] Zeichnung 
