@@ -322,7 +322,7 @@
 - [ ] Duschen+rasieren 
 - [x] tastatur wischen
 	- [x] Laptop %% fold %%
-	- [ ] PC
+	- [x] PC
 - [ ] Dusche weiter schrubben 
 - [ ] Küche Wasserhahn 
 - [ ] Fußabtreter vor der Tür
