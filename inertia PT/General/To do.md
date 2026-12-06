@@ -344,11 +344,11 @@
 - [ ] Kraftsport 
 - [ ] staub saugen
 - [ ] wischen 
-- [ ] Einkaufswagen weg 
-- [ ] Restmüll weg 
+- [x] Einkaufswagen weg 
+- [x] Restmüll weg 
 - [ ] Klamotten Berg 
 - [x] brett spülen 
-- [ ] Papiermüll 
+- [x] Papiermüll 
 - [x] Zeug in den Backofen 
 - [ ] Spülmaschine ausräumen 
 - [ ] Carnivoren gießen
@@ -357,11 +357,11 @@
 - [x] Kaffeesatz
 - [x] Brühgruppe spülen 
 - [x] Zähne putzen
-- [ ] Duschen+rasieren 
+- [x] Duschen+rasieren 
 - [x] tastatur wischen
 	- [x] Laptop %% fold %%
 	- [x] PC
-- [ ] Dusche weiter schrubben 
+- [x] Dusche weiter schrubben 
 - [ ] Küche Wasserhahn 
 - [ ] Fußabtreter vor der Tür
 - [x] Zitronen richtigen Platz 
