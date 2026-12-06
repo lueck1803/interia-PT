@@ -318,7 +318,8 @@
 	- [x] aufhängen 
 	- [ ] zusammen legen
 
-
+- [ ] Essen 
+- [ ] brett spülen 
  %% fold %%
 - [ ] tastatur wischen
 - [ ] Duschen+rasieren 
@@ -340,7 +341,7 @@
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"
 - [ ] Carnivoren gießen
 - [ ] Klamotten Berg 
-- [ ] Kragen Pulli weg 
+- [x] Kragen Pulli weg 
 - [ ] tomaten und Zucchini waschen 
 - [ ] links zu den physik Ordnern ins Schulportal 
 - [ ] Fotos von Prüfung ins Schulportal  %% fold %%
