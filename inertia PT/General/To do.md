@@ -314,7 +314,8 @@
 - [x] Zeug in den Backofen 
 - [ ] Spülmaschine ausräumen 
 - [ ] Carnivoren gießen
-- [ ] andere Pflanzen gießen 
+- [ ] Wischwasser tauschen 
+- [x] andere Pflanzen gießen 
 - [ ] Zähne putzen
 - [ ] Duschen+rasieren 
 - [ ] tastatur wischen
