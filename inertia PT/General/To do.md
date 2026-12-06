@@ -336,7 +336,7 @@
 - [x] Fußnägel 
 - [ ] schwarze Gitarre wieder auf black waltz stimmen 
 - [x] nudeln kochen
-- [ ] im Eingang saugen 
+- [x] im Eingang saugen 
 - [x] guitar pro tabs schließen 
 - [x] Bart
 - [ ] links zu den physik Ordnern ins Schulportal  %% fold %%
@@ -346,11 +346,11 @@
 - [ ] sofa decken richten 
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal  %% fold %%
 - [ ] Kraftsport 
-- [ ] staub saugen
+- [x] staub saugen
 - [ ] wischen 
 - [x] Einkaufswagen weg 
 - [x] Restmüll weg 
-- [ ] Klamotten Berg 
+- [x] Klamotten Berg 
 - [x] brett spülen 
 - [x] Papiermüll 
 - [x] Zeug in den Backofen 
@@ -367,7 +367,7 @@
 	- [x] PC
 - [x] Dusche weiter schrubben 
 - [ ] Küche Wasserhahn 
-- [ ] Fußabtreter vor der Tür
+- [x] Fußabtreter vor der Tür
 - [x] Zitronen richtigen Platz 
 - [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen
 - [ ] Äpfel waschen 
