@@ -352,8 +352,11 @@
 - [ ] Wischwasser tauschen 
 - [ ] Küche Wasserhahn  %% fold %%
 - [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen %% fold %%
-- [ ] Äpfel waschen  %% fold %%
-- [ ] Kohlrabi waschen  %% fold %%
+- [x] Äpfel waschen  %% fold %%
+- [x] Kohlrabi waschen 
+
+
+%% fold %%
 - [ ] Teichwasser auffüllen  %% fold %%
  %% fold %%
 - [ ] 30° Wäsche mit Kuschelsocken  %% fold %%
