@@ -299,7 +299,13 @@
 - <font color="#7cfc00">Selbstbefreiung hören</font> 
 - <font color="#00fa9a">Geschnipselte Äpfel</font> sind immer so <font color="#ff3d3d">schnell weg gefuttert</font>
 - <font color="#00b0f0">den Vertretungsplan checken</font>
-- [ ] Wäsche %% fold %%
+- [ ] Wäsche
+	- [ ] anstellen 
+	- [ ] schleudern 
+	- [ ] aufhängen 
+	- [ ] zusammen legen
+
+- [ ] 30° Wäsche mit Kuschelsocken 
 	- [ ] anstellen 
 	- [ ] schleudern 
 	- [ ] aufhängen 
@@ -313,29 +319,23 @@
 	- [ ] zusammen legen
 
 
-- [x] bass töne zum ruhigen part
-- [x] Harley Benton fannef frets 8saiter video schauen  %% fold %%
-	- [x] kaufen
-	- [x] gitarren Gurt 
-	- [ ] was ist mit dem Gutschein 
-	- [x] plektren
+ %% fold %%
 - [ ] tastatur wischen
 - [ ] Duschen+rasieren 
 - [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
-- [x] handtücher wechseln
 - [ ] sofa decken richten 
 - [ ] Kraftsport 
 - [ ] staub saugen
 - [ ] wischen 
-- [ ] Pesto austragen 
-- [ ] Paket öffnen 
-- [ ] schneide aparat weg
+- [x] Pesto austragen 
+- [x] Paket öffnen 
+- [x] schneide aparat weg
 - [ ] unbedingt üben
 	- [ ] black waltz
 	- [ ] hereos to us 
 - [ ] vielleicht noch wat is denn los mit dir anschauen
 - [ ] Zähne putzen
-- [ ] Fingernägel
+- [x] Fingernägel
 - [ ] spazieren
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"
 - [ ] Carnivoren gießen
@@ -343,7 +343,7 @@
 - [ ] Kragen Pulli weg 
 - [ ] tomaten und Zucchini waschen 
 - [ ] links zu den physik Ordnern ins Schulportal 
-- [ ] Fotos von Prüfung ins Schulportal 
+- [ ] Fotos von Prüfung ins Schulportal  %% fold %%
 - [ ] Bilder von Tafel 
 - [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal 
 - [ ] spannstab schwarze gitarre lockern
