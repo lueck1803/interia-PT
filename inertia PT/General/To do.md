@@ -337,7 +337,7 @@
 - [ ] schwarze Gitarre wieder auf black waltz stimmen 
 - [x] nudeln kochen
 - [ ] im Eingang saugen 
-- [ ] guitar pro tabs schließen 
+- [x] guitar pro tabs schließen 
 - [x] Bart
 - [ ] links zu den physik Ordnern ins Schulportal  %% fold %%
 - [ ] Fotos von Prüfung ins Schulportal
