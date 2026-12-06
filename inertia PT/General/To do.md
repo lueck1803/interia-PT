@@ -312,7 +312,8 @@
 - [ ] brett spülen 
 - [ ] Papiermüll 
 - [ ] tastatur wischen
-- [ ] Zeug in den Backofen 
+- [x] Zeug in den Backofen 
+- [ ] Spülmaschine ausräumen 
 
 - [ ] 30° Wäsche mit Kuschelsocken 
 	- [x] anstellen 
