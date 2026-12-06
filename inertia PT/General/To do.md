@@ -307,6 +307,9 @@
 
 - [x] Essen 
 - [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
+	- [ ] nochmal Äquivalenzumformung an die Tafel 
+	- [ ] wie gehe ich mit Ungleichungen um Seite in der Formelsammlung 
+	- [ ] Formelsammlung einscannen 
 - [ ] Mathewettbewerb korrigieren
 	- [ ] Notendatei für Mathewettbewerb anlegen
 		- [ ] 8a
