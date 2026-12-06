@@ -323,6 +323,7 @@
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
 - [ ] spazieren
 - [ ] im Eingang saugen 
+- [ ] guitar pro tabs schließen 
 - [ ] Bart
 - [ ] links zu den physik Ordnern ins Schulportal  %% fold %%
 - [ ] Fotos von Prüfung ins Schulportal
