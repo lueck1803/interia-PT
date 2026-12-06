@@ -307,6 +307,7 @@
 
 - [x] Essen 
 - [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
+	- [ ] sef deshalb schreiben
 	- [ ] nochmal Äquivalenzumformung an die Tafel 
 	- [ ] wie gehe ich mit Ungleichungen um Seite in der Formelsammlung 
 		- [ ] was ist mit teilen durch bruch? ⟹<font color="#ff69b4">binomi</font>
