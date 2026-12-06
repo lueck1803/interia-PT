@@ -307,10 +307,11 @@
 
 
 - [ ] Mathebuch Seite 43 
-	- [ ] 2 sucht euch je 2 Aufgaben von rot und blau aus
-	- [ ] 3 sucht euch je 2 Aufgaben von rot und blau aus
+	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
+	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
 	- [ ] 4 
-	- [ ] 
+- [ ] S. 44 
+	- [ ] <font color="#00b0f0">5 c) blau</font> <font color="#ff0000">5c) rot</font>
 
 - [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
 	- [ ] sef deshalb schreiben⟹geht nicht er hat kein Handy
