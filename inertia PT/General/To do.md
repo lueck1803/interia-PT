@@ -406,13 +406,9 @@
 
 - [ ] Notizen für Gespräche mit Mentees machen 
 - [ ] Schmelzsicherungen
-- [ ] definitiv Schülern mehr Druck machen
-- [ ] klarer und konsequenter sein
-- [ ] Deadlines einfordern 
+ %% fold %%
+ %% fold %%
 
- %% fold %%
- %% fold %%
-	- [ ] sport %% fold %%
 
  %% fold %%
 - [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen  %% fold %%
