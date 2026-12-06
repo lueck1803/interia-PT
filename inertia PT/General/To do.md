@@ -316,6 +316,8 @@
 - [ ] Carnivoren gießen
 - [ ] Wischwasser tauschen 
 - [x] andere Pflanzen gießen 
+- [ ] Kaffeesatz
+- [ ] Brühgruppe spülen 
 - [ ] Zähne putzen
 - [ ] Duschen+rasieren 
 - [ ] tastatur wischen
