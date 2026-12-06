@@ -318,7 +318,7 @@
 - [x] andere Pflanzen gießen 
 - [x] Kaffeesatz
 - [x] Brühgruppe spülen 
-- [ ] Zähne putzen
+- [x] Zähne putzen
 - [ ] Duschen+rasieren 
 - [x] tastatur wischen
 	- [x] Laptop %% fold %%
