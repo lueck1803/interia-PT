@@ -312,7 +312,10 @@
 	- [ ] 4 
 - [ ] S. 44 
 	- [ ] <font color="#00b0f0">5 c) blau</font> <font color="#ff0000">5c) rot</font>
-	- [ ] 
+	- [ ] <font color="#00b0f0">6 d) blau</font> <font color="#ff0000">6 d) rot</font>
+- [ ] S 45 
+	- [ ] 1
+	- [ ] 2
 
 - [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
 	- [ ] sef deshalb schreiben⟹geht nicht er hat kein Handy
