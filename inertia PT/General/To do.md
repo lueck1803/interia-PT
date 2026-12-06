@@ -305,7 +305,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
+- [ ] Nudeln Kühlschrank 
+- [ ] Erbsen Kühlschrank 
 - [ ] Mathebuch Seite 43 
 	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
 	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
@@ -354,8 +355,9 @@
 - [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen %% fold %%
 - [x] Äpfel waschen  %% fold %%
 - [x] Kohlrabi waschen 
+- [ ] 
 
-
+ %% fold %%
 %% fold %%
 - [ ] Teichwasser auffüllen  %% fold %%
  %% fold %%
