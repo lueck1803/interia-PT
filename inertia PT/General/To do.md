@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Essen 
+- [x] Essen 
 - [ ] spazieren
 - [ ] Einkaufswagen weg 
 - [ ] Restmüll weg 
@@ -316,12 +316,12 @@
 - [ ] Carnivoren gießen
 - [ ] Wischwasser tauschen 
 - [x] andere Pflanzen gießen 
-- [ ] Kaffeesatz
-- [ ] Brühgruppe spülen 
+- [x] Kaffeesatz
+- [x] Brühgruppe spülen 
 - [ ] Zähne putzen
 - [ ] Duschen+rasieren 
-- [ ] tastatur wischen
-	- [ ] Laptop %% fold %%
+- [x] tastatur wischen
+	- [x] Laptop %% fold %%
 	- [ ] PC
 - [ ] Dusche weiter schrubben 
 - [ ] Küche Wasserhahn 
