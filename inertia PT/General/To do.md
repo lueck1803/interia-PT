@@ -407,11 +407,6 @@
 - [ ] Notizen für Gespräche mit Mentees machen 
 - [ ] Schmelzsicherungen
  %% fold %%
- %% fold %%
-
-
- %% fold %%
-- [ ] kein swamphell mehr nur noch black Waltz und Heroes to us unbedingt Text lernen  %% fold %%
 - [ ] mit mentees über präsi sprechen  %% fold %%
 	- [ ] samiha  %% fold %%
 	- [ ] lina
@@ -439,7 +434,7 @@
 - [ ] M5a aktuell 
 	- [ ] noch Fotos hinzufügen 
 - [ ] anna wegen dem Link fragen
-- [ ] Toilette putzen  %% fold %%
+- [x] Toilette putzen  %% fold %%
 - [ ] AOK anrufen, wegen Pflichtversicherung herausgefallen
 - [ ] bei Frau Brückmann wegen Versicherung nachhaken 
 - [x] Konto checken
@@ -509,8 +504,6 @@
 - [ ] Mathe-Wettbewerbe 18 bis 21 anschauen und mich für einen entscheiden
 - [x] Spülmaschine ausräumen 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
-- [ ] welches Thema nach dem Mathe-Wettbewerb?
-- [ ] black waltz üben
 - [ ] wie zeige ich elektrische feldlinien in einem Versuch
 - [ ] Nachschreibetermin Mail lesen
 - [ ] Änderungen im Prüfungsplan anschauen
@@ -544,7 +537,6 @@
 - [ ] wie wähle ich am mac Vorschläge im terminal aus
 	- [ ] Mit "⌃ + ⇥"  
 - [ ] HDMI Kabel in Rucksack packen 
-	- [ ] ist kein HDMI Kabel sondern TB -> Displayport 
 - [ ] Wissenssammlung in Lerntagebuch umbenennen 
 	- [ ] Beschreibung nach unten schieben
 	- [ ] Farben in Xournal am PC hinzufügen / sortieren
