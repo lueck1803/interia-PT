@@ -306,6 +306,12 @@
 	- [ ] zusammen legen
 
 - [x] Essen 
+- [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
+- [ ] Mathewettbewerb korrigieren
+	- [ ] Notendatei für Mathewettbewerb anlegen
+		- [ ] 8a
+		- [ ] 8b
+	- [ ] 
 - [ ] spazieren
 - [ ] Einkaufswagen weg 
 - [ ] Restmüll weg 
