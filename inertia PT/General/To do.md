@@ -323,6 +323,7 @@
 	- [ ] 5 Leute korrigieren
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
 - [ ] spazieren
+- [ ] nudeln kochen
 - [ ] im Eingang saugen 
 - [ ] guitar pro tabs schließen 
 - [ ] Bart
