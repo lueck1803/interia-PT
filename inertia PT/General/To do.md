@@ -309,11 +309,13 @@
 - [ ] spazieren
 - [ ] Einkaufswagen weg 
 - [ ] Restmüll weg 
-- [ ] brett spülen 
+- [x] brett spülen 
 - [ ] Papiermüll 
 - [ ] tastatur wischen
 - [x] Zeug in den Backofen 
 - [ ] Spülmaschine ausräumen 
+- [ ] Carnivoren gießen
+- [ ] andere Pflanzen gießen 
 
 - [ ] 30° Wäsche mit Kuschelsocken 
 	- [x] anstellen 
@@ -341,7 +343,6 @@
 - [ ] vielleicht noch wat is denn los mit dir anschauen
 - [ ] Zähne putzen
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"
-- [ ] Carnivoren gießen
 - [ ] Klamotten Berg 
 - [ ] tomaten und Zucchini waschen 
 - [ ] links zu den physik Ordnern ins Schulportal 
