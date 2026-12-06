@@ -361,7 +361,7 @@
 - [ ] 30° Wäsche mit Kuschelsocken 
 	- [x] anstellen 
 	- [x] schleudern 
-	- [ ] aufhängen 
+	- [x] aufhängen 
 	- [ ] zusammen legen
 
  %% fold %%
@@ -386,8 +386,8 @@
 	- [ ] Trennen nach 5 und 8 %% fold %%
 	- [ ] Mathewettbewerb raus %% fold %%
 - [ ] Rucksack aussaugen
-- [ ] papier aus Rucksack und wegräumen
-- [ ] Mathewettbewerb aus Rucksack und sortieren
+- [x] papier aus Rucksack und wegräumen
+- [x] Mathewettbewerb aus Rucksack und sortieren
 - [ ] Platz neben Drucker aufräumen
 - [x] vor der Heizung saugen 
 - [x] Toilette putzen  %% fold %%
