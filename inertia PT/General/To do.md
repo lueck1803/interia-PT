@@ -322,6 +322,7 @@
 	- [ ] 5 Leute korrigieren
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
 - [ ] spazieren
+- [ ] im Eingang saugen 
 - [ ] Bart
 - [ ] links zu den physik Ordnern ins Schulportal  %% fold %%
 - [ ] Fotos von Prüfung ins Schulportal
@@ -359,7 +360,7 @@
 - [ ] Teichwasser auffüllen 
 
 - [ ] 30° Wäsche mit Kuschelsocken  %% fold %%
-	- [x] anstellen 
+	- [x] anstellen  %% fold %%
 	- [x] schleudern 
 	- [x] aufhängen 
 	- [ ] zusammen legen
