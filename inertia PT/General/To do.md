@@ -305,6 +305,13 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] Mathebuch Seite 43 
+	- [ ] 2 sucht euch je 2 Aufgaben von rot und blau aus
+	- [ ] 3 sucht euch je 2 Aufgaben von rot und blau aus
+	- [ ] 4 
+	- [ ] 
+
 - [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
 	- [ ] sef deshalb schreiben⟹geht nicht er hat kein Handy
 	- [ ] nochmal Äquivalenzumformung an die Tafel 
