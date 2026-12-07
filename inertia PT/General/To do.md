@@ -317,7 +317,8 @@
 - [x] text bzgl TR Modell in die Gruppe 
 - [ ] wann kommt Thomann Paket an 
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
-	- [ ] ist er bei schul.cloud?
+	- [x] ist er bei schul.cloud?
+		- ⟹<font color="#ff0000">Nein</font>
 	- [ ] schloss zum Fahrradkontainer ölen
 - [ ] sef schreiben dass er mir morgen das Handy wieder geben muss 
 - [x] Nicole schreiben dass ich sef es ihm morgen nach Mathe wieder abnehme
