@@ -305,24 +305,17 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [x] Nudeln Kühlschrank 
-- [x] Erbsen Kühlschrank 
 - [ ] Trae und Anouar Hausmeisterdienst
-- [x] Verspätungen yahya, sef, rayan
-- [x] Claudia schreiben wegen Raum morgen, ob wir tauschen könnten?
 - [x] Heizdecke auspacken und ausprobieren 
-	- [ ] voll toll und voll notwendig 
+	- voll toll und voll notwendig 
 - [ ] Fön auspacken und ausprobieren 
 - [ ] Bettwäsche ausmessen 
 - [ ] Bettwäsche wechseln 
-- [x] text bzgl TR Modell in die Gruppe 
 - [ ] wann kommt Thomann Paket an 
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
 	- [x] ist er bei schul.cloud?
 		- ⟹<font color="#ff0000">Nein</font>
 	- [x] schloss zum Fahrradkontainer ölen
-- [x] sef schreiben dass er mir morgen das Handy wieder geben muss 
-- [x] Nicole schreiben dass ich sef es ihm morgen nach Mathe wieder abnehme
 - [ ] Mathebuch Seite 43  %% fold %%
 	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
 	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
