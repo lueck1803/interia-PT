@@ -345,8 +345,9 @@
 		- [ ] 8b
 	- [ ] 5 Leute korrigieren
 		- anas <font color="#ff0000">3</font>
-		- [ ] mia
-		- [ ] Melanie 
+		- mia <font color="#ff0000">2</font>
+		- Melanie <font color="#ff0000">2+</font>
+		- yasin <font color="#ff0000">3</font>
 		- [ ] daria
 		- Abdi <font color="#ff0000">2</font>
 		- Shanaja <font color="#ff0000">1</font>
@@ -367,7 +368,7 @@
 - [x] Äpfel waschen  %% fold %%
 - [x] Kohlrabi waschen 
 - [ ]  %% fold %%
-
+ %% fold %%
  %% fold %%
 %% fold %%
 - [ ] Teichwasser auffüllen  %% fold %%
