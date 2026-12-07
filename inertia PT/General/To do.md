@@ -309,7 +309,7 @@
 - [x] Erbsen Kühlschrank 
 - [ ] Bettwäsche ausmessen 
 - [ ] Bettwäsche wechseln 
-- [ ] text bzgl TR Modell 
+- [ ] text bzgl TR Modell in die Gruppe 
 - [ ] wann kommt Thomann Paket an 
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
 	- [ ] ist er bei schul.cloud?
