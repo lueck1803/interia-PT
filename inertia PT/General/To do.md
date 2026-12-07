@@ -307,6 +307,8 @@
 
 - [x] Nudeln Kühlschrank 
 - [x] Erbsen Kühlschrank 
+- [ ] Heidecke auspacken und ausprobieren 
+- [ ] Fön auspacken und ausprobieren 
 - [ ] Bettwäsche ausmessen 
 - [ ] Bettwäsche wechseln 
 - [ ] text bzgl TR Modell in die Gruppe 
