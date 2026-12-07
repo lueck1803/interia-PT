@@ -308,6 +308,7 @@
 - [x] Nudeln Kühlschrank 
 - [x] Erbsen Kühlschrank 
 - [ ] Bettwäsche ausmessen 
+- [ ] Bettwäsche wechseln 
 - [ ] wann kommt Thomann Paket an 
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
 	- [ ] ist er bei schul.cloud?
