@@ -307,6 +307,7 @@
 
 - [x] Nudeln Kühlschrank 
 - [x] Erbsen Kühlschrank 
+- [ ] Verspätungen yahya, sef, rayan
 - [ ] Claudia schreiben wegen Raum morgen, ob wir tauschen könnten?
 - [ ] Heidecke auspacken und ausprobieren 
 - [ ] Fön auspacken und ausprobieren 
