@@ -307,6 +307,7 @@
 
 - [x] Nudeln Kühlschrank 
 - [x] Erbsen Kühlschrank 
+- [ ] wann kommt Thomann p
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
 	- [ ] ist er bei schul.cloud?
 	- [ ] schloss zum Fahrradkontainer ölen
