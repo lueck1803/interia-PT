@@ -366,7 +366,7 @@
 - [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen %% fold %%
 - [x] Äpfel waschen  %% fold %%
 - [x] Kohlrabi waschen 
-- [ ] 
+- [ ]  %% fold %%
 
  %% fold %%
 %% fold %%
