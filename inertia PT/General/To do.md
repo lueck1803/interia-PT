@@ -307,6 +307,7 @@
 
 - [x] Nudeln Kühlschrank 
 - [x] Erbsen Kühlschrank 
+- [ ] Claudia schreiben wegen Raum morgen, ob wir tauschen könnten?
 - [ ] Heidecke auspacken und ausprobieren 
 - [ ] Fön auspacken und ausprobieren 
 - [ ] Bettwäsche ausmessen 
