@@ -305,6 +305,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] Zähne putzen 
 - [ ] Trae und Anouar Hausmeisterdienst
 - [x] Heizdecke auspacken und ausprobieren 
 	- voll toll und voll notwendig 
@@ -318,7 +320,7 @@
 	- [x] schloss zum Fahrradkontainer ölen
 - [ ] Mathebuch Seite 43  %% fold %%
 	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
-	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
+	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
 	- [ ] 4 
 - [ ] S. 44  %% fold %%
 	- [ ] <font color="#00b0f0">5 c) blau</font> <font color="#ff0000">5c) rot</font>
