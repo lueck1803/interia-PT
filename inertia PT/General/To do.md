@@ -307,9 +307,10 @@
 
 - [x] Nudeln Kühlschrank 
 - [x] Erbsen Kühlschrank 
-- [ ] Verspätungen yahya, sef, rayan
+- [ ] Trae und Anouar Hausmeisterdienst
+- [x] Verspätungen yahya, sef, rayan
 - [ ] Claudia schreiben wegen Raum morgen, ob wir tauschen könnten?
-- [ ] Heidecke auspacken und ausprobieren 
+- [ ] Heizdecke auspacken und ausprobieren 
 - [ ] Fön auspacken und ausprobieren 
 - [ ] Bettwäsche ausmessen 
 - [ ] Bettwäsche wechseln 
@@ -319,7 +320,7 @@
 	- [ ] ist er bei schul.cloud?
 	- [ ] schloss zum Fahrradkontainer ölen
 - [ ] sef schreiben dass er mir morgen das Handy wieder geben muss 
-- [ ] Nicole schreiben dass ich sef es ihm morgen nach Mathe wieder abnehme
+- [x] Nicole schreiben dass ich sef es ihm morgen nach Mathe wieder abnehme
 - [ ] Mathebuch Seite 43  %% fold %%
 	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
 	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
