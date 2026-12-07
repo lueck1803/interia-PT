@@ -320,7 +320,7 @@
 	- [x] ist er bei schul.cloud?
 		- ⟹<font color="#ff0000">Nein</font>
 	- [x] schloss zum Fahrradkontainer ölen
-- [ ] sef schreiben dass er mir morgen das Handy wieder geben muss 
+- [x] sef schreiben dass er mir morgen das Handy wieder geben muss 
 - [x] Nicole schreiben dass ich sef es ihm morgen nach Mathe wieder abnehme
 - [ ] Mathebuch Seite 43  %% fold %%
 	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
