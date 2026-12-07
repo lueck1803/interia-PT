@@ -307,6 +307,8 @@
 
 - [x] Nudeln Kühlschrank 
 - [x] Erbsen Kühlschrank 
+- [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
+- [ ] sef schreiben dass er mir 
 - [ ] Mathebuch Seite 43 
 	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
 	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
