@@ -307,20 +307,20 @@
 
 - [x] Nudeln Kühlschrank 
 - [x] Erbsen Kühlschrank 
-- [ ] wann kommt Thomann p
+- [ ] wann kommt Thomann Paket an 
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
 	- [ ] ist er bei schul.cloud?
 	- [ ] schloss zum Fahrradkontainer ölen
 - [ ] sef schreiben dass er mir morgen das Handy wieder geben muss 
 - [ ] Nicole schreiben dass ich sef es ihm morgen nach Mathe wieder abnehme
-- [ ] Mathebuch Seite 43 
+- [ ] Mathebuch Seite 43  %% fold %%
 	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
 	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
 	- [ ] 4 
-- [ ] S. 44 
+- [ ] S. 44  %% fold %%
 	- [ ] <font color="#00b0f0">5 c) blau</font> <font color="#ff0000">5c) rot</font>
 	- [ ] <font color="#00b0f0">6 d) blau</font> <font color="#ff0000">6 d) rot</font>
-- [ ] S 45 
+- [ ] S 45  %% fold %%
 	- [ ] 1
 	- [ ] 2
 
