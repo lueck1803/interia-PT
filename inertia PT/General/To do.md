@@ -308,6 +308,8 @@
 - [x] Nudeln Kühlschrank 
 - [x] Erbsen Kühlschrank 
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
+	- [ ] ist er bei schul.cloud?
+	- [ ] schloss zum Fahrradkontainer 
 - [ ] sef schreiben dass er mir morgen das Handy wieder geben muss 
 - [ ] Nicole schreiben dass ich sef es ihm morgen nach Mathe wieder abnehme
 - [ ] Mathebuch Seite 43 
