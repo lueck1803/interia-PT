@@ -372,7 +372,7 @@ In dem Satz „Ich helfe der Mutter bei der Hausarbeit“ stehen beide Wörter =
 - **der Hausarbeit**: Der Dativ wird durch die Präposition „bei“ ausgelöst, auf die immer der Dativ folgt (Frage: _Bei was_ / _Bei wem_ helfe ich?). [1](https://www.studienkreis.de/deutsch/vier-faelle-kasus-bestimmen/), [2](https://www.elternwissen.com/erziehung-entwicklung/trotzphase/dativ-oder-genitiv-die-vier-faelle-ihrem-kind-richtig-erklaeren/), [3](https://www.perfekt-deutsch.de/wissen/kasus/), [4](https://www.grammatikdeutsch.de/html/falle-info.html), [5](https://www.grundschulkoenig.de/die-4-faelle/?srsltid=AfmBOopWSYOGbQjmONILAl0plv-lYIQnqhNzW1FfYqsGWdHuNR1LBg-C)
 
 - **Nominativ (Wer-Fall)**: _Wer_ hilft hier? → Ich
-- **Akkusativ (Wen-Fall)**: Kommt in diesem Satz nicht vor
+- **Akkusativ (Wen-Fall)**: Kommt in diesem Satz nicht vor %% fold %%
 
 ##### 9. *Peter sortiert die Briefmarken in sein Album.*
 ==In dem Satz „Peter sortiert die Briefmarken in **sein Album**“ stehen die Substantive in folgenden Fällen:==
