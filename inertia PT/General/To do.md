@@ -309,8 +309,9 @@
 - [x] Erbsen Kühlschrank 
 - [ ] Trae und Anouar Hausmeisterdienst
 - [x] Verspätungen yahya, sef, rayan
-- [ ] Claudia schreiben wegen Raum morgen, ob wir tauschen könnten?
-- [ ] Heizdecke auspacken und ausprobieren 
+- [x] Claudia schreiben wegen Raum morgen, ob wir tauschen könnten?
+- [x] Heizdecke auspacken und ausprobieren 
+	- [ ] voll toll und voll notwendig 
 - [ ] Fön auspacken und ausprobieren 
 - [ ] Bettwäsche ausmessen 
 - [ ] Bettwäsche wechseln 
