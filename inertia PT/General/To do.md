@@ -307,6 +307,7 @@
 
 - [x] Nudeln Kühlschrank 
 - [x] Erbsen Kühlschrank 
+- [ ] Bettwäsche ausmessen 
 - [ ] wann kommt Thomann Paket an 
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
 	- [ ] ist er bei schul.cloud?
@@ -314,7 +315,7 @@
 - [ ] sef schreiben dass er mir morgen das Handy wieder geben muss 
 - [ ] Nicole schreiben dass ich sef es ihm morgen nach Mathe wieder abnehme
 - [ ] Mathebuch Seite 43  %% fold %%
-	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
+	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
 	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus
 	- [ ] 4 
 - [ ] S. 44  %% fold %%
