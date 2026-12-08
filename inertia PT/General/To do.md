@@ -375,7 +375,7 @@
 		- [ ] daria
 	- 8b
 		- anas <font color="#ff0000">3</font>
-		- [ ] Berkay
+		- Berkay <font color="#ff0000">1</font>
 		- Abdi <font color="#ff0000">2</font>
 		- Shanaja <font color="#ff0000">1</font>
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
