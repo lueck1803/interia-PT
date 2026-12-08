@@ -1,17 +1,20 @@
 # Sonstiges 
-- [ ] fön (falls im Aldi )
+- [x] fön (falls im Aldi )
+	- yay, der ist mega
 - [ ] halloween kostüm
 - [ ] Bügelbrettbezug
 # Stadt
 - [ ] Geodreieck
-- [ ] satz dünner pics kaufen, so dünn wie repair tool
+	- [ ] klein
+	- [ ] mittelgroß
 - [ ] mini rasierschaum
+- [ ] neue Whiteboard marker 
+- [x] satz dünner pics kaufen, so dünn wie repair tool
 - [x] Backofenreiniger 
 - [x] Polsterreiniger 
 - [x] <font color="#ff0000">Luftballons</font> 
 - [x] Knete
 - [x] Strohhalme 
-- [ ] neue Whiteboard marker 
 # Internet 
 - [x] Usb ⇔ Usb-c Kabel (2m)
 - [ ] Schweißgerät *Parkside PFDS 120 A2*
