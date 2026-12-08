@@ -336,7 +336,7 @@
 	- sehr sehr sehr nice!
 - [ ] Bettwäsche ausmessen 
 - [ ] Bettwäsche wechseln 
-- [ ] wann kommt Thomann Paket an 
+- wann kommt Thomann Paket an 
 	- [ ] hab nen Download Link für guitar rig 7
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
 	- [x] ist er bei schul.cloud?
@@ -380,9 +380,9 @@
 		- Abdi <font color="#ff0000">2</font>
 		- Shanaja <font color="#ff0000">1</font>
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
-- [ ] schwarze Gitarre wieder auf black waltz stimmen 
-- [ ] links zu den physik Ordnern ins Schulportal  %% fold %%
-- [ ] Fotos von Prüfung ins Schulportal
+- [x] schwarze Gitarre wieder auf black waltz stimmen 
+- [x] links zu den physik Ordnern ins Schulportal  %% fold %%
+- [x] Fotos von Prüfung ins Schulportal
 - [ ] Akteneintragsversion machen mit "anderer Schüler/kind"%% fold %%
 - [ ] Bilder von Tafel 
 - [ ] sofa decken richten 
@@ -391,7 +391,7 @@
 - [ ] wischen 
 - [ ] Carnivoren gießen
 - [ ] Wischwasser tauschen 
-- [ ] Küche Wasserhahn  %% fold %%
+- [x] Küche Wasserhahn  %% fold %%
 - [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen %% fold %%
 - [x] Äpfel waschen  %% fold %%
 - [x] Kohlrabi waschen 
@@ -422,9 +422,9 @@
 - [ ] vielleicht noch wat is denn los mit dir anschauen
 - [x] tomaten und Zucchini waschen  %% fold %%
  %% fold %%
-- [ ] Geodreieck kleben  %% fold %%
+- [x] Geodreieck kleben
 	- [x] aus Rucksack holen %% fold %%
-	- [ ] kleben
+	- [x] kleben
 - [ ] Mathehefter sortieren %% fold %%
 	- [ ] Trennen nach 5 und 8 %% fold %%
 	- [ ] Mathewettbewerb raus %% fold %%
