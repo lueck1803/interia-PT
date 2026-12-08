@@ -308,7 +308,10 @@
 
 - [ ] Protokoll weiter bei **Level Up**
 - [ ] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+zarar+imran
-- [ ] video mit 
+- [ ] Hausaufgabe dort eintragen Arbeitsblatt nr4 + Videos Schauen 
+- [ ] foto von Tafel 
+- [ ] video mit waage und archimedischem Prinzip 
+- [ ] Aufschrieb zum Unterricht 
 - [x] Fön Halter anbringen 
 - [x] Zähne putzen 
 - [ ] Trae und Anouar Hausmeisterdienst
