@@ -307,6 +307,7 @@
 
 
 - [ ] Protokoll weiter bei **Level Up**
+- [ ] Fön Halter anbringen 
 - [x] Zähne putzen 
 - [ ] Trae und Anouar Hausmeisterdienst
 - [x] Heizdecke auspacken und ausprobieren 
