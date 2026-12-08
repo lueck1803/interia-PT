@@ -319,21 +319,21 @@
 - [ ] Friseur 
 - [ ] Kraftsport 
 - [ ] Thomann 
-- [ ] Handtücher Küche 
+- [x] Handtücher Küche 
 - [ ] Verpackung Fön und Heizdecke weg
 - [ ] Protokoll weiter bei **Level Up**
-- [ ] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+zarar+imran
-- [ ] Hausaufgabe dort eintragen Arbeitsblatt nr4 + Videos Schauen 
-- [ ] foto von Tafel 
+- [ ] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+2026-12-08zarar+imran
+	- [x] Hausaufgabe dort eintragen Arbeitsblatt nr5 + Videos Schauen 
+	- [x] foto von Tafel 
 - [ ] video mit waage und archimedischem Prinzip 
-- [ ] Aufschrieb zum Unterricht 
+- [ ] Aufschrieb zum Unterricht 10er Physik
 - [x] Fön Halter anbringen 
 - [x] Zähne putzen 
 - [ ] Trae und Anouar Hausmeisterdienst
 - [x] Heizdecke auspacken und ausprobieren 
 	- voll toll und voll notwendig 
 - [x] Fön auspacken und ausprobieren 
-	- [ ] sehr sehr sehr nice!
+	- sehr sehr sehr nice!
 - [ ] Bettwäsche ausmessen 
 - [ ] Bettwäsche wechseln 
 - [ ] wann kommt Thomann Paket an 
