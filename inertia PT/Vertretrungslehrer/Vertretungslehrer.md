@@ -4,6 +4,24 @@
 	- Physik Literatur: https://short-url.cc/PhysikLiteratur
 	- Physik 8 Material: https://short-url.cc/Physik8 %% fold %%
 	- Mathe 8 Material: https://short-url.cc/Mathe8
+
+# Prüfungsbestimmungen 
+## 10er
+
+**!!!Wichtig!!!:**  
+_Ersatzleistung für eine Klassenarbeit_ in Physik:  
+
+Schreibt einen Spickzettel über die bearbeiteten Themen, bezieht Arbeitsblatt und Unterricht mit ein. Sowie die Videos die ich Euch gezeigt habe. Nutz die Literatur.  
+
+Physik 10 Material: [https://short-url.cc/Physik10MaterialPhysik](https://short-url.cc/Physik10MaterialPhysik) Literatur: [https://short-url.cc/PhysikLiteratur](https://short-url.cc/PhysikLiteratur)  
+
+Nutzbare Literatur wäre:
+-> Giancoli-E-Fluide_Gase-und-Flüssigkeiten 
+-> Kräfte_Arbeit_Leistung_Energie_alt (zb. S.178) 
+-> Körper_und_Bewegung 
+-> Tipler-Fluide  
+Beschreibung und Beispiele siehe Fotos.
+
 # To-Do 
 - [ ] 
 ## alt
@@ -216,7 +234,7 @@ B3Rnh@Rd
 - sich gegenseitig zuhören. und versuchen die position des anderen so ~={LawnGreen}positiv wie möglich=~ auszulegen
 - ⤷ gilt insbesondere auch für meine Aussagen und Erklärungen beispielsweise ~={RedRed}Opfer Aussage bzgl Sara=~ (~={DeepSkyBlue}Sara vorher fragen, ob ich das ansprechen darf=~)
  %% fold %%
-- massin kam wegen des streiks 40 min zu spät, er musste von Kranichstein laufen 
+- massin kam wegen des streiks 40 min zu spät, er musste von Kranichstein laufen  %% fold %%
 - finnlay und glordi haben gefehlt  %% fold %%
  %% fold %%
 ## GL %% fold %%
@@ -228,7 +246,7 @@ B3Rnh@Rd
 	Andrej und eine Person saßen auf dem Platz wo laut Sitzplan nur Yazen sitzen sollte. %% fold %%
  %% fold %%
 	Die habe ich dann auf ihre Plätze versetzt.
-
+ %% fold %%
 	Andrej ist ohne Stuhl zu seinem Platz gegangen.
 
 	Die andere Person hat ihren Stuhl mitgenommen und dabei über den Boden geschleift, statt ihn hochzuheben.

@@ -306,7 +306,7 @@
 	- [ ] zusammen legen
 
 - [x] Tipler fluidik export
-- [ ] Themen für Spickzettel 10 er ergänzen
+- [ ] Themen für Spickzettel 10 er ergänzen <font color="#48d1cc">Themenliste</font>
 - [x] Lösung Magdeburger Halbkugeln hochladen
 - [ ] was kosten die Karten für die klangphonics + Arthur und mir ne Karte kaufen+ Donnerstag 
 	- [ ] live session anschauen und Arthur schicken 
