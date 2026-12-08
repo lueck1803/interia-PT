@@ -307,7 +307,8 @@
 
 
 - [ ] Protokoll weiter bei **Level Up**
-- [ ] Fön Halter anbringen 
+- [ ] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina 
+- [x] Fön Halter anbringen 
 - [x] Zähne putzen 
 - [ ] Trae und Anouar Hausmeisterdienst
 - [x] Heizdecke auspacken und ausprobieren 
@@ -320,7 +321,7 @@
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
 	- [x] ist er bei schul.cloud?
 		- ⟹<font color="#ff0000">Nein</font>
-	- [x] schloss zum Fahrradkontainer ölen
+	- [x] schloss zum Fahrradkontainer ölen %% fold %%
 - [ ] Mathebuch Seite 43  %% fold %%
 	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
 	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
