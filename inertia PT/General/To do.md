@@ -307,7 +307,7 @@
 
 
 - [ ] Protokoll weiter bei **Level Up**
-- [ ] Zähne putzen 
+- [x] Zähne putzen 
 - [ ] Trae und Anouar Hausmeisterdienst
 - [x] Heizdecke auspacken und ausprobieren 
 	- voll toll und voll notwendig 
@@ -315,6 +315,7 @@
 - [ ] Bettwäsche ausmessen 
 - [ ] Bettwäsche wechseln 
 - [ ] wann kommt Thomann Paket an 
+	- [ ] hab nen Download Link für guitar rig 7
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
 	- [x] ist er bei schul.cloud?
 		- ⟹<font color="#ff0000">Nein</font>
