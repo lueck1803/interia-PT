@@ -309,6 +309,7 @@
 	- [ ] live session anschauen und Arthur schicken 
 - [ ] Nicole Güldener schreiben ob sie bei sef angerufen hat?
 - [ ] Mathebuch 5a wie geht's weiter
+- [ ] Nach krtek stickern schauen und in whatsapp + signal hochladen
 - [ ] Buchseiten in eine Datei 
 - [ ] andreas Folien anschauen 
 - [ ] Friseur 
@@ -327,7 +328,8 @@
 - [ ] Trae und Anouar Hausmeisterdienst
 - [x] Heizdecke auspacken und ausprobieren 
 	- voll toll und voll notwendig 
-- [ ] Fön auspacken und ausprobieren 
+- [x] Fön auspacken und ausprobieren 
+	- [ ] sehr sehr sehr nice!
 - [ ] Bettwäsche ausmessen 
 - [ ] Bettwäsche wechseln 
 - [ ] wann kommt Thomann Paket an 
