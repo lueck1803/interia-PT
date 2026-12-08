@@ -305,6 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] was kosten die Karten für die klangphonics + Arthur und mir ne Karte kaufen+ Donnerstag 
 - [ ] Nicole Güldener schreiben ob sie bei sef angerufen hat?
 - [ ] Mathebuch 5a wie geht's weiter
 - [ ] Buchseiten in eine Datei 
