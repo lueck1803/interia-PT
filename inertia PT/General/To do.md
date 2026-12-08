@@ -373,6 +373,7 @@
 		- yasin <font color="#ff0000">3</font>
 		- Leandra <font color="#ff0000">1-</font> 
 		- [ ] daria
+		- Elda <font color="#ff0000">3-</font> da sie aber im G-Kurs ist und ein B-Mathewettbewerb hatte, würde ich ihr ne <font color="#ff0000">2-</font> geben.
 	- 8b
 		- anas <font color="#ff0000">3</font>
 		- Berkay <font color="#ff0000">1</font>
