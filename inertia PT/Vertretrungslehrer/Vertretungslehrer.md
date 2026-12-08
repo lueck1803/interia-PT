@@ -1,9 +1,9 @@
 # Ordner Links
 - [x] Dropbox Link verkürzen 
-	- [ ] Physik 10 Material: https://short-url.cc/Physik10Material
-	- [ ] Physik Literatur: https://short-url.cc/PhysikLiteratur
-	- [ ] Physik 8 Material: https://short-url.cc/Physik8 %% fold %%
-	- [ ] Mathe 8 Material: https://short-url.cc/Mathe8
+	- Physik 10 Material: https://short-url.cc/Physik10Material
+	- Physik Literatur: https://short-url.cc/PhysikLiteratur
+	- Physik 8 Material: https://short-url.cc/Physik8 %% fold %%
+	- Mathe 8 Material: https://short-url.cc/Mathe8
 # To-Do 
 - [ ] 
 ## alt
