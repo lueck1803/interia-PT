@@ -365,14 +365,17 @@
 		- [ ] Mathe-Wettbewerbe
 - [ ] Mathewettbewerb korrigieren
 	- [ ] Notendatei für Mathewettbewerb anlegen
-		- [ ] 8a
-		- [ ] 8b
-	- [ ] 5 Leute korrigieren
-		- anas <font color="#ff0000">3</font>
+		- [x] 8a
+		- [x] 8b
+	- 8a
 		- mia <font color="#ff0000">2</font>
 		- Melanie <font color="#ff0000">2+</font>
 		- yasin <font color="#ff0000">3</font>
+		- Leandra <font color="#ff0000">1-</font> 
 		- [ ] daria
+	- 8b
+		- anas <font color="#ff0000">3</font>
+		- [ ] Berkay
 		- Abdi <font color="#ff0000">2</font>
 		- Shanaja <font color="#ff0000">1</font>
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
@@ -400,7 +403,7 @@
 - [ ] 30° Wäsche mit Kuschelsocken  %% fold %%
 	- [x] anstellen  %% fold %%
 	- [x] schleudern 
-	- [x] aufhängen 
+	- [x] aufhängen  %% fold %%
 	- [ ] zusammen legen
 
  %% fold %%
