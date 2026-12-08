@@ -307,7 +307,7 @@
 
 
 - [ ] Protokoll weiter bei **Level Up**
-- [ ] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina 
+- [ ] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+zarar+imran
 - [x] Fön Halter anbringen 
 - [x] Zähne putzen 
 - [ ] Trae und Anouar Hausmeisterdienst
