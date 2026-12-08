@@ -308,6 +308,8 @@
 - [ ] Nicole Güldener schreiben ob sie bei sef angerufen hat?
 - [ ] Mathebuch 5a wie geht's weiter
 - [ ] Buchseiten in eine Datei 
+- [ ] andreas Folien anschauen 
+- [ ] Friseur 
 - [ ] Protokoll weiter bei **Level Up**
 - [ ] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+zarar+imran
 - [ ] Hausaufgabe dort eintragen Arbeitsblatt nr4 + Videos Schauen 
