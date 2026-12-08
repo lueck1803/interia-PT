@@ -315,14 +315,14 @@
 - [ ] Nach krtek stickern schauen und in whatsapp + signal hochladen
 - [x] Buchseiten in eine Datei 
 - [ ] andreas Folien anschauen 
-- [ ] Lina und samiha schreiben, dass sie gut mitgemacht haben heute
+- [x] Lina und samiha schreiben, dass sie gut mitgemacht haben heute
 - [ ] Friseur 
 - [ ] Kraftsport 
-- [ ] Thomann 
+- [x] Thomann 
 - [x] Handtücher Küche 
-- [ ] Verpackung Fön und Heizdecke weg
+- [x] Verpackung Fön und Heizdecke weg
 - [ ] Protokoll weiter bei **Level Up**
-- [ ] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+2026-12-08zarar+imran
+- [x] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+2026-12-08zarar+imran
 	- [x] Hausaufgabe dort eintragen Arbeitsblatt nr5 + Videos Schauen 
 	- [x] foto von Tafel 
 - [ ] video mit waage und archimedischem Prinzip 
