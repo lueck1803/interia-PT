@@ -312,6 +312,7 @@
 - [ ] Friseur 
 - [ ] Kraftsport 
 - [ ] Thomann 
+- [ ] Handtücher Küche 
 - [ ] Protokoll weiter bei **Level Up**
 - [ ] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+zarar+imran
 - [ ] Hausaufgabe dort eintragen Arbeitsblatt nr4 + Videos Schauen 
