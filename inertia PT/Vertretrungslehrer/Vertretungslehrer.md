@@ -16,10 +16,10 @@ Schreibt einen Spickzettel über die bearbeiteten Themen, bezieht Arbeitsblatt u
 Physik 10 Material: [https://short-url.cc/Physik10MaterialPhysik](https://short-url.cc/Physik10MaterialPhysik) Literatur: [https://short-url.cc/PhysikLiteratur](https://short-url.cc/PhysikLiteratur)  
 
 Nutzbare Literatur wäre:
--> Giancoli-E-Fluide_Gase-und-Flüssigkeiten 
--> Kräfte_Arbeit_Leistung_Energie_alt (zb. S.178) 
--> Körper_und_Bewegung 
--> Tipler-Fluide  
+➡️ Giancoli-E-Fluide_Gase-und-Flüssigkeiten 
+➡️ Kräfte_Arbeit_Leistung_Energie_alt (zb. S.178) 
+➡️ Körper_und_Bewegung 
+➡️ Tipler-Fluide  
 Beschreibung und Beispiele siehe Fotos.
 
 # To-Do 
