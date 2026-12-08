@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] Tipler fluidik export
+- [ ] Lösung Magdeburger Halbkugeln hochladen
 - [ ] was kosten die Karten für die klangphonics + Arthur und mir ne Karte kaufen+ Donnerstag 
 	- [ ] live session anschauen und Arthur schicken 
 - [x] Nicole Güldener schreiben ob sie bei sef angerufen hat?
