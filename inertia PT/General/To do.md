@@ -307,11 +307,12 @@
 
 - [ ] was kosten die Karten für die klangphonics + Arthur und mir ne Karte kaufen+ Donnerstag 
 	- [ ] live session anschauen und Arthur schicken 
-- [ ] Nicole Güldener schreiben ob sie bei sef angerufen hat?
+- [x] Nicole Güldener schreiben ob sie bei sef angerufen hat?
 - [ ] Mathebuch 5a wie geht's weiter
 - [ ] Nach krtek stickern schauen und in whatsapp + signal hochladen
 - [ ] Buchseiten in eine Datei 
 - [ ] andreas Folien anschauen 
+- [ ] Lina und samiha schreiben, dass sie gut mitgemacht haben heute
 - [ ] Friseur 
 - [ ] Kraftsport 
 - [ ] Thomann 
