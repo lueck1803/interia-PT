@@ -306,8 +306,12 @@
 	- [ ] zusammen legen
 
 - [x] Tipler fluidik export
-- [ ] Xenias Mutter anrufen/Telefonnummer suchen
+- [ ] 10 b Bestimmungen für Spickzettel+ Versuche von heute+Tafelaufschrieb+seiten im giancolli zu den Versuchen angeben+Video zu den Versuchen+Hausaufgabe 
+- [ ] Aufschrieb zu den Versuchen und den Resultaten 
 - [ ] Themen für Spickzettel 10 er ergänzen <font color="#48d1cc">Themenliste</font>
+- [ ] Rechenaufgabe zum pascalschen Prinzip 
+- [ ] 
+- [ ] Xenias Mutter anrufen/Telefonnummer suchen
 - [x] Lösung Magdeburger Halbkugeln hochladen
 - [ ] was kosten die Karten für die klangphonics + Arthur und mir ne Karte kaufen+ Donnerstag 
 	- [ ] live session anschauen und Arthur schicken 
