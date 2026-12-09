@@ -308,6 +308,7 @@
 - [x] Tipler fluidik export
 - [ ] Nudeln kochen 
 - [ ] Tastatur wischen
+- [ ] Nüsse Aufschrieb abheften
 - [ ] Gitarrenkabel ausprobieren
 - [ ] minotaur Gitarregurt richtig anbringen 
 - [ ] Wörter aus wh40k notieren 
