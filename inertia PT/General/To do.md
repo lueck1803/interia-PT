@@ -306,6 +306,9 @@
 	- [ ] zusammen legen
 
 - [x] Tipler fluidik export
+- [ ] Nudeln kochen 
+- [ ] Tastatur wischen
+- [ ] Gitarrenkabel ausprobieren
 - [ ] minotaur Gitarregurt richtig anbringen 
 - [ ] Wörter aus wh40k notieren 
 - [ ] Akteneinträge fertig
