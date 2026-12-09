@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [x] Tipler fluidik export
+- [ ] Wörter aus wh40k notieren 
 - [ ] Akteneinträge fertig
 - [ ] 10 b Bestimmungen für Spickzettel+ Versuche von heute+Tafelaufschrieb+seiten im giancolli zu den Versuchen angeben+Video zu den Versuchen+Hausaufgabe 
 - [ ] Aufschrieb zu den Versuchen und den Resultaten 
