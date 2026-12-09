@@ -310,7 +310,7 @@
 - [ ] Aufschrieb zu den Versuchen und den Resultaten 
 - [ ] Themen für Spickzettel 10 er ergänzen <font color="#48d1cc">Themenliste</font>
 - [ ] Rechenaufgabe zum pascalschen Prinzip 
-- [ ] 
+- [ ] Physik 10a meine 3. Hand mitnehmen+waage
 - [ ] Xenias Mutter anrufen/Telefonnummer suchen
 - [x] Lösung Magdeburger Halbkugeln hochladen
 - [ ] was kosten die Karten für die klangphonics + Arthur und mir ne Karte kaufen+ Donnerstag 
