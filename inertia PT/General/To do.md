@@ -314,6 +314,7 @@
 - [ ] Rechenaufgabe zum pascalschen Prinzip 
 - [ ] Rechenaufgabe zur Auftriebskraft 
 - [ ] Auftriebskraft Tafelaufschrieb vorbereiten 
+- [ ] Aufgaben zum hydrostatischen druck+Denksport Physik+Arbeitsblatt 
 - [ ] Physik 10a meine 3. Hand mitnehmen+waage
 - [ ] Xenias Mutter anrufen/Telefonnummer suchen
 - [x] Lösung Magdeburger Halbkugeln hochladen
