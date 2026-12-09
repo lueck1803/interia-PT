@@ -306,10 +306,13 @@
 	- [ ] zusammen legen
 
 - [x] Tipler fluidik export
+- [ ] Akteneinträge fertig
 - [ ] 10 b Bestimmungen für Spickzettel+ Versuche von heute+Tafelaufschrieb+seiten im giancolli zu den Versuchen angeben+Video zu den Versuchen+Hausaufgabe 
 - [ ] Aufschrieb zu den Versuchen und den Resultaten 
 - [ ] Themen für Spickzettel 10 er ergänzen <font color="#48d1cc">Themenliste</font>
 - [ ] Rechenaufgabe zum pascalschen Prinzip 
+- [ ] Rechenaufgabe zur Auftriebskraft 
+- [ ] Auftriebskraft Tafelaufschrieb vorbereiten 
 - [ ] Physik 10a meine 3. Hand mitnehmen+waage
 - [ ] Xenias Mutter anrufen/Telefonnummer suchen
 - [x] Lösung Magdeburger Halbkugeln hochladen
