@@ -385,7 +385,7 @@
 	- [ ] 1
 	- [ ] 2
 
-- [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten
+- [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten %% fold %%
 	- [ ] sef deshalb schreiben⟹geht nicht er hat kein Handy
 	- [ ] nochmal Äquivalenzumformung an die Tafel 
 	- [ ] wie gehe ich mit Ungleichungen um Seite in der Formelsammlung 
