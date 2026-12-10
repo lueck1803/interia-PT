@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [x] Tipler fluidik export
+- [x] Tipler fluidik exportß
 - [ ] Nudeln kochen 
 - [ ] ⤷in den kühlschrank
 - [ ] Tastatur wischen
