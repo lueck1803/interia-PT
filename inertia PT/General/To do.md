@@ -308,7 +308,7 @@
 - [x] Tipler fluidik export
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
 - [ ] Nudeln kochen 
-- [ ] ⤷in den kühlschrank
+	- [ ] ⤷in den kühlschrank
 - [ ] Tastatur wischen
 - [x] Nüsse Aufschrieb abheften
 - [ ] Gitarrenkabel ausprobieren
