@@ -309,6 +309,7 @@
 - [ ] Nochmal Hereos to us an der 8saiter
 - [ ] weiße gitarre vielleicht den spannstab stärker anziehen
 - [ ] black waltz vielleicht nur die 7. saite umstimmen?
+- [ ] Obsidian, welches Plugin macht bugs, wenn ich zweimal die gleiche md file in zwei tabs in der split ansicht aufhabe?
 - [ ] rechtschreiberkennung in schul.cloud
 - [x] Tipler fluidik export
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
