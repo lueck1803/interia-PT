@@ -5097,7 +5097,9 @@ Die Band verwendet aber ausschließlich diese Bedeutung. Für diese bedeutungen 
 		- Jünger als Hindenburg
 		- jemand der ein bisschen ist wie Hindenburg, aber nicht Hindenburg
 		- interessante politische Einstellung
-		- 
+		- kein linksliberaler demokratischer Kandidat, aber auf jeden Fall willens, potenziell mit der SPD zusammenzuarbeiten, was Hindenburg nicht so wirklich war
+		- der stirbt dann einfach, der hat dann einfach nen Herzinfarkt (laut wiki ne Lungenembolie), ein paar Wochen nachdem er mit Hindenburg gesprochen hat
+		- Roosevelt ist mit der gleichen Krise anders umgegangen
 		 %% fold %%
 # Biologie
 ## Tier und Pflanzen Bestimmungen %% fold %%
