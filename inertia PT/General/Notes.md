@@ -5092,7 +5092,8 @@ Die Band verwendet aber ausschließlich diese Bedeutung. Für diese bedeutungen 
 	- https://de.wikipedia.org/wiki/Reinhard_Scheer
 	- Der bereits 80-jährige **<u>Paul von Hindenburg hatte Scheer im Herbst 1928 als seinen Nachfolger im Amt des Reichspräsidenten</u>** vorgesehen und diesen auch darüber informiert. Dies traf sich mit Scheers eigenen Bestrebungen; er hatte bereits 1921 auf das Amt spekuliert und für seine Ambitionen Unterstützung gefunden, etwa bei der DVP, war damals aber wegen der Verlängerung von Friedrich Eberts Amtszeit nicht zum Zuge gekommen.[4] Scheer wollte Ende 1928 einer Einladung seines Rivalen in der Skagerrakschlacht, Admiral John Jellicoe, folgen, starb aber in Marktredwitz plötzlich an einer Lungenembolie.
 	- [Was sie bei ihren Nazi-Vergleichen weglassen! Historikerin Hoyer](https://www.youtube.com/watch?v=qnG4dNlDDRM?t=24m26s) (00:24:26)
-		- Admiral in der Skagerak Schlacht von 
+		- Admiral in der Skagerrak Schlacht von 1916
+		- Militär Kudos
 		- Jünger als Hindenburg
 		- jemand der ein bisschen ist wie Hindenburg, aber nicht Hindenburg
 		- interessante politische Einstellung

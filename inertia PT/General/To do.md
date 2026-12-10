@@ -305,7 +305,12 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Friseur 
+- [ ] Friseur + Geodreiecke
+- [ ] Alexia 
+	- [ ] tipp schicken, wie sie Töne finden kann und Chord progression
+	- [ ] Chords 
+- [ ] 8 saiter chords anschauen
+- [ ] 8 saiter scales anschauen
 - [ ] Nochmal Hereos to us an der 8saiter
 - [ ] weiße gitarre vielleicht den spannstab stärker anziehen
 - [ ] black waltz vielleicht nur die 7. saite umstimmen?
