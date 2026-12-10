@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [x] Tipler fluidik export
+- [ ] gurt am Bass anbringen 
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
 - [ ] Nudeln kochen 
 	- [ ] ⤷in den kühlschrank
