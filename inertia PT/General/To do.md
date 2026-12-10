@@ -307,6 +307,7 @@
 
 - [x] Tipler fluidik export
 - [ ] Nudeln kochen 
+- [ ] ⤷in den kühlschrank
 - [ ] Tastatur wischen
 - [x] Nüsse Aufschrieb abheften
 - [ ] Gitarrenkabel ausprobieren
