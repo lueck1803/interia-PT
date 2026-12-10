@@ -306,6 +306,10 @@
 	- [ ] zusammen legen
 
 - [ ] Friseur 
+- [ ] Nochmal Hereos to us an der 8saiter
+- [ ] weiße gitarre vielleicht den spannstab stärker anziehen
+- [ ] black waltz vielleicht nur die 7. saite umstimmen?
+- [ ] rechtschreiberkennung in schul.cloud
 - [x] Tipler fluidik export
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
 - [ ] Nudeln kochen 
