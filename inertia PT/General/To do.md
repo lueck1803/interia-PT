@@ -307,6 +307,7 @@
 
 - [ ] Friseur + Geodreiecke
 - [ ] kevin schreiben, warum ich erst so spät geantwortet habe
+- [ ] zino antworten
 - [ ] Alexia 
 	- [ ] tipp schicken, wie sie Töne finden kann und Chord progression
 	- [ ] Chords 
