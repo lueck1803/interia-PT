@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] Friseur + Geodreiecke
+- [ ] kevin schreiben, warum ich erst so spät geantwortet habe
 - [ ] Alexia 
 	- [ ] tipp schicken, wie sie Töne finden kann und Chord progression
 	- [ ] Chords 
