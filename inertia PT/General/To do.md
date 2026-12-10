@@ -305,6 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] Friseur 
 - [x] Tipler fluidik export
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
 - [ ] Nudeln kochen 
@@ -334,7 +335,6 @@
 - [x] Buchseiten in eine Datei 
 - [ ] andreas Folien anschauen 
 - [x] Lina und samiha schreiben, dass sie gut mitgemacht haben heute
-- [ ] Friseur 
 - [ ] Kraftsport 
 - [x] Thomann 
 - [x] Handtücher Küche 
