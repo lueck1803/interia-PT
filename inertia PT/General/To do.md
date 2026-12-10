@@ -306,7 +306,6 @@
 	- [ ] zusammen legen
 
 - [x] Tipler fluidik export
-- [ ] gurt am Bass anbringen 
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
 - [ ] Nudeln kochen 
 	- [ ] ⤷in den kühlschrank
@@ -314,6 +313,7 @@
 - [x] Nüsse Aufschrieb abheften
 - [ ] Gitarrenkabel ausprobieren
 - [ ] minotaur Gitarregurt richtig anbringen 
+- [ ] gurt am Bass anbringen 
 - [ ] Wörter aus wh40k notieren 
 - [ ] Akteneinträge fertig
 - [ ] 10 b Bestimmungen für Spickzettel+ Versuche von heute+Tafelaufschrieb+seiten im giancolli zu den Versuchen angeben+Video zu den Versuchen+Hausaufgabe 
