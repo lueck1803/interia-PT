@@ -309,22 +309,26 @@
 - [ ] Alexia 
 	- [ ] tipp schicken, wie sie Töne finden kann und Chord progression
 	- [ ] Chords 
-- [ ] 8 saiter chords anschauen
-- [ ] 8 saiter scales anschauen
-- [ ] Nochmal Hereos to us an der 8saiter
-- [ ] weiße gitarre vielleicht den spannstab stärker anziehen
-- [ ] black waltz vielleicht nur die 7. saite umstimmen?
+- [ ] Gitarre
+	- [ ] 8 saiter chords anschauen
+	- [ ] 8 saiter scales anschauen
+	- [ ] 8 saiter am verstärker testen
+	- [ ] anderes preset für 8saiter basteln
+	- [ ] rig 7 dingens runter laden
+	- [ ] Nochmal Hereos to us an der 8saiter
+	- [ ] weiße gitarre vielleicht den spannstab stärker anziehen
+	- [ ] black waltz vielleicht nur die 7. saite umstimmen?
+	- [ ] Gitarrenkabel ausprobieren
+	- [ ] minotaur Gitarregurt richtig anbringen 
+	- [ ] gurt am Bass anbringen 
 - [ ] Obsidian, welches Plugin macht bugs, wenn ich zweimal die gleiche md file in zwei tabs in der split ansicht aufhabe?
 - [ ] rechtschreiberkennung in schul.cloud
 - [x] Tipler fluidik export
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
 - [ ] Nudeln kochen 
 	- [ ] ⤷in den kühlschrank
-- [ ] Tastatur wischen
+- [x] Tastatur wischen
 - [x] Nüsse Aufschrieb abheften
-- [ ] Gitarrenkabel ausprobieren
-- [ ] minotaur Gitarregurt richtig anbringen 
-- [ ] gurt am Bass anbringen 
 - [ ] Wörter aus wh40k notieren 
 - [ ] Akteneinträge fertig
 - [ ] 10 b Bestimmungen für Spickzettel+ Versuche von heute+Tafelaufschrieb+seiten im giancolli zu den Versuchen angeben+Video zu den Versuchen+Hausaufgabe 
@@ -367,8 +371,8 @@
 - wann kommt Thomann Paket an 
 	- [ ] hab nen Download Link für guitar rig 7
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
-	- [x] ist er bei schul.cloud?
-		- ⟹<font color="#ff0000">Nein</font>
+	- [x] ist er bei schul.cloud? %% fold %%
+		- ⟹<font color="#ff0000">Nein</font> %% fold %%
 	- [x] schloss zum Fahrradkontainer ölen %% fold %%
 - [ ] Mathebuch Seite 43  %% fold %%
 	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
