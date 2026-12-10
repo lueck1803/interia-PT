@@ -305,7 +305,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [x] Tipler fluidik exportß
+- [x] Tipler fluidik export
+- [ ] großen Karton wegwerfen+kleinen Karton archivieren 
 - [ ] Nudeln kochen 
 - [ ] ⤷in den kühlschrank
 - [ ] Tastatur wischen
