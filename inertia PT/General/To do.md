@@ -314,6 +314,7 @@ Aber $(7 cm)^2 = 7cm \cdot 7 cm = 7 \cdot 7 \cdot cm \cdot cm = 7\cdot 7 cm^2 = 
 jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 
 - [ ] wo ist mein 5er Mathebuch?
+- [ ] Anna wegen onedrive Link fragen
 - [ ] andere Bilder für die Bandlücke finden 
 - [ ] Metallbindung/Kobaltente Bindung 
 
@@ -387,7 +388,7 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 - [ ] Bettwäsche wechseln 
 - wann kommt Thomann Paket an 
 	- [ ] hab nen Download Link für guitar rig 7
-- [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen  %% fold %%
+- [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
 	- [x] ist er bei schul.cloud? %% fold %%
 		- ⟹<font color="#ff0000">Nein</font> %% fold %%
 	- [x] schloss zum Fahrradkontainer ölen %% fold %%
