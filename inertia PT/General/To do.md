@@ -314,6 +314,7 @@ Aber $(7 cm)^2 = 7cm \cdot 7 cm = 7 \cdot 7 \cdot cm \cdot cm = 7\cdot 7 cm^2 = 
 jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 
 - [ ] wo ist mein 5er Mathebuch?
+- [ ] 5a Mathearbeit Termin eintragen 
 - [ ] ali und dastan ärgern ilayda
 - [ ] akteneintrag elias
 - [ ] Anna wegen onedrive Link fragen
