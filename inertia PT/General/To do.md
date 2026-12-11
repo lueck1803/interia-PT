@@ -316,6 +316,7 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 ![[../../Leiter-Isolator-Halbleiter.jpg]]
 
 - [ ] yusufs Mutter schreiben dass Yusuf so ein Mysterium ist😅
+- [ ] Aufgaben für Narges zusammen stellen 
 - [ ] Friseur + Geodreiecke
 - [ ] kevin schreiben, warum ich erst so spät geantwortet habe
 - [ ] zino antworten
@@ -339,7 +340,6 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 - [x] Tipler fluidik export
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
 - [ ] Nudeln kochen 
-	- [ ] ⤷in den kühlschrank
 - [x] Tastatur wischen
 - [x] Nüsse Aufschrieb abheften
 - [ ] Wörter aus wh40k notieren 
