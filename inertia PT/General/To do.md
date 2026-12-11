@@ -313,6 +313,7 @@ Deshalb wäre $A=a^2=(7cm)^2$ ja richtig für eines der Quadrate.
 Aber $(7 cm)^2 = 7cm \cdot 7 cm = 7 \cdot 7 \cdot cm \cdot cm = 7\cdot 7 cm^2 = 49 cm^2$  
 jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 
+- [ ] wo ist mein 5er Mathebuch?
 - [ ] andere Bilder für die Bandlücke finden 
 - [ ] Metallbindung/Kobaltente Bindung 
 
@@ -386,7 +387,7 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 - [ ] Bettwäsche wechseln 
 - wann kommt Thomann Paket an 
 	- [ ] hab nen Download Link für guitar rig 7
-- [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
+- [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen  %% fold %%
 	- [x] ist er bei schul.cloud? %% fold %%
 		- ⟹<font color="#ff0000">Nein</font> %% fold %%
 	- [x] schloss zum Fahrradkontainer ölen %% fold %%
