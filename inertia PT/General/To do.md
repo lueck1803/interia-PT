@@ -313,7 +313,7 @@ Deshalb wäre $A=a^2=(7cm)^2$ ja richtig für eines der Quadrate.
 Aber $(7 cm)^2 = 7cm \cdot 7 cm = 7 \cdot 7 \cdot cm \cdot cm = 7\cdot 7 cm^2 = 49 cm^2$  
 jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 
-
+![[../../Leiter-Isolator-Halbleiter.jpg]]
 
 - [ ] Friseur + Geodreiecke
 - [ ] kevin schreiben, warum ich erst so spät geantwortet habe
