@@ -315,6 +315,7 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 
 - [ ] wo ist mein 5er Mathebuch?
 - [ ] ali und dastan ärgern ilayda
+- [ ] akteneintrag elias
 - [ ] Anna wegen onedrive Link fragen
 - [ ] andere Bilder für die Bandlücke finden 
 - [ ] Metallbindung/Kobaltente Bindung 
