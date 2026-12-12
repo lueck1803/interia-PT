@@ -598,8 +598,15 @@ $x=\frac{\pu{ 41}}{30}$
 ## Distributivgesetz
 
 # Mathewettbewerb
+## Korrekturanweisungen
 ![[../../../../Pasted image 20261212114721.png]]
 ![[../../../../Pasted image 20261212114735.png]]
 
+## Lerntagebuchanweisungen
+
+Leg dir bitte mit den Dingen die ich dir geschrieben habe mal unbedingt **ein Lerntagebuch/ eine Wissenssammlung** an.  
+Die würde ich gerne vor den Ferien noch sehen
+
+![[../../../../Pasted image 20261212125736.png]]
 
 
