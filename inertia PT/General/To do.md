@@ -320,6 +320,10 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 	- [ ] zusammen legen
 
 - [ ] Nudeln in den Kühlschrank 
+- [ ] gut Zähne putzen 
+- [ ] Maulwurf einscannen 
+- [ ] duschen 
+- [ ] Friseur + Geodreiecke
 
 
 - [ ] Ja danke, dass du meine Grundproblematik und mein Dilemma erkannt und nochmal benannt hast. 👌
@@ -357,18 +361,18 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [ ] halliday leiter nicht Leiter Halbleiter 
 - [ ] 5a Mathearbeit Termin eintragen 
 - [x] bilder durchsuchen nach 5er Mathebuch Foto 
-	- [ ] keins vom Namensteil 
+	- [ ] keins vom Namensteil gefunden 
 - [ ] ali und dastan ärgern ilayda
 - [ ] akteneintrag elias
 - [ ] Anna wegen onedrive Link fragen
 - [ ] andere Bilder für die Bandlücke finden 
-- [ ] Metallbindung/Kobaltente Bindung 
+- [ ] Metallbindung/Kovaltente Bindung 
 
 ![[../../Leiter-Isolator-Halbleiter.jpg]]
 
 - [ ] yusufs Mutter schreiben dass Yusuf so ein Mysterium ist😅
-- [ ] Aufgaben für Narges zusammen stellen 
-- [ ] Friseur + Geodreiecke
+- [x] Aufgaben für Narges zusammen stellen 
+	- [ ] sie soll einfach das Lerntagebuch machen 
 - [ ] kevin schreiben, warum ich erst so spät geantwortet habe
 - [ ] zino antworten
 - [ ] Alexia 
@@ -390,7 +394,7 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [ ] rechtschreiberkennung in schul.cloud
 - [x] Tipler fluidik export
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
-- [ ] Nudeln kochen 
+- [x] Nudeln kochen 
 - [x] Tastatur wischen
 - [x] Nüsse Aufschrieb abheften
 - [ ] Wörter aus wh40k notieren 
@@ -431,9 +435,9 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [x] Fön auspacken und ausprobieren 
 	- sehr sehr sehr nice!
 - [ ] Bettwäsche ausmessen 
-- [ ] Bettwäsche wechseln 
+- [ ] Bettwäsche wechseln  %% fold %%
 - wann kommt Thomann Paket an 
-	- [ ] hab nen Download Link für guitar rig 7
+	- [ ] hab nen Download Link für guitar rig 7 %% fold %%
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen  %% fold %%
 	- [x] ist er bei schul.cloud? %% fold %%
 		- ⟹<font color="#ff0000">Nein</font> %% fold %%
