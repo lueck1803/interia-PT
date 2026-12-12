@@ -320,6 +320,10 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 	- [ ] zusammen legen
 
 - [ ] Nudeln in den Kühlschrank 
+- [ ] gut Zähne putzen 
+- [ ] Na
+- [ ] duschen 
+- [ ] Friseur + Geodreiecke
 
 
 - [ ] Ja danke, dass du meine Grundproblematik und mein Dilemma erkannt und nochmal benannt hast. 👌
@@ -369,7 +373,6 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [ ] yusufs Mutter schreiben dass Yusuf so ein Mysterium ist😅
 - [x] Aufgaben für Narges zusammen stellen 
 	- [ ] sie soll einfach das Lerntagebuch machen 
-- [ ] Friseur + Geodreiecke
 - [ ] kevin schreiben, warum ich erst so spät geantwortet habe
 - [ ] zino antworten
 - [ ] Alexia 
@@ -432,9 +435,9 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [x] Fön auspacken und ausprobieren 
 	- sehr sehr sehr nice!
 - [ ] Bettwäsche ausmessen 
-- [ ] Bettwäsche wechseln 
+- [ ] Bettwäsche wechseln  %% fold %%
 - wann kommt Thomann Paket an 
-	- [ ] hab nen Download Link für guitar rig 7
+	- [ ] hab nen Download Link für guitar rig 7 %% fold %%
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen  %% fold %%
 	- [x] ist er bei schul.cloud? %% fold %%
 		- ⟹<font color="#ff0000">Nein</font> %% fold %%
