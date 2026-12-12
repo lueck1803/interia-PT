@@ -5,9 +5,10 @@
 - [ ] Bügelbrettbezug
 # Stadt
 - [ ] schicke jacke
-- [ ] Geodreieck
-	- [ ] klein
-	- [ ] mittelgroß
+- [ ] Portemonnaie 
+- [x] Geodreieck
+	- [x] klein
+	- [x] mittelgroß
 - [ ] mini rasierschaum
 - [ ] neue Whiteboard marker 
 - [x] satz dünner pics kaufen, so dünn wie repair tool

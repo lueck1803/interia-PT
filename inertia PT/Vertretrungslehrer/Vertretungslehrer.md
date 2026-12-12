@@ -1453,7 +1453,7 @@ Jahrgangsteamsitzungen
 - Montag, 17.08.2026 - Jahrgang 6
 - Dienstag, 18.08.2026 - Jahrgang 5
 ## Gesamtkonferenz
-### GK1 %% fold %%
+### GK1
 - Handytaschen und ⟹ vertagt
 - neue Kollegen:
 - Hanno über nimmt Fachbereich GTA
