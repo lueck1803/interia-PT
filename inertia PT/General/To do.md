@@ -325,7 +325,7 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 	- [ ] zusammen legen
 - [x] Handtücher wechseln 
 - [ ] Dampfdruckkochtopf reinigen 
-- [ ] alte schwarze Kugelschreiber 
+- [ ] alte schwarze Kugelschreiber weg schmeißen, ich bin es wert gutes Material zu benutzen ich muss mich nicht quälen 
 - [x] Nasenhaare 
 - [ ] Zahnbürste wechseln 
 - [ ] Bettwäsche wechseln 
