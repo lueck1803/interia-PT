@@ -4,6 +4,7 @@
 - [ ] halloween kostüm
 - [ ] Bügelbrettbezug
 # Stadt
+- [ ] schicke jacke
 - [ ] Geodreieck
 	- [ ] klein
 	- [ ] mittelgroß
