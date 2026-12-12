@@ -357,17 +357,18 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [ ] halliday leiter nicht Leiter Halbleiter 
 - [ ] 5a Mathearbeit Termin eintragen 
 - [x] bilder durchsuchen nach 5er Mathebuch Foto 
-	- [ ] keins vom Namensteil 
+	- [ ] keins vom Namensteil gefunden 
 - [ ] ali und dastan ärgern ilayda
 - [ ] akteneintrag elias
 - [ ] Anna wegen onedrive Link fragen
 - [ ] andere Bilder für die Bandlücke finden 
-- [ ] Metallbindung/Kobaltente Bindung 
+- [ ] Metallbindung/Kovaltente Bindung 
 
 ![[../../Leiter-Isolator-Halbleiter.jpg]]
 
 - [ ] yusufs Mutter schreiben dass Yusuf so ein Mysterium ist😅
-- [ ] Aufgaben für Narges zusammen stellen 
+- [x] Aufgaben für Narges zusammen stellen 
+	- [ ] sie soll einfach das Lerntagebuch machen 
 - [ ] Friseur + Geodreiecke
 - [ ] kevin schreiben, warum ich erst so spät geantwortet habe
 - [ ] zino antworten
@@ -390,7 +391,7 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [ ] rechtschreiberkennung in schul.cloud
 - [x] Tipler fluidik export
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
-- [ ] Nudeln kochen 
+- [x] Nudeln kochen 
 - [x] Tastatur wischen
 - [x] Nüsse Aufschrieb abheften
 - [ ] Wörter aus wh40k notieren 
