@@ -323,7 +323,7 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
-- [ ] Handtücher wechseln 
+- [x] Handtücher wechseln 
 - [ ] Bettwäsche wechseln 
 - [ ] Nudeln in den Kühlschrank 
 - [ ] einkaufen 
