@@ -314,11 +314,17 @@ Aber $(7 cm)^2 = 7cm \cdot 7 cm = 7 \cdot 7 \cdot cm \cdot cm = 7\cdot 7 cm^2 = 
 jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 
 - [ ] 60° Wäsche
+	- [x] anstellen 
+	- [ ] schleudern 
+	- [ ] aufhängen 
+	- [ ] zusammen legen
+- [ ] 60° Wäsche
 	- [ ] anstellen 
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
-
+- [ ] Handtücher wechseln 
+- [ ] Bettwäsche wechseln 
 - [ ] Nudeln in den Kühlschrank 
 - [ ] einkaufen 
 - [ ] Bart 
