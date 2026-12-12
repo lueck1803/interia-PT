@@ -479,7 +479,7 @@ Handschriftliche Anmerkung:
 **Kurzform passt wunderbar im Kasten unter: 3. Fall**
 <u>sg:</u> der/das -> dem       die    -> der
 <u>pl:</u> die -> den +n
-
+ %% fold %%
 ~={Gold}Akkusativ=~
 <u>sg:</u> der -> den 
  %% fold %%
