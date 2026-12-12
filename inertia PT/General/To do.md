@@ -317,10 +317,10 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 - [ ] 60° Wäsche
 	- [x] anstellen 
 	- [x] schleudern 
-	- [ ] aufhängen 
+	- [x] aufhängen 
 	- [ ] zusammen legen
 - [ ] 60° Wäsche
-	- [ ] anstellen 
+	- [x] anstellen 
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
@@ -345,8 +345,9 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 - [x] Bart 
 - [x] gut Zähne putzen 
 - [ ] Maulwurf einscannen 
-- [ ] duschen 
-- [ ] Friseur + Geodreiecke
+- [x] duschen 
+- [ ] Friseur 
+- [x] Geodreiecke
 
 
 - [ ] Ja danke, dass du meine Grundproblematik und mein Dilemma erkannt und nochmal benannt hast. 👌
