@@ -320,6 +320,8 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 	- [ ] zusammen legen
 
 - [ ] Nudeln in den Kühlschrank 
+- [ ] einkaufen 
+- [ ] Bart 
 - [ ] gut Zähne putzen 
 - [ ] Maulwurf einscannen 
 - [ ] duschen 
