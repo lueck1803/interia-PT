@@ -325,7 +325,7 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 	- [ ] zusammen legen
 - [x] Handtücher wechseln 
 - [ ] Dampfdruckkochtopf reinigen 
-- [ ] Nasenhaare 
+- [x] Nasenhaare 
 - [ ] Zahnbürste wechseln 
 - [ ] Bettwäsche wechseln 
 - [ ] badfußmatte wechseln 
@@ -335,8 +335,8 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 - [ ] Spülmaschine ausräumen + Regeneriersalz kontrollieren 
 - [ ] Nudeln in den Kühlschrank 
 - [ ] einkaufen 
-- [ ] Bart 
-- [ ] gut Zähne putzen 
+- [x] Bart 
+- [x] gut Zähne putzen 
 - [ ] Maulwurf einscannen 
 - [ ] duschen 
 - [ ] Friseur + Geodreiecke
