@@ -609,4 +609,17 @@ Die würde ich gerne vor den Ferien noch sehen
 
 ![[../../../../Pasted image 20261212125736.png]]
 
+Das Lerntagebuch ist so gedacht, dass man seine "Fehler" aufarbeitet. Beschreibt was falsch war, bzw. seinen Denkfehler benennt und dann sauber aufschreibt wie man das korrekt macht.
 
+Mathe Material: https://short-url.cc/Mathe8
+
+Unter dem Link ist auch mein Beispiel für die Wissenssammlung/das Lerntagebuch.
+Mittlerweile finde ich die Bezeichnung **Lerntagebuch** passender.
+
+In meinen Beispielen fehlt noch, zu notieren, was der Denkfehler war. Der ist ja individuell anders. Schau dir an, was bei dir der Denkfehler war. Ich weiß es. Wäre aber gut, wenn du es selbst herausfindest.
+
+Warum du das machen sollst?  
+Deine Note auf den Mathewettbewerb ist eine **5**  
+Gut, du warst in der Lernphase wirklich lange nicht da. Ich weiß.  
+Macht ja auch alles nichts.  
+Ich möchte dir aber eine Chance geben diese Note wieder auszugleichen.
