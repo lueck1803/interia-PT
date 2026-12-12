@@ -319,7 +319,6 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] 5er Mathebuch Namen rein und vorne beschriften 
 
 - [ ] Ja danke, dass du meine Grundproblematik und mein Dilemma erkannt und nochmal benannt hast. 👌
 
@@ -350,7 +349,9 @@ Mit dem man eher mit einem lachenden als einem verbitterten und vergrämten/miss
 
 Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [ ] wo ist mein 5er Mathebuch?
-- [ ] geht das Grafiktablett noch?
+	- [ ] 5er Mathebuch Namen rein und vorne beschriften 
+- [x] geht das Grafiktablett noch?
+	- Treiber neu installiert
 - [ ] halliday leiter nicht Leiter Halbleiter 
 - [ ] 5a Mathearbeit Termin eintragen 
 - [ ] bilder durchsuchen nach 5er Mathebuch Foto 
@@ -430,7 +431,7 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [ ] Bettwäsche wechseln 
 - wann kommt Thomann Paket an 
 	- [ ] hab nen Download Link für guitar rig 7
-- [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen 
+- [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen  %% fold %%
 	- [x] ist er bei schul.cloud? %% fold %%
 		- ⟹<font color="#ff0000">Nein</font> %% fold %%
 	- [x] schloss zum Fahrradkontainer ölen %% fold %%
