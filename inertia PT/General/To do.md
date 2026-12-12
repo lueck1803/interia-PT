@@ -319,6 +319,8 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] 5er Mathebuch Namen rein und vorne beschriften 
+
 - [ ] Ja danke, dass du meine Grundproblematik und mein Dilemma erkannt und nochmal benannt hast. 👌
 
 Ich möchte nicht dass du dich unwohl fühlst und wie deine Assoziationen am Ende waren und wie schockierend das für dich war, war in meiner Perspektive des Moments nicht ab zu sehen. 
@@ -437,7 +439,7 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
 	- [ ] 4 
 - [ ] S. 44  %% fold %%
-	- [ ] <font color="#00b0f0">5 c) blau</font> <font color="#ff0000">5c) rot</font>
+	- [ ] <font color="#00b0f0">5 c) blau</font> <font color="#ff0000">5c) rot</font> %% fold %%
 	- [ ] <font color="#00b0f0">6 d) blau</font> <font color="#ff0000">6 d) rot</font>
 - [ ] S 45  %% fold %%
 	- [ ] 1
