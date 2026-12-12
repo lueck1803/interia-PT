@@ -344,6 +344,7 @@ Mit dem man eher mit einem lachenden als einem verbitterten und vergrämten/miss
 Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [ ] wo ist mein 5er Mathebuch?
 - [ ] geht das Grafiktablett noch?
+- [ ] halliday leiter nicht Leiter Halbleiter 
 - [ ] 5a Mathearbeit Termin eintragen 
 - [ ] bilder durchsuchen nach 5er Mathebuch Foto 
 - [ ] ali und dastan ärgern ilayda
