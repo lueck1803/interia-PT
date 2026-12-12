@@ -604,8 +604,8 @@ $x=\frac{\pu{ 41}}{30}$
 
 ## Lerntagebuchanweisungen
 
-Leg dir bitte mit den Dingen die ich dir geschrieben habe mal unbedingt **ein Lerntagebuch/ eine Wissenssammlung** an.  
-Die würde ich gerne vor den Ferien noch sehen
+Leg dir bitte mit den Aufgaben die ich dir geschrieben habe mal **ein Lerntagebuch/ eine Wissenssammlung** an. Das/Die würde ich gerne vor den Ferien noch sehen.  
+Ich scanne dir deinen Mathewettbewerb auch noch ein, dann kannst du zu allem Einträge für dein Lerntagebuch schreiben.
 
 ![[../../../../Pasted image 20261212125736.png]]
 
@@ -617,6 +617,8 @@ Unter dem Link ist auch mein Beispiel für die Wissenssammlung/das Lerntagebuch.
 Mittlerweile finde ich die Bezeichnung **Lerntagebuch** passender.
 
 In meinen Beispielen fehlt noch, zu notieren, was der Denkfehler war. Der ist ja individuell anders. Schau dir an, was bei dir der Denkfehler war. Ich weiß es. Wäre aber gut, wenn du es selbst herausfindest.
+
+Kannst aber gerne fragen
 
 Warum du das machen sollst?  
 Deine Note auf den Mathewettbewerb ist eine **5**  
