@@ -459,7 +459,7 @@ $-\frac{18}{7}=-\frac{18\cdot \color{cyan} 2}{7\cdot \color{cyan}2}=-\frac{36}{1
 #### a)
 $\frac{3}{5}+\frac{5}{4}$
 $=\frac{3\cdot \color{cyan}4}{5\cdot \color{cyan}4}+\frac{5\cdot \color{orange}5}{4\cdot\color{orange}5}$ 
-$=\frac{12+25}{20}$
+$=\frac{12+25}{20}$ %% fold %%
 $=\frac{37}{20}=1,85$
 #### b) 
 $\frac{8}{3}-\frac{7}{2}+\frac{13}{5}$
@@ -597,7 +597,9 @@ $x=\frac{\pu{ 41}}{30}$
 
 ## Distributivgesetz
 
-
+# Mathewettbewerb
+![[../../../../Pasted image 20261212114721.png]]
+![[../../../../Pasted image 20261212114735.png]]
 
 
 
