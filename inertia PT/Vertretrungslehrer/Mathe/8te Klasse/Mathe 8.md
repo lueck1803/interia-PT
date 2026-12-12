@@ -439,7 +439,7 @@ $\frac{9}{27}=\frac{9\cdot \color{cyan}2}{27\cdot \color{cyan}2}=\frac{18}{54}$
 
 #### f)
 $-\frac{11}{12}\fbox{>} -\frac{34}{36}$
-$-\frac{11}{12}=\frac{11\cdot \color{cyan}3}{12 \cdot \color{cyan}3}=-\frac{33}{36}$
+$-\frac{11}{12}=\frac{11\cdot \color{cyan}3}{12 \cdot \color{cyan}3}=-\frac{33}{36}$ %% fold %%
 
 #### g)
 $\frac{4}{9}\fbox{} \frac{5}{11}$
