@@ -28,6 +28,7 @@
 ## Jetzt
 - Einkaufswagen 
 - [ ] senf
+- [ ] anti kalk tabs
 - [x] pizza pizza pizaa
 - [x] äpfel
 - [x] bananen
