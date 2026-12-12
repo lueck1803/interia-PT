@@ -6,17 +6,7 @@
 # Stadt
 - [ ] schicke jacke
 - [ ] Portemonnaie 
-- [x] Geodreieck
-	- [x] klein
-	- [x] mittelgroß
 - [ ] mini rasierschaum
-- [ ] neue Whiteboard marker 
-- [x] satz dünner pics kaufen, so dünn wie repair tool
-- [x] Backofenreiniger 
-- [x] Polsterreiniger 
-- [x] <font color="#ff0000">Luftballons</font> 
-- [x] Knete
-- [x] Strohhalme 
 # Internet 
 - [x] Usb ⇔ Usb-c Kabel (2m)
 - [ ] Schweißgerät *Parkside PFDS 120 A2*
