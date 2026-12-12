@@ -319,7 +319,7 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Nudeln in
+- [ ] Nudeln in den Kühlschrank 
 
 
 - [ ] Ja danke, dass du meine Grundproblematik und mein Dilemma erkannt und nochmal benannt hast. 👌
@@ -356,7 +356,8 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 	- Treiber neu installiert
 - [ ] halliday leiter nicht Leiter Halbleiter 
 - [ ] 5a Mathearbeit Termin eintragen 
-- [ ] bilder durchsuchen nach 5er Mathebuch Foto 
+- [x] bilder durchsuchen nach 5er Mathebuch Foto 
+	- [ ] keins vom Namensteil 
 - [ ] ali und dastan ärgern ilayda
 - [ ] akteneintrag elias
 - [ ] Anna wegen onedrive Link fragen
