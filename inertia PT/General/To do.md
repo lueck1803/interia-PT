@@ -466,14 +466,14 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 	- [x] ist er bei schul.cloud? %% fold %%
 		- ⟹<font color="#ff0000">Nein</font> %% fold %%
 	- [x] schloss zum Fahrradkontainer ölen %% fold %%
-- [ ] Mathebuch Seite 43  %% fold %%
+- [ ] Mathebuch Seite 43
 	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
 	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
 	- [ ] 4 
-- [ ] S. 44  %% fold %%
+- [ ] S. 44
 	- [ ] <font color="#00b0f0">5 c) blau</font> <font color="#ff0000">5c) rot</font> %% fold %%
 	- [ ] <font color="#00b0f0">6 d) blau</font> <font color="#ff0000">6 d) rot</font>
-- [ ] S 45  %% fold %%
+- [ ] S 45
 	- [ ] 1
 	- [ ] 2
 
