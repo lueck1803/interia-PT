@@ -21,6 +21,8 @@
 - Einkaufswagen 
 - [ ] senf
 - [ ] anti kalk tabs
+- [ ] saft
+- [ ] spitze
 - [x] pizza pizza pizaa
 - [x] äpfel
 - [x] bananen
