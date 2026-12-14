@@ -22,7 +22,7 @@
 - [ ] senf
 - [ ] anti kalk tabs
 - [ ] saft
-- [ ] spitze
+- [ ] Spitzwegerich Hustensaft 
 - [x] pizza pizza pizaa
 - [x] äpfel
 - [x] bananen
@@ -32,7 +32,7 @@
 - [x] Aufstrich 
 - [x] Schmelzkäse Scheiben 
 - [x] bier
-- [x] backpapier 
+- [ ] backpapier 
 - [x] Spülmaschinenpulver 
 - [x] Kaugummi 
 - [x] Toilettenpapier 
