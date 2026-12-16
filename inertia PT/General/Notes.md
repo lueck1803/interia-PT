@@ -103,19 +103,13 @@ I look forward to your reply.
 Kind regards 
 Lukas Walter 
 # Nachrichten an Leute
-## 2026-11-27 
-### Fachschaft 
-Chemie? 
+## 2026-12-16
 
-Nur eins von vielen Beispielen 
-zB Atommodell
-Ich hab den Rutherford Streuversuch besprochen 
+Super lustig dass mich die Kunstlehrerin die auf der Weihnachtsfeier mit mir gequatscht mich anruft dass ich ihrer Klasse sagen soll, dass sie später kommt und sie vor dem Kunstraum warten sollen😅
+Ich der zu Hause bin und krank ist.
+Ich hab dann in meine Physik Gruppe geschrieben die ich mit der Klasse habe und ich konnte ihr damit helfen.
+Ergibt für mich wirklich wenig Sinn, dass sie mich anruft, es gibt so viele andere die sie stattdessen anrufen könnte.
 
----
-
-Aber ja 
-### bilge
-Ich glaube ich muss mich tatsächlich einfach mal 
 
 ## 2026-11-23 Frau Rohr 
 Frau Laumann hat mir bereits geantwortet. 
@@ -570,9 +564,9 @@ Die letzten Tage hatte ich aber wieder gehäuft Tendenzen
 ## 2026-09-13
 
 Ich meine da sehr viel mit...  %% fold %%
-
+ %% fold %%
 Ich kann es schwer ausdrücken. 
-
+ %% fold %%
 In erster Linie will ich damit Mitgefühl ausdrücken. 
 
 Fühl dich wertgeschätzt 
