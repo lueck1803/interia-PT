@@ -19,6 +19,7 @@
 # Aldi
 ## Jetzt
 - Einkaufswagen 
+- [ ] Toast 
 - [ ] senf
 - [ ] anti kalk tabs
 - [ ] saft
@@ -26,9 +27,7 @@
 - [x] pizza pizza pizaa
 - [x] äpfel
 - [x] bananen
-- [x] saft
 - [x] Kaffee?
-- [x] Toast 
 - [x] Aufstrich 
 - [x] Schmelzkäse Scheiben 
 - [x] bier
