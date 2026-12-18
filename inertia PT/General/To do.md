@@ -341,9 +341,9 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 - [ ] Zahnbürste wechseln 
 - [ ] Bettwäsche wechseln 
 - [ ] badfußmatte wechseln 
-- [ ] Zinktablette nehmen 
-- [ ] Vitamin D
-- [ ] vitamin B12 
+- [x] Zinktablette nehmen 
+- [x] Vitamin D
+- [x] vitamin B12 
 - [ ] Spülmaschine ausräumen + Regeneriersalz kontrollieren 
 - [x] Nudeln in den Kühlschrank 
 - [ ] einkaufen 

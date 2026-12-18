@@ -607,6 +607,10 @@ $x=\frac{\pu{ 41}}{30}$
 Leg dir bitte mit den Aufgaben die ich dir geschrieben habe mal **ein Lerntagebuch/ eine Wissenssammlung** an. Das/Die würde ich gerne vor den Ferien noch sehen.  
 Ich scanne dir deinen Mathewettbewerb auch noch ein, dann kannst du zu allem Einträge für dein Lerntagebuch schreiben.
 
+Leg dir bitte zum Mathewettbewerb mal **ein Lerntagebuch/ eine Wissenssammlung** an. 
+
+Ich scanne dir deinen Mathewettbewerb auch noch ein, dann kannst du zu allem Einträge für dein Lerntagebuch schreiben.
+
 ![[../../../../Pasted image 20261212125736.png]]
 
 Das Lerntagebuch ist so gedacht, dass man seine "Fehler" aufarbeitet. Beschreibt was falsch war, bzw. seinen Denkfehler benennt und dann sauber aufschreibt wie man das korrekt macht.
