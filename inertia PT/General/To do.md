@@ -316,7 +316,7 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 - [ ] Brokkoli kochen
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
-	- [ ] schleudern 
+	- [x] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 - [ ] 60° Wäsche
