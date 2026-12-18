@@ -22,10 +22,10 @@
 - Einkaufswagen 
 - [ ] Elmex Gel
 - [x] Toast 
-- [ ] Pizza
+- [x] Pizza
 - [x] senf
 - [x] anti kalk tabs
-- [ ] saft
+- [x] saft
 - [ ] Spitzwegerich Hustensaft 
 - [x] pizza pizza pizaa
 - [x] äpfel
