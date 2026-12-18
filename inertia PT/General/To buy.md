@@ -23,7 +23,7 @@
 - [ ] Elmex Gel
 - [ ] Toast 
 - [ ] Pizza
-- [ ] senf
+- [x] senf
 - [ ] anti kalk tabs
 - [ ] saft
 - [ ] Spitzwegerich Hustensaft 
