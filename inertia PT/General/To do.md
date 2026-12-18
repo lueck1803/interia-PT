@@ -355,34 +355,7 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 - [x] Geodreiecke
 
 
-- [ ] Ja danke, dass du meine Grundproblematik und mein Dilemma erkannt und nochmal benannt hast. 👌
 
-Ich möchte nicht dass du dich unwohl fühlst und wie deine Assoziationen am Ende waren und wie schockierend das für dich war, war in meiner Perspektive des Moments nicht ab zu sehen. 
-
-Ich blickte wirklich unverfänglich darauf. 
-Meine Assoziationen wie sie beschrieben waren. 
-
-Ich hätte aber ahnen können, dass du da direkt bildliche und aktive Vorstellungen hattest. 
-
-Ich komischerweise und auch unglaubwürdiger weiße tatsächlich gar nicht. 
-
-Ist aber nicht meine Aufgabe bzw sinnvoll dir meine unbedarftheit glaubwürdig zu machen 🤷.
-Das muss man mir einfach glauben dass ich dann ganz häufig sehr stark an gewissen Assoziationen hänge die untypisch für andere sind. 🤷‍♂️
-Ist aber auch einfach mein mich schon immer begleitender Leidenspunkt. 
-
-Und selbst wenn die Assoziation die in dir so abstoßend hervorgerufen wurde, die von mir intendierte gewesen wäre, ist es auch erschütternd dass es selbst in einer gespielten, albernen und kokettierenden Form im Zusammenhang mit mir so zu wider ist. 
-
-Ich möchte nicht mehr ins Abstoßende und vermeidene gerückt werden. 
-
-Es ist wohl leider kein Szenario denkbar in der eine solche Ausführung in Belustigung und gemeinschaftlicher Freude aller ausgeführt werden könnte. 
-
-Es sind offenbar nur herabwürigende und negativ konnotierte sexualisierende Assoziationen denkbar. 
-
-Ich bin ein Mensch des Wohlwollens und der Situationen im Positiven für den Anderen auslegt. 
-
-Mit dem man eher mit einem lachenden als einem verbitterten und vergrämten/missmutigen Auge aus einer Situation hervorgeht. 
-
-Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [ ] wo ist mein 5er Mathebuch?
 	- [ ] 5er Mathebuch Namen rein und vorne beschriften 
 - [x] geht das Grafiktablett noch?
@@ -462,10 +435,10 @@ Auch im Zweifelsfall mit meiner Dummheit leben kann.
 - [x] Heizdecke auspacken und ausprobieren 
 	- voll toll und voll notwendig 
 - [x] Fön auspacken und ausprobieren 
-	- sehr sehr sehr nice!
-- [ ] Bettwäsche ausmessen 
+	- sehr sehr sehr nice! %% fold %%
+- [ ] Bettwäsche ausmessen  %% fold %%
 - [ ] Bettwäsche wechseln  %% fold %%
-- wann kommt Thomann Paket an 
+- wann kommt Thomann Paket an  %% fold %%
 	- [ ] hab nen Download Link für guitar rig 7 %% fold %%
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen  %% fold %%
 	- [x] ist er bei schul.cloud? %% fold %%
