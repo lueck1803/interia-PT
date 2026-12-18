@@ -21,7 +21,7 @@
 ## Jetzt
 - Einkaufswagen 
 - [ ] Elmex Gel
-- [ ] Toast 
+- [x] Toast 
 - [ ] Pizza
 - [x] senf
 - [ ] anti kalk tabs
