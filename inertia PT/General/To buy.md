@@ -24,7 +24,7 @@
 - [x] Toast 
 - [ ] Pizza
 - [x] senf
-- [ ] anti kalk tabs
+- [x] anti kalk tabs
 - [ ] saft
 - [ ] Spitzwegerich Hustensaft 
 - [x] pizza pizza pizaa
