@@ -4,6 +4,7 @@
 - [ ] halloween kostüm
 - [ ] Bügelbrettbezug
 # Stadt
+- [ ] Elmex Gel
 - [ ] schicke jacke
 - [ ] Portemonnaie 
 - [ ] mini rasierschaum
@@ -19,6 +20,7 @@
 # Aldi
 ## Jetzt
 - Einkaufswagen 
+- [ ] Elmex Gel
 - [ ] Toast 
 - [ ] senf
 - [ ] anti kalk tabs

@@ -314,6 +314,11 @@ Aber $(7 cm)^2 = 7cm \cdot 7 cm = 7 \cdot 7 \cdot cm \cdot cm = 7\cdot 7 cm^2 = 
 jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 
 - [ ] Brokkoli kochen
+- [ ] 60° Wäsche mit Decke und Taschentüchern
+	- [x] anstellen 
+	- [ ] schleudern 
+	- [ ] aufhängen 
+	- [ ] zusammen legen
 - [ ] 60° Wäsche
 	- [x] anstellen 
 	- [x] schleudern 
@@ -321,8 +326,8 @@ jetzt hast du 4 Quadrate, also $4 \cdot 49 cm^2 = 196 cm^2$
 	- [ ] zusammen legen
 - [ ] 60° Wäsche
 	- [x] anstellen 
-	- [ ] schleudern 
-	- [ ] aufhängen 
+	- [x] schleudern 
+	- [x] aufhängen 
 	- [ ] zusammen legen
 - [x] Handtücher wechseln 
 - [ ] von wann bis wann gehen die Ferien?
