@@ -307,10 +307,11 @@
 
 - [ ] Brokkoli kochen
 - [ ] Mütze finden
+- [ ] Spülmaschine Weichspülerfach putzen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
 	- [x] schleudern 
-	- [ ] aufhängen 
+	- [x] aufhängen 
 	- [ ] zusammen legen
 - [ ] 60° Wäsche
 	- [x] anstellen 
