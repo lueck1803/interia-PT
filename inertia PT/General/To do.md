@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] Brokkoli kochen
+- [ ] Mütze finden
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
 	- [x] schleudern 
