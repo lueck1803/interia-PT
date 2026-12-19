@@ -322,30 +322,19 @@
 	- [x] schleudern 
 	- [x] aufhängen 
 	- [ ] zusammen legen
-- [x] Handtücher wechseln 
 - [ ] von wann bis wann gehen die Ferien?
 - [ ] Physikbuch Versuche mit Luftballons testen
 - [ ] Elias Mutter wegen Kopftuch schreiben 
-- [x] Schaltung und Kette ölen 
 - [ ] passt das noch mit der Notenfrist?
 - [ ] Dampfdruckkochtopf reinigen 
 - [ ] alte schwarze Kugelschreiber weg schmeißen, ich bin es wert gutes Material zu benutzen ich muss mich nicht quälen 
-- [x] Nasenhaare 
 - [ ] Zahnbürste wechseln 
 - [ ] Bettwäsche wechseln 
 - [ ] badfußmatte wechseln 
-- [x] Zinktablette nehmen 
-- [x] Vitamin D
-- [x] vitamin B12 
 - [ ] Spülmaschine ausräumen + Regeneriersalz kontrollieren 
-- [x] Nudeln in den Kühlschrank 
 - [ ] einkaufen 
-- [x] Bart 
-- [x] gut Zähne putzen 
 - [ ] Maulwurf einscannen 
-- [x] duschen 
 - [ ] Friseur 
-- [x] Geodreiecke
 
 - [ ] wo ist mein 5er Mathebuch?
 	- [ ] 5er Mathebuch Namen rein und vorne beschriften 
@@ -354,7 +343,7 @@
 - [ ] halliday leiter nicht Leiter Halbleiter 
 - [ ] 5a Mathearbeit Termin eintragen 
 - [x] bilder durchsuchen nach 5er Mathebuch Foto 
-	- [ ] keins vom Namensteil gefunden 
+	- keins vom Namensteil gefunden 
 - [ ] ali und dastan ärgern ilayda
 - [ ] akteneintrag elias
 - [ ] Anna wegen onedrive Link fragen
