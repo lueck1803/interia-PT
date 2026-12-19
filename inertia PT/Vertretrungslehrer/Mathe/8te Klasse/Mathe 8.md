@@ -430,7 +430,7 @@ $\frac{9}{27}\fbox{>}\frac{3}{18}$\\
 $18, 36,{\color{orange}54},72,\dots$\\
  $27,{\color{orange} 54 },81,...$  \\
 ⟹ $\frac{3}{18}\cdot \frac{3}{3}=\frac{9}{54}$\\
-⟹$\frac{9}{27}\cdot \frac{2}{2}=\frac{18}{54}$\\
+⟹$\frac{9}{27}\cdot \frac{2}{2}=\frac{18}{54}$\\ %% fold %%
 
 #### e)
 $\frac{6}{18}\fbox{=} \frac{9}{27}$
