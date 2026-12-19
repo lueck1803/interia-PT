@@ -21,6 +21,7 @@
 ## Jetzt
 - Einkaufswagen 
 - [ ] Elmex Gel
+- [ ] Äpfel
 - [x] Toast 
 - [x] Pizza
 - [x] senf

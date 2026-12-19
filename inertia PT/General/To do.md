@@ -305,6 +305,12 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] 30°C Wäsche
+	- [x] anstellen 
+	- [ ] schleudern 
+	- [ ] aufhängen 
+	- [ ] zusammen legen
 - [ ] Brokkoli kochen
 - [ ] Mütze finden
 - [ ] Spülmaschine Weichspülerfach putzen 
@@ -414,7 +420,7 @@
 - [x] Zähne putzen 
 - [ ] Trae und Anouar Hausmeisterdienst
 - [x] Heizdecke auspacken und ausprobieren  %% fold %%
-	- voll toll und voll notwendig 
+	- voll toll und voll notwendig  %% fold %%
 - [x] Fön auspacken und ausprobieren 
 	- sehr sehr sehr nice! %% fold %%
 - [ ] Bettwäsche ausmessen  %% fold %%
