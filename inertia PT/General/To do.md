@@ -412,7 +412,7 @@
 - [x] Fön Halter anbringen 
 - [x] Zähne putzen 
 - [ ] Trae und Anouar Hausmeisterdienst
-- [x] Heizdecke auspacken und ausprobieren 
+- [x] Heizdecke auspacken und ausprobieren  %% fold %%
 	- voll toll und voll notwendig 
 - [x] Fön auspacken und ausprobieren 
 	- sehr sehr sehr nice! %% fold %%
