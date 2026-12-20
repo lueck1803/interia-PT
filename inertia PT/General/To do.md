@@ -314,7 +314,7 @@
 - [ ] 30°C Wäsche
 	- [x] anstellen 
 	- [ ] schleudern 
-	- [ ] aufhängen 
+	- [x] aufhängen 
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
 - [x] Mütze finden
