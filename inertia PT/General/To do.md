@@ -319,6 +319,7 @@
 - [ ] Brokkoli kochen
 - [ ] Mütze finden
 - [ ] Ceranfeld putzen 
+- [ ] Nudeln kochen 
 - [x] neue Zahnbürste 
 - [x] waschmaschine Weichspülerfach putzen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
