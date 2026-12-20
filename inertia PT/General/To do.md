@@ -346,6 +346,10 @@ $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$
 - ![[../../Pasted image 20261220231910.png]]
 
 ![[../../Pasted image 20261220232639.png]]
+![[../../Pasted image 20261220232731.png]]
+
+
+
 - [ ] Einkaufswagen weg bringen
 - [ ] 30°C Wäsche
 	- [x] anstellen 
