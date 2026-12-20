@@ -318,6 +318,7 @@
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
 - [ ] Mütze finden
+- [ ] Ceranfeld putzen 
 - [x] neue Zahnbürste 
 - [x] waschmaschine Weichspülerfach putzen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
