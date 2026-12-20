@@ -319,6 +319,8 @@
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
 - [ ] Sefs MW korrigieren
+- [ ] Mathewettbewerb Punkte eintragen
+- [ ] Noten auf Zettel eintragen
 - [ ] Maulwurf ausschneiden und neue Sticker 
 - [ ] Spaziergang 
 - [ ] Nudeln kochen 
