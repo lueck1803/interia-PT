@@ -285,7 +285,7 @@
 	- <font color="#ff69b4">schlägt</font> ⚡
 	- <font color="#92d050">perfektes</font> <font color="#ff0000">Nichtstun</font> 😴
 
-### Fazit %% fold %%
+### Fazit 
 - Verhaltensänderung scheitert selten im Kern an zu wenig Willenskraft im Moment 
 - Sie scheitert daran, dass wir uns überhaupt in die Lage bringen, dauernd gegen uns Selbst kämpfen zu müssen.
 - Leute mit der besten Selbstkontrolle nutzen sie, in dem sie Versuchungen von Vorneherein aus dem Weg räumen
