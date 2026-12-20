@@ -317,6 +317,7 @@
 	- [x] aufhängen 
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
+- [ ] Sefs MW korrigieren
 - [ ] Maulwurf ausschneiden und neue Sticker 
 - [ ] Spaziergang 
 - [x] fold löschen f
