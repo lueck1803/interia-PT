@@ -318,6 +318,7 @@
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
 - [x] Mütze finden
+- [ ] Maulwurf ausschneiden und neue Sticker 
 - [ ] Spaziergang 
 - [x] Ceranfeld putzen 
 - [ ] Nudeln kochen 
@@ -348,7 +349,7 @@
 - [ ] Bettwäsche wechseln 
 - [ ] badfußmatte wechseln 
 - [ ] Spülmaschine ausräumen + Regeneriersalz kontrollieren 
-- [ ] Maulwurf einscannen 
+- [x] Maulwurf einscannen 
 - [ ] Friseur 
 
 - [ ] wo ist mein 5er Mathebuch?
