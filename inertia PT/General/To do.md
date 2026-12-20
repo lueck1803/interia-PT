@@ -319,6 +319,7 @@
 - [ ] Brokkoli kochen
 - [ ] Maulwurf ausschneiden und neue Sticker 
 - [ ] Spaziergang 
+- [ ] fold löschen 
 - [ ] Nudeln kochen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
@@ -340,21 +341,15 @@
 - [ ] Elias Mutter wegen Kopftuch schreiben 
 - [ ] passt das noch mit der Notenfrist?
 - [ ] alte schwarze Kugelschreiber weg schmeißen, ich bin es wert gutes Material zu benutzen ich muss mich nicht quälen 
-- [x] Zahnbürste wechseln 
 - [ ] Bettwäsche wechseln 
 - [ ] badfußmatte wechseln 
 - [ ] Spülmaschine ausräumen + Regeneriersalz kontrollieren 
-- [x] Maulwurf einscannen 
 - [ ] Friseur 
 
 - [ ] wo ist mein 5er Mathebuch?
 	- [ ] 5er Mathebuch Namen rein und vorne beschriften 
-- [x] geht das Grafiktablett noch?
-	- Treiber neu installiert
 - [ ] halliday leiter nicht Leiter Halbleiter 
 - [ ] 5a Mathearbeit Termin eintragen 
-- [x] bilder durchsuchen nach 5er Mathebuch Foto 
-	- keins vom Namensteil gefunden 
 - [ ] ali und dastan ärgern ilayda
 - [ ] akteneintrag elias
 - [ ] Anna wegen onedrive Link fragen
@@ -364,10 +359,6 @@
 ![[../../Leiter-Isolator-Halbleiter.jpg]]
 
 - [ ] yusufs Mutter schreiben dass Yusuf so ein Mysterium ist😅
-- [x] Aufgaben für Narges zusammen stellen 
-	- [ ] sie soll einfach das Lerntagebuch machen 
-- [ ] kevin schreiben, warum ich erst so spät geantwortet habe
-- [ ] zino antworten
 - [ ] Alexia 
 	- [ ] tipp schicken, wie sie Töne finden kann und Chord progression
 	- [ ] Chords 
@@ -385,11 +376,7 @@
 	- [ ] gurt am Bass anbringen 
 - [ ] Obsidian, welches Plugin macht bugs, wenn ich zweimal die gleiche md file in zwei tabs in der split ansicht aufhabe?
 - [ ] rechtschreiberkennung in schul.cloud
-- [x] Tipler fluidik export
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
-- [x] Nudeln kochen 
-- [x] Tastatur wischen
-- [x] Nüsse Aufschrieb abheften
 - [ ] Wörter aus wh40k notieren 
 - [ ] Akteneinträge fertig
 - [ ] 10 b Bestimmungen für Spickzettel+ Versuche von heute+Tafelaufschrieb+seiten im giancolli zu den Versuchen angeben+Video zu den Versuchen+Hausaufgabe 
@@ -401,36 +388,22 @@
 - [ ] Aufgaben zum hydrostatischen druck+Denksport Physik+Arbeitsblatt 
 - [ ] Physik 10a meine 3. Hand mitnehmen+waage
 - [ ] Xenias Mutter anrufen/Telefonnummer suchen
-- [x] Lösung Magdeburger Halbkugeln hochladen
 - [ ] was kosten die Karten für die klangphonics + Arthur und mir ne Karte kaufen+ Donnerstag 
 	- [ ] live session anschauen und Arthur schicken 
-- [x] Nicole Güldener schreiben ob sie bei sef angerufen hat?
 - [ ] Mathebuch 5a wie geht's weiter
 - [ ] Nach krtek stickern schauen und in whatsapp + signal hochladen
-- [x] Buchseiten in eine Datei 
 - [ ] andreas Folien anschauen 
-- [x] Lina und samiha schreiben, dass sie gut mitgemacht haben heute
 - [ ] Kraftsport 
-- [x] Thomann 
-- [x] Handtücher Küche 
-- [x] Verpackung Fön und Heizdecke weg
 - [ ] Protokoll weiter bei **Level Up**
 - [x] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+2026-12-08zarar+imran
 	- [x] Hausaufgabe dort eintragen Arbeitsblatt nr5 + Videos Schauen 
 	- [x] foto von Tafel 
 - [ ] video mit waage und archimedischem Prinzip 
 - [ ] Aufschrieb zum Unterricht 10er Physik
-- [x] Fön Halter anbringen 
-- [x] Zähne putzen  %% fold %%
-- [ ] Trae und Anouar Hausmeisterdienst %% fold %%
-- [x] Heizdecke auspacken und ausprobieren  %% fold %%
-	- voll toll und voll notwendig  %% fold %%
-- [x] Fön auspacken und ausprobieren 
-	- sehr sehr sehr nice! %% fold %%
+- [ ] Trae und Anouar Hausmeisterdienst
 - [ ] Bettwäsche ausmessen  %% fold %%
-- [ ] Bettwäsche wechseln  %% fold %%
-- wann kommt Thomann Paket an  %% fold %%
-	- [ ] hab nen Download Link für guitar rig 7 %% fold %%
+- [ ] Bettwäsche wechseln
+- [ ] hab nen Download Link für guitar rig 7 %% fold %%
 - [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen  %% fold %%
 	- [x] ist er bei schul.cloud? %% fold %%
 		- ⟹<font color="#ff0000">Nein</font> %% fold %%
@@ -484,14 +457,8 @@
 - [ ] wischen 
 - [ ] Carnivoren gießen
 - [ ] Wischwasser tauschen 
-- [x] Küche Wasserhahn  %% fold %%
 - [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen %% fold %%
-- [x] Äpfel waschen  %% fold %%
-- [x] Kohlrabi waschen 
-- [ ]  %% fold %%
  %% fold %%
- %% fold %%
-%% fold %%
 - [ ] Teichwasser auffüllen  %% fold %%
  %% fold %%
 - [ ] 30° Wäsche mit Kuschelsocken  %% fold %%
