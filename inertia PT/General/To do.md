@@ -319,7 +319,7 @@
 - [ ] Brokkoli kochen
 - [ ] Maulwurf ausschneiden und neue Sticker 
 - [ ] Spaziergang 
-- [ ] fold löschen 
+- [x] fold löschen f
 - [ ] Nudeln kochen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
