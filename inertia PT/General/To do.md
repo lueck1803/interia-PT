@@ -337,6 +337,8 @@ $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$
 	- ⤷ Diamant E_L = 5.5 eV ~ 140 fache der mittleren thermischen Energie eines freien Teilchens bei zimmertemperatur ⟹ sehr guter Isolator
 - <u>Metall</u>: höchstes besetztes Energieniveau liegt mitten in einem Energieband
 	- legen wir an ein Metall eine Spannung an, kann ein Strom fließen, da es für die Elektronen in unmittelbarer Nähe genügend freie Niveaus gibt, in welche die Elektronen Springen können
+- <u>Halbleiter</u>
+- 
 
 
 - [ ] Einkaufswagen weg bringen
