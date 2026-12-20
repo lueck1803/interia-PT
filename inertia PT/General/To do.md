@@ -317,7 +317,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
-- [ ] Mütze finden
+- [x] Mütze finden
+- [ ] Spaziergang 
 - [x] Ceranfeld putzen 
 - [ ] Nudeln kochen 
 - [x] neue Zahnbürste 
