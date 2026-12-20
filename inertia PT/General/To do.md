@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 
+- [ ] Einkaufswagen weg bringen
 - [ ] 30°C Wäsche
 	- [x] anstellen 
 	- [x] schleudern 
@@ -320,7 +321,6 @@
 - [ ] Sefs MW korrigieren
 - [ ] Maulwurf ausschneiden und neue Sticker 
 - [ ] Spaziergang 
-- [x] fold löschen f
 - [ ] Nudeln kochen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
