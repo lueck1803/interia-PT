@@ -309,10 +309,15 @@
 
 ![[../../Pasted image 20261220221418.png]]
 Ein kupferatom 29 Elektronen
-$1s^2$
+$1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$ 
 ![[../../Pasted image 20261220221316.png]]
 
-- zwei atomiges
+- zwei atomiges System $2\cdot29=58$ Elektronen
+	- Pauli-Prinzip
+	- alle 58 in verschiedenen Quantenzuständen
+	- Jedes Einzelatom Energieniveau spaltet sich daher auf
+- Gitter mit N Atomen ⟹ jedes Energieniveau spaltet sich in N Niveaus auf
+- ⤷ 
 
 - [ ] Einkaufswagen weg bringen
 - [ ] 30°C Wäsche
