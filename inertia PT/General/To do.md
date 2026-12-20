@@ -317,13 +317,13 @@
 	- [ ] schleudern 
 	- [x] aufhängen 
 	- [ ] zusammen legen
-- [ ] Brokkoli kochen
+- [x] Brokkoli kochen
 - [ ] Sefs MW korrigieren
 - [ ] Mathewettbewerb Punkte eintragen
 - [ ] Noten auf Zettel eintragen
 - [ ] Maulwurf ausschneiden und neue Sticker 
 - [ ] Spaziergang 
-- [ ] Nudeln kochen 
+- [x] Nudeln kochen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
 	- [x] schleudern 
@@ -463,21 +463,9 @@
 - [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen %% fold %%
  %% fold %%
 - [ ] Teichwasser auffüllen  %% fold %%
- %% fold %%
-- [ ] 30° Wäsche mit Kuschelsocken  %% fold %%
-	- [x] anstellen  %% fold %%
-	- [x] schleudern 
-	- [x] aufhängen  %% fold %%
-	- [ ] zusammen legen
+ 
 
- %% fold %%
-- [ ] helle 30° Wäsche %% fold %%
-	- [x] anstellen  %% fold %%
-	- [x] schleudern  %% fold %%
-	- [x] aufhängen  %% fold %%
-	- [ ] zusammen legen
-
- %% fold %%
+ 
 - [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
 - [ ] unbedingt üben
 	- [ ] black waltz
