@@ -309,7 +309,7 @@
 - [ ] 30°C Wäsche
 	- [x] anstellen 
 	- [x] schleudern 
-	- [ ] aufhängen 
+	- [x] aufhängen 
 	- [ ] zusammen legen
 - [ ] 30°C Wäsche
 	- [x] anstellen 
