@@ -313,7 +313,7 @@
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
 - [ ] Mütze finden
-- [ ] Spülmaschine Weichspülerfach putzen 
+- [ ] waschmaschine Weichspülerfach putzen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
 	- [x] schleudern 
