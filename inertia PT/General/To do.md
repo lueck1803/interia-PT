@@ -329,12 +329,14 @@ $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$
 -  Nichtleiter/Isolator ⟹ trotz angelegter Spannung fließt kein Strom
 - Damit Strom fließt ⟹ Ekin der Elektronen zu nehmen
 - ⤷ Elektronen müssen in ein höheres Energieniveau wechseln
-- Nichtleiter: höchstes Band voll besetzt
+- <u>Nichtleiter</u>: höchstes Band voll besetzt
 	- Pauli-prinzip verhindert, dass Elektronen in bereits besetzte Niveaus wechseln können
 	- Leiter, deren obere Sprossen bereits mit einem KInd besetzt ist
 	- unzählige freie unbesetzte Niveaus im nächst höheren Band über dem vollen Band
-	- Elektron ausreichend Energie aufnehmen, um die Lücke
-- 
+	- Elektron ausreichend Energie aufnehmen, um die Lücke zwischen den beiden Bändern überspringen zu können.
+	- ⤷ Diamant E_L = 5.5 eV ~ 140 fache der mittleren thermischen Energie eines freien Teilchens bei zimmertemperatur ⟹ sehr guter Isolator
+- <u>Metall</u>: höchstes besetztes Energieniveau liegt mitten in einem Energieband
+	- legen wir an ein Metall eine Sa
 
 
 - [ ] Einkaufswagen weg bringen
