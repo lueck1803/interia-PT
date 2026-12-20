@@ -318,7 +318,7 @@
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
 - [ ] Mütze finden
-- [ ] Ceranfeld putzen 
+- [x] Ceranfeld putzen 
 - [ ] Nudeln kochen 
 - [x] neue Zahnbürste 
 - [x] waschmaschine Weichspülerfach putzen 
