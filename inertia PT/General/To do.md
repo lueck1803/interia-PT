@@ -340,9 +340,12 @@ $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$
 - <u>Halbleiter</u>
 - Bandstruktur Nichtleiter = Halbleiter
 	- ⤷ $\Delta E_{L}$ zwischen obersten Niveau des besetzten Bands (dem **Valenzband**) und dem untersten Niveau des darüber liegenden freien Bands (dem **Leitungsband**) wesentlich schmaler
+	- Silizium $\Delta E_{L}=1.1 eV$
+	- Diamant $\Delta E_{L}=5.5eV$
+	- Bei Silizium besteht eine gewisse Wahrscheinlichkeit, dass ein Elektron bei Zimmertemperatur durch seine thermische Bewegung die Energielücke überspringt und vom Valenzband ins Leitungsband wechselt
 - ![[../../Pasted image 20261220231910.png]]
 
-
+![[../../Pasted image 20261220232639.png]]
 - [ ] Einkaufswagen weg bringen
 - [ ] 30°C Wäsche
 	- [x] anstellen 
