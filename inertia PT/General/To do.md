@@ -306,6 +306,14 @@
 	- [ ] zusammen legen
 
 
+
+![[../../Pasted image 20261220221418.png]]
+Ein kupferatom 29 Elektronen
+$1s^2$
+![[../../Pasted image 20261220221316.png]]
+
+- zwei atomiges
+
 - [ ] Einkaufswagen weg bringen
 - [ ] 30°C Wäsche
 	- [x] anstellen 
