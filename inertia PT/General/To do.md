@@ -313,6 +313,7 @@
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
 - [ ] Mütze finden
+- [ ] neue Zahnbürste 
 - [ ] waschmaschine Weichspülerfach putzen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
