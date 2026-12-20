@@ -317,13 +317,9 @@
 	- [x] aufhängen 
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
-- [x] Mütze finden
 - [ ] Maulwurf ausschneiden und neue Sticker 
 - [ ] Spaziergang 
-- [x] Ceranfeld putzen 
 - [ ] Nudeln kochen 
-- [x] neue Zahnbürste 
-- [x] waschmaschine Weichspülerfach putzen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
 	- [x] schleudern 
@@ -343,7 +339,6 @@
 - [ ] Physikbuch Versuche mit Luftballons testen
 - [ ] Elias Mutter wegen Kopftuch schreiben 
 - [ ] passt das noch mit der Notenfrist?
-- [x] Dampfdruckkochtopf reinigen 
 - [ ] alte schwarze Kugelschreiber weg schmeißen, ich bin es wert gutes Material zu benutzen ich muss mich nicht quälen 
 - [x] Zahnbürste wechseln 
 - [ ] Bettwäsche wechseln 
@@ -426,7 +421,7 @@
 - [ ] video mit waage und archimedischem Prinzip 
 - [ ] Aufschrieb zum Unterricht 10er Physik
 - [x] Fön Halter anbringen 
-- [x] Zähne putzen 
+- [x] Zähne putzen  %% fold %%
 - [ ] Trae und Anouar Hausmeisterdienst %% fold %%
 - [x] Heizdecke auspacken und ausprobieren  %% fold %%
 	- voll toll und voll notwendig  %% fold %%
