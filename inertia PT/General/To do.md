@@ -308,13 +308,18 @@
 
 - [ ] 30°C Wäsche
 	- [x] anstellen 
+	- [x] schleudern 
+	- [ ] aufhängen 
+	- [ ] zusammen legen
+- [ ] 30°C Wäsche
+	- [x] anstellen 
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 - [ ] Brokkoli kochen
 - [ ] Mütze finden
-- [ ] neue Zahnbürste 
-- [ ] waschmaschine Weichspülerfach putzen 
+- [x] neue Zahnbürste 
+- [x] waschmaschine Weichspülerfach putzen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
 	- [x] schleudern 
