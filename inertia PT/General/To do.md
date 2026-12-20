@@ -338,7 +338,9 @@ $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$
 - <u>Metall</u>: höchstes besetztes Energieniveau liegt mitten in einem Energieband
 	- legen wir an ein Metall eine Spannung an, kann ein Strom fließen, da es für die Elektronen in unmittelbarer Nähe genügend freie Niveaus gibt, in welche die Elektronen Springen können
 - <u>Halbleiter</u>
-- 
+- Bandstruktur Nichtleiter = Halbleiter
+	- ⤷ $\Delta E_{L}$ zwischen obersten Niveau des besetzten Bands (dem **Valenzband**) und dem untersten Niveau des darüber liegenden freien Bands (dem **Leitungsband**) wesentlich schmaler
+- ![[../../Pasted image 20261220231910.png]]
 
 
 - [ ] Einkaufswagen weg bringen
