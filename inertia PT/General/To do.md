@@ -317,7 +317,14 @@ $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$
 	- alle 58 in verschiedenen Quantenzuständen
 	- Jedes Einzelatom Energieniveau spaltet sich daher auf
 - Gitter mit N Atomen ⟹ jedes Energieniveau spaltet sich in N Niveaus auf
-- ⤷ 
+- ⤷ einzelne Energieniveaus bilden **Energiebänder** ⟹ benachbarte Bänder durch eine Energielücke voneinander getrennt
+- ⤷ Energiebereiche in denen es keine Elektronenzustände gibt
+- ⤷ Bandbreite ~ wenige eV
+- ![[../../Pasted image 20261220222408.png]]
+- Bänder zu niedrigeEnergien sind schmaler als d
+
+
+
 
 - [ ] Einkaufswagen weg bringen
 - [ ] 30°C Wäsche
