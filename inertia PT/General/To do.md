@@ -321,9 +321,13 @@ $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$
 - ⤷ Energiebereiche in denen es keine Elektronenzustände gibt
 - ⤷ Bandbreite ~ wenige eV
 - ![[../../Pasted image 20261220222408.png]]
-- Bänder zu niedrigeEnergien sind schmaler als d
+- Bänder zu niedrigeren Energien sind schmaler als die zu höheren Energien
+- Die Elektronen mit niedrigeren Energien befinden sich die meiste Zeit tief in der Elektronenwolke nahe am Kern
+- Die W-Fkt der Kernnahen Elektronen überlappen nicht so stark ⟹ Aufspaltung der niedrigen Bänder nicht so stark.
+- ![[../../Pasted image 20261220222903.png]]
 
-
+-  Nichtleiter/Isolator ⟹ trotz angelegter Spannung fließt kein Strom
+- Damit Strom fließt ⟹ Ekin der Elekt
 
 
 - [ ] Einkaufswagen weg bringen
