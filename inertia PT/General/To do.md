@@ -339,13 +339,12 @@
 - [ ] Physikbuch Versuche mit Luftballons testen
 - [ ] Elias Mutter wegen Kopftuch schreiben 
 - [ ] passt das noch mit der Notenfrist?
-- [ ] Dampfdruckkochtopf reinigen 
+- [x] Dampfdruckkochtopf reinigen 
 - [ ] alte schwarze Kugelschreiber weg schmeißen, ich bin es wert gutes Material zu benutzen ich muss mich nicht quälen 
-- [ ] Zahnbürste wechseln 
+- [x] Zahnbürste wechseln 
 - [ ] Bettwäsche wechseln 
 - [ ] badfußmatte wechseln 
 - [ ] Spülmaschine ausräumen + Regeneriersalz kontrollieren 
-- [ ] einkaufen 
 - [ ] Maulwurf einscannen 
 - [ ] Friseur 
 
@@ -424,7 +423,7 @@
 - [ ] Aufschrieb zum Unterricht 10er Physik
 - [x] Fön Halter anbringen 
 - [x] Zähne putzen 
-- [ ] Trae und Anouar Hausmeisterdienst
+- [ ] Trae und Anouar Hausmeisterdienst %% fold %%
 - [x] Heizdecke auspacken und ausprobieren  %% fold %%
 	- voll toll und voll notwendig  %% fold %%
 - [x] Fön auspacken und ausprobieren 
