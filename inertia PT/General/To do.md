@@ -305,6 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] wie lange habe ich morgen Unterricht?
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
 - [ ] Konto checken 
 - [ ] Obsidian aufräumen 
