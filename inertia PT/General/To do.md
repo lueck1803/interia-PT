@@ -309,6 +309,7 @@
 - [ ] Thunderbird am Laptop und Rechner öffnen 
 - [ ] Zähne putzen 
 - [ ] Küchenflächen wischen 
+- [ ] bis wann geht der aktuelle Vertrag?
 - [x] Hustensaft 
 - [ ] meditieren 
 - [ ] aldi Prospekte neues anschauen und alte entsorgen 
