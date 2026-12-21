@@ -305,7 +305,10 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
+- [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
+- [ ] aldi Prospekte neues anschauen und alte entsorgen 
+- [ ] aus dpg raus?
+- [ ] wie groß ist der p Ordner? Löschen/archivieren?
 - [ ] Essen 
 - [ ] Kaffeesatz weg
 - [ ] Experimente Beutel ausräumen 

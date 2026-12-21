@@ -287,6 +287,9 @@
 - Rutherford Modell 
 
 ### E.2 Elektronen im Festkörper
+
+![[../../Vertretrungslehrer/Physik/Images-Physik/Elektronen im Festkörper/Leiter-Isolator-Halbleiter.jpg]]
+
 - Elektronen im Festkörper:
 	- Stab mit Elektronen in der Hülle 
 	- Oberflächen aneinander reiben ⟹ wslk erhöhen das Elektronen von einem auf anderes Material übertragen können
