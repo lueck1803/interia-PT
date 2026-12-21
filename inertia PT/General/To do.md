@@ -332,6 +332,10 @@
 - [ ] physik von heute in die Gruppe schicken 
 - [ ] muss mich für andere Schulen bewerben 
 - [ ] im gesamten Landkreis bewerben 
+	- [ ] Darmstadt 
+	- [ ] kranichstein
+	- [ ] Eberstadt 
+	- [ ] Dieburg 
 - [ ] arbeitslos melden 
 	- [ ] wie mache ich das?
 - [ ] Mathenote von Viktoria Herrn Brümmer melden ⟹ in der Notenkonferenz 
