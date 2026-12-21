@@ -315,6 +315,7 @@
 	- Stab mit Elektronen in der Hülle 
 	- Oberflächen aneinander reiben ⟹ wslk erhöhen das Elektronen von einem auf anderes Material übertragen können
 	- Elektronen übertragen ⟹ Protonen bleiben fest
+	- Materialien weiter unten in der Reihe nehmen Elektronen auf die darüber geben ab
 	- Ladungen können Ladungen im atom verschieben ⟹ polarisieren
 	- Materialien wie Wasser sind polar ⟹ ausrichten 
 	- metalle ⟹?
