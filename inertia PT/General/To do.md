@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
+- [ ] Thunderbird am Laptop und Rechner öffnen 
 - [ ] aldi Prospekte neues anschauen und alte entsorgen 
 - [ ] aus dpg raus?
 - [ ] wie groß ist der p Ordner? Löschen/archivieren?
