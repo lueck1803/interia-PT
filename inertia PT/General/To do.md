@@ -305,6 +305,9 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] kleinen 
+
 - Elektronen im Festkörper:
 	- Stab mit Elektronen in der Hülle 
 	- Oberflächen aneinander reiben ⟹ wslk erhöhen das Elektronen von einem auf anderes Material übertragen können
