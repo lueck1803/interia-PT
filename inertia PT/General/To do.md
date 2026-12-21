@@ -305,7 +305,9 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Aus der 8d schul.cloud raus
+- [ ] Aus der 8d schul.cloud raus löschen?
+- [ ] physik von heute in die Gruppe schicken 
+- [ ] 
 - [ ] wie viele tr sollen bestellt werden
 - [ ] muss mich für andere Schulen bewerben 
 - [ ] im gesamten Landkreis bewerben 
