@@ -334,7 +334,7 @@
 - [ ] Papiermüll
 - [ ] gelben Sack
 - [ ] Briefkasten
-- [ ] Halliday weg packen
+- [x] Halliday weg packen
 - [ ] Kittel weg packen
 - [ ] Tisch aufräumen
 - [ ] Mathewettbewerb abhaken
