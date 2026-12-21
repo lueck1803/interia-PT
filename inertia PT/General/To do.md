@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] wie lange habe ich morgen Unterricht?
+- [x] wie lange habe ich morgen Unterricht?
 - [ ] in annas one drive schauen 
 - [x] Erbsenrest wegwerfen 
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
