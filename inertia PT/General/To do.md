@@ -308,6 +308,7 @@
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
 - [ ] Thunderbird am Laptop und Rechner öffnen 
 - [ ] Zähne putzen 
+- [ ] Küchenflächen wischen 
 - [x] Hustensaft 
 - [ ] meditieren 
 - [ ] aldi Prospekte neues anschauen und alte entsorgen 
