@@ -309,7 +309,7 @@
 
 ![[../../Pasted image 20261220221418.png]]
 Ein kupferatom 29 Elektronen
-Elektronen sind im Gegensatz zu protonen und Neutronen (bosonen) fermionen. Spin 1/2 . Unter
+Elektronen sind im Gegensatz zu protonen und Neutronen (bosonen) fermionen. Spin 1/2 . Unterliegen dem Pauli Prinzip: zwei fermionen 
 $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$ 
 ![[../../Pasted image 20261220221316.png]]
 
