@@ -305,6 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] was soll auf den Spickzettel 
 - [ ] salma und daria mw einscannen 
 - [ ] kleinen Mathe test mit einer Tabelle aus graph ablesen
 - [ ] graph zu einer Tabelle erstellen 
