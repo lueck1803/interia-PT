@@ -4641,4 +4641,24 @@ Die Auflösung der Ich-haftigkeit
 - Medienkonsum und Kommunikation reduzieren 
 - gesund und achtsam Essen 
 ## Abschiede
-- ich war zu häufig
+- ich war zu häufig und ernsthaft krank dieses Jahr 
+- ich muss massiv stress reduzieren, daher muss ich mich von gewissen Dingen verabschieden 
+
+- mich Leuten aufdrängen, mich in das Leben anderer einmischen 
+- Leuten zu viel helfen und Leute retten wollen
+- von meiner Vergangenheit verabschieden 
+- von Arooj verabschieden 
+- von meinem zerstreuten Kopf 
+- meiner kindlichen Emotionalität 
+- meiner Kindheit 
+- meinem Ballast
+- meinen Sturheiten und Gewohnheiten 
+- den kleinen Kicks des Alltags 
+- Medienkonsum 
+	- YouTube 
+	- ard Mediathek/Tatort 
+	- Filme 
+	- Nachrichten
+	- Politik 
+- Sexualität 
+
