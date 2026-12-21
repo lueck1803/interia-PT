@@ -310,6 +310,7 @@
 - [ ] aus dpg raus?
 - [ ] wie groß ist der p Ordner? Löschen/archivieren?
 - [ ] Essen 
+- [ ] Pflanzenecke checken und reinigen, jede
 - [ ] Kaffeesatz weg
 - [ ] Experimente Beutel ausräumen 
 - [ ] Restmüll 
