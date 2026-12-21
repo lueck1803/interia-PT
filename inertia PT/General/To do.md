@@ -321,9 +321,7 @@
 - [ ] was sind die wichtigten Informationen eines Streifen Diagramms
 	- [ ] was sind die beiden arten eines Streifen Diagramms, wie heißen und unterscheiden sie sich
 
-
-
-- [ ] Einkaufswagen weg bringen
+- [x] Einkaufswagen weg bringen
 - [ ] 30°C Wäsche
 	- [x] anstellen 
 	- [x] schleudern 
@@ -335,10 +333,10 @@
 	- [x] aufhängen 
 	- [ ] zusammen legen
 - [x] Brokkoli kochen
-- [ ] Sefs MW korrigieren
+- [ ] Sefs MW korrigieren ⟹ nein, einfach ne 6
 - [ ] Mathewettbewerb Punkte eintragen
 - [ ] Noten auf Zettel eintragen
-- [ ] Maulwurf ausschneiden und neue Sticker 
+- [ ] Maulwurf ausschneiden und neue Sticker ⟹ egal sein lassen
 - [ ] Spaziergang 
 - [x] Nudeln kochen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern

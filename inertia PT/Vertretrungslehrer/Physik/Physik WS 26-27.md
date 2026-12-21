@@ -286,6 +286,7 @@
 - Thompson Modell (skip)
 - Rutherford Modell 
 
+### E.2 Elektronen im Festkörper
 - Elektronen im Festkörper:
 	- Stab mit Elektronen in der Hülle 
 	- Oberflächen aneinander reiben ⟹ wslk erhöhen das Elektronen von einem auf anderes Material übertragen können
@@ -296,11 +297,11 @@
 	- metalle ⟹?
 - Bild des rutherford atoms im Festkörper etwas anderes
 
-![[../../Pasted image 20261220221418.png]]
+![[../../../Pasted image 20261220221418.png]]
 Ein kupferatom 29 Elektronen
 Elektronen sind im Gegensatz zu protonen und Neutronen (bosonen) fermionen. Spin 1/2 . Unterliegen dem Pauli Prinzip: zwei fermionen dürfen sich nicht im gleichen Quantenzustand befinden. ⟹ Anordnung auf schalen
 $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$ 
-![[../../Pasted image 20261220221316.png]]
+![[../../../Pasted image 20261220221316.png]]
 
 - zwei atomiges System $2\cdot29=58$ Elektronen
 	- Pauli-Prinzip
