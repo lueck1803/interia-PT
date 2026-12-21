@@ -331,6 +331,7 @@
 - [ ] Mathewettbewerbe abhefte fertig machen
 - [x] physik von heute in die Gruppe schicken 
 - [ ] muss mich für andere Schulen bewerben 
+	- [ ] andere lehrer fragen wegen Schulen die suchen
 	- [ ] im gesamten Landkreis bewerben 
 		- [ ] Darmstadt 
 			- [ ] lio
@@ -390,19 +391,17 @@
 - [ ] Elias Mutter wegen Kopftuch schreiben 
 - [ ] passt das noch mit der Notenfrist?
 - [ ] alte schwarze Kugelschreiber weg schmeißen, ich bin es wert gutes Material zu benutzen ich muss mich nicht quälen 
-- [ ] Bettwäsche wechseln 
 - [ ] badfußmatte wechseln 
 - [ ] Spülmaschine ausräumen + Regeneriersalz kontrollieren 
 - [ ] Friseur 
 
 - [ ] wo ist mein 5er Mathebuch?
 	- [ ] 5er Mathebuch Namen rein und vorne beschriften 
-- [x] halliday leiter nicht Leiter Halbleiter 
 - [ ] 5a Mathearbeit Termin eintragen 
 - [ ] ali und dastan ärgern ilayda
 - [ ] akteneintrag elias
 - [ ] Anna wegen onedrive Link fragen
-- [ ] andere Bilder für die Bandlücke finden 
+- [x] andere Bilder für die Bandlücke finden 
 - [ ] Metallbindung/Kovaltente Bindung 
 
 
@@ -435,11 +434,12 @@
 - [ ] Auftriebskraft Tafelaufschrieb vorbereiten 
 - [ ] Aufgaben zum hydrostatischen druck+Denksport Physik+Arbeitsblatt 
 - [ ] Physik 10a meine 3. Hand mitnehmen+waage
-- [ ] Xenias Mutter anrufen/Telefonnummer suchen
-- [ ] was kosten die Karten für die klangphonics + Arthur und mir ne Karte kaufen+ Donnerstag 
-	- [ ] live session anschauen und Arthur schicken 
-- [ ] Mathebuch 5a wie geht's weiter
-- [ ] Nach krtek stickern schauen und in whatsapp + signal hochladen
+- [x] Xenias Mutter anrufen/Telefonnummer suchen
+	- egal
+- was kosten die Karten für die klangphonics + Arthur und mir ne Karte kaufen+ Donnerstag 
+	- [x] live session anschauen und Arthur schicken 
+	- karten mit Arthur gekauft 
+- [x] Nach krtek stickern schauen und in whatsapp + signal hochladen
 - [ ] andreas Folien anschauen 
 - [ ] Kraftsport 
 - [x] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+2026-12-08zarar+imran
@@ -466,7 +466,7 @@
 	- [ ] 1
 	- [ ] 2
 
-- [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten %% fold %%
+- [ ] Ins Mathebuch 8 schauen, nächstes Thema vorbereiten 
 	- [ ] sef deshalb schreiben⟹geht nicht er hat kein Handy
 	- [ ] nochmal Äquivalenzumformung an die Tafel 
 	- [ ] wie gehe ich mit Ungleichungen um Seite in der Formelsammlung 
@@ -493,42 +493,23 @@
 		- Abdi <font color="#ff0000">2</font>
 		- Shanaja <font color="#ff0000">1</font>
 	- [ ] <font color="#7cfc00">0</font> von <font color="#ff0000">??</font> korrigiert
-- [x] schwarze Gitarre wieder auf black waltz stimmen 
-- [x] links zu den physik Ordnern ins Schulportal  %% fold %%
-- [x] Fotos von Prüfung ins Schulportal
-- [ ] Akteneintragsversion machen mit "anderer Schüler/kind"%% fold %%
+- [ ] Akteneintragsversion machen mit "anderer Schüler/kind"
 - [ ] Bilder von Tafel 
-- [ ] sofa decken richten 
-- [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal  %% fold %%
-- [ ] Kraftsport 
+- [ ] Bestimmungen für die Spickzettel Prüfung ins Schulportal 
 - [ ] wischen 
 - [ ] Carnivoren gießen
-- [ ] Wischwasser tauschen 
-- [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen %% fold %%
- %% fold %%
-- [ ] Teichwasser auffüllen  %% fold %%
+- [ ] etwas mit Paprika, Zucchini, Kürbis und tofu kochen 
+- [ ] Teichwasser auffüllen
+	- [ ] besser nicht
  
-
- 
-- [ ] Arthur fragen welchen Teil ich bei dem Teil vor dem Solo spielen soll
 - [ ] unbedingt üben
 	- [ ] black waltz
 	- [ ] hereos to us 
-- [ ] vielleicht noch wat is denn los mit dir anschauen
-- [x] tomaten und Zucchini waschen  %% fold %%
- %% fold %%
-- [x] Geodreieck kleben
-	- [x] aus Rucksack holen %% fold %%
-	- [x] kleben
-- [ ] Mathehefter sortieren %% fold %%
-	- [ ] Trennen nach 5 und 8 %% fold %%
-	- [ ] Mathewettbewerb raus %% fold %%
+- [ ] Mathehefter sortieren 
+	- [ ] Trennen nach 5 und 8 
+	- [ ] Mathewettbewerb raus 
 - [ ] Rucksack aussaugen
-- [x] papier aus Rucksack und wegräumen
-- [x] Mathewettbewerb aus Rucksack und sortieren
 - [ ] Platz neben Drucker aufräumen
-- [x] vor der Heizung saugen 
-- [x] Toilette putzen  %% fold %%
 - [ ] Mail von Jamil: %% fold %%
     Liebe Kolleginnen und Kollegen, %% fold %%
 	in der 2. Pause am 02.12. wurde das Rolltor des Kiosks beschädigt. Die Befestigung auf einer Seite wurde fast vollständig aus der Wand gerissen. %% fold %%
@@ -639,8 +620,6 @@
 	- [ ] testen ob man mit Heißluft Fön die pads lösen kann
 - [ ] Multimeter aufschrauben und checken
 	- [x] warum steht da immer 200 mA oder mV und nicht 100. Ist das der maximal Wert 
-- [ ] Mathe-Wettbewerbe 18 bis 21 anschauen und mich für einen entscheiden
-- [x] Spülmaschine ausräumen 
 - [ ] pc nochmal aufmachen und tbheader sowie usb Header neu stecken 
 - [ ] wie zeige ich elektrische feldlinien in einem Versuch
 - [ ] Nachschreibetermin Mail lesen
