@@ -308,7 +308,7 @@
 
 - [ ] Essen 
 - [ ] Kaffeesatz weg
-- [ ] ex0
+- [ ] Experimente Beutel ausräumen 
 - [ ] Spülmaschine ausräumen
 - [ ] Papiermüll
 - [ ] gelben Sack
