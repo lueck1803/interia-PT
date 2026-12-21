@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
+- [ ] salma und daria mw einscannen 
 - [ ] kleinen Mathe test mit einer Tabelle aus graph ablesen
 - [ ] graph zu einer Tabelle erstellen 
 - [ ] was sind die wichtigten Informationen eines Streifen Diagramms
