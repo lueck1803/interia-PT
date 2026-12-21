@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] muss mich für andere Schulen bewerben 
+- [ ] 
 - [ ] arbeitslos melden 
 - [ ] Matteo auf discord hinzufügen 
 - [ ] Mathenote von Viktoria Herrn Brümmer melden 
