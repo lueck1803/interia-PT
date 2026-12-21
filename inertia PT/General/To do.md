@@ -324,7 +324,7 @@
 - [ ] Experimente Beutel ausräumen 
 - [ ] Restmüll 
 - [ ] guitar pro leeren
-- [ ] Spülmaschine ausräumen
+- [x] Spülmaschine ausräumen
 - [ ] Papiermüll
 - [ ] gelben Sack
 - [ ] Briefkasten
