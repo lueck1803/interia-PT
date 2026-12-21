@@ -4640,3 +4640,4 @@ Die Auflösung der Ich-haftigkeit
 - mehr aktives tun/Handeln 
 - Medienkonsum und Kommunikation reduzieren 
 - gesund und achtsam Essen 
+## Abschiede
