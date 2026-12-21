@@ -305,6 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] woe viele tr sollen bestellt werden
 - [ ] muss mich für andere Schulen bewerben 
 - [ ] im gesamten Landkreis bewerben 
 - [ ] arbeitslos melden 
