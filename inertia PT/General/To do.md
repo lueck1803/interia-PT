@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] Matteo auf discord hinzufügen 
+- [ ] muss mich für andere Schulen bewerben 
 - [ ] Mathenote von Viktoria Herrn Brümmer melden 
 - [ ] was soll auf den Spickzettel 
 - [ ] salma und daria mw einscannen 
