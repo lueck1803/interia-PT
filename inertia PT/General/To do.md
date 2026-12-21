@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] Matteo auf discord hinzufügen 
+- [ ] Mathenote von Viktoria Herrn Brümmer melden 
 - [ ] was soll auf den Spickzettel 
 - [ ] salma und daria mw einscannen 
 - [ ] kleinen Mathe test mit einer Tabelle aus graph ablesen
