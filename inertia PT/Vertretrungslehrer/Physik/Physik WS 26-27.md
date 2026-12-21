@@ -297,11 +297,12 @@
 	- metalle ⟹?
 - Bild des rutherford atoms im Festkörper etwas anderes
 
-![[../../../Pasted image 20261220221418.png]]
+![[Images-Physik/Elektronen im Festkörper/Pasted image 20261220221418.png]]
 Ein kupferatom 29 Elektronen
 Elektronen sind im Gegensatz zu protonen und Neutronen (bosonen) fermionen. Spin 1/2 . Unterliegen dem Pauli Prinzip: zwei fermionen dürfen sich nicht im gleichen Quantenzustand befinden. ⟹ Anordnung auf schalen
 $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$ 
-![[../../../Pasted image 20261220221316.png]]
+![[Images-Physik/Elektronen im Festkörper/Pasted image 20261220221316.png]]
+
 
 - zwei atomiges System $2\cdot29=58$ Elektronen
 	- Pauli-Prinzip
@@ -311,11 +312,11 @@ $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$
 - ⤷ einzelne Energieniveaus bilden **Energiebänder** ⟹ benachbarte Bänder durch eine Energielücke voneinander getrennt
 - ⤷ Energiebereiche in denen es keine Elektronenzustände gibt
 - ⤷ Bandbreite ~ wenige eV
-- ![[../../Pasted image 20261220222408.png]]
+- ![[Images-Physik/Elektronen im Festkörper/Pasted image 20261220222408.png]]
 - Bänder zu niedrigeren Energien sind schmaler als die zu höheren Energien
 - Die Elektronen mit niedrigeren Energien befinden sich die meiste Zeit tief in der Elektronenwolke nahe am Kern
 - Die W-Fkt der Kernnahen Elektronen überlappen nicht so stark ⟹ Aufspaltung der niedrigen Bänder nicht so stark.
-- ![[../../Pasted image 20261220222903.png]]
+- ![[Images-Physik/Elektronen im Festkörper/Pasted image 20261220222903.png]]
 
 -  Nichtleiter/Isolator ⟹ trotz angelegter Spannung fließt kein Strom
 - Damit Strom fließt ⟹ Ekin der Elektronen zu nehmen
@@ -334,10 +335,10 @@ $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$
 	- Silizium $\Delta E_{L}=1.1 eV$
 	- Diamant $\Delta E_{L}=5.5eV$
 	- Bei Silizium besteht eine gewisse Wahrscheinlichkeit, dass ein Elektron bei Zimmertemperatur durch seine thermische Bewegung die Energielücke überspringt und vom Valenzband ins Leitungsband wechselt
-- ![[../../Pasted image 20261220231910.png]]
+- ![[Images-Physik/Elektronen im Festkörper/Pasted image 20261220231910.png]]
 
-![[../../Pasted image 20261220232639.png]]
-![[../../Pasted image 20261220232731.png]]
+![[../../../Pasted image 20261220232639.png]]
+![[../../../Pasted image 20261220232731.png]]
 
 
 

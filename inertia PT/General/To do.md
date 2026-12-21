@@ -305,15 +305,30 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Aus der 8d schul.cloud raus löschen?
+- [ ] Spülmaschine ausräumen
+- [ ] Papiermüll
+- [ ] gelben Sack
+- [ ] Briefkasten
+- [ ] Halliday weg packen
+- [ ] Kittel weg packen
+- [ ] Tisch aufräumen
+- [ ] Mathewettbewerb abhaken
+- [ ] Protokoll weiter bei **Level Up**
+- [x] Aus der 8d schul.cloud raus löschen?
+- [ ] Unterrichtseinträge
+- [ ] Noten in Arbeitsverhalten und Sozialverhalten eintragen
+- [ ] Mathewettbewerbe abhefte fertig machen
 - [ ] physik von heute in die Gruppe schicken 
-- [ ] Physik in andere Datei rüber 
+- [x] Physik in andere Datei rüber 
 - [ ] wie viele tr sollen bestellt werden
+	- [ ] alle 8a
+	- [ ] 8b mit Amela und Viktoria aber ohne Fynn
 - [ ] muss mich für andere Schulen bewerben 
 - [ ] im gesamten Landkreis bewerben 
 - [ ] arbeitslos melden 
-- [ ] Matteo auf discord hinzufügen 
-- [ ] Mathenote von Viktoria Herrn Brümmer melden 
+	- [ ] wie mache ich das?
+- [x] Matteo auf discord hinzufügen 
+- [ ] Mathenote von Viktoria Herrn Brümmer melden ⟹ in der Notenkonferenz 
 - [ ] was soll auf den Spickzettel 
 - [ ] salma und daria mw einscannen 
 - [ ] kleinen Mathe test mit einer Tabelle aus graph ablesen
@@ -412,7 +427,6 @@
 - [ ] Nach krtek stickern schauen und in whatsapp + signal hochladen
 - [ ] andreas Folien anschauen 
 - [ ] Kraftsport 
-- [ ] Protokoll weiter bei **Level Up**
 - [x] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+2026-12-08zarar+imran
 	- [x] Hausaufgabe dort eintragen Arbeitsblatt nr5 + Videos Schauen 
 	- [x] foto von Tafel 
@@ -637,7 +651,6 @@
 - [ ] valenzband Leitungsband
 - [ ] <font color="#e36c09">Mein Unterrichteinträge</font>
 - [ ] Fotos von tafel physik
-- [ ] Protokoll 
 - [x] Heizkissen testen 
 	- sehr toll 😭
 	- so ein wunderbar tolles Heizkissen 
