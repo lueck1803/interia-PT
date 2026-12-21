@@ -310,7 +310,9 @@
 - [ ] aus dpg raus?
 - [ ] wie groß ist der p Ordner? Löschen/archivieren?
 - [ ] Essen 
-- [ ] Pflanzenecke checken und reinigen, jede
+- [ ] Pflanzenecke
+	- [ ] checken und reinigen
+	- [ ] lebt der Lotus noch?
 - [ ] Kaffeesatz weg
 - [ ] Experimente Beutel ausräumen 
 - [ ] Restmüll 
