@@ -308,7 +308,7 @@
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
 - [ ] Konto checken 
 - [ ] Obsidian aufräumen 
-- [ ] ein bisschen schlummern 
+- [x] ein bisschen schlummern 
 - [ ] Thunderbird am Laptop und Rechner öffnen 
 - [ ] Zähne putzen 
 - [ ] Küchenflächen wischen 
