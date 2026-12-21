@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] wie lange habe ich morgen Unterricht?
+- [ ] in annas one drive schauen 
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
 - [ ] Konto checken 
 - [ ] Obsidian aufräumen 
@@ -323,8 +324,8 @@
 - [ ] Pflanzenecke
 	- [ ] checken und reinigen
 	- [ ] lebt der Lotus noch?
-- [ ] Kaffeesatz weg
-- [ ] brühgruppe sauber
+- [x] Kaffeesatz weg
+- [x] brühgruppe sauber
 - [ ] Experimente Beutel ausräumen 
 - [ ] Restmüll 
 - [ ] guitar pro leeren
