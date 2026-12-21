@@ -4612,3 +4612,31 @@ Die Auflösung der Ich-haftigkeit
 	
 
 
+# Ordnungsphase Weihnachten 26 und Jahreswechsel 
+
+## Partnerschaft und Familie 
+### wie finde ich Partnerschaft? Will ich Partnerschaft?
+- kein Dating 
+- es muss sich von selbst finden, es muss werden, es muss echt sein 
+- dating ist nicht echt
+- ich muss mich auch selbst erst genug settlen und finden, ich bin noch überhaupt nicht bereit 
+- Partnerschaft und Familie wird und muss sich von alleine finden
+- ich will nichts mehr erzwingen und erst Recht kein Druck auf bauen, denn dabei entstehen die Fehler 
+- ich will mich nicht mehr verbiegen und mich krumm machen 
+- ich will nicht gefallen müssen, nur um irgendwelche Bedürftigen zu erfüllen. Ich habe das nicht nötig 
+- lieber nen Schritt zurück gehen, die Sache über denken, langsam machen, mich und die Person prüfen 
+- meine Sexualität erforschen 
+### was sind meine Kriterien für eine Partnerin/Partnerschaft?
+
+##  wer bin ich? Wer will ich sein?
+- ich will bei mir sein
+- massiv reduzieren 
+- Ablenkungen reduzieren 
+- Kommunikation massiv reduzieren 
+- mich klarer und sicherer ausdrücken 
+- fest zu mir und meinen Prinzipien stehen 
+- Schlaf zelebrieren, massiv Quantität und Qualität ausbauen 
+- Bewegung und Sport 
+- mehr aktives tun/Handeln 
+- Medienkonsum und Kommunikation reduzieren 
+- gesund und achtsam Essen 
