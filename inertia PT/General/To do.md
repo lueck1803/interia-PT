@@ -309,6 +309,7 @@
 - [ ] Thunderbird am Laptop und Rechner öffnen 
 - [ ] Zähne putzen 
 - [ ] Hustensaft 
+- [ ] meditieren 
 - [ ] aldi Prospekte neues anschauen und alte entsorgen 
 - [ ] aus dpg raus?
 - [ ] wie groß ist der p Ordner? Löschen/archivieren?
