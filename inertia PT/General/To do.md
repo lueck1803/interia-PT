@@ -305,6 +305,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] Essen 
 - [ ] Spülmaschine ausräumen
 - [ ] Papiermüll
 - [ ] gelben Sack
