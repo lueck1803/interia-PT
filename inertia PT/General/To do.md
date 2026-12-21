@@ -375,7 +375,6 @@
 	- [ ] zusammen legen
 - [ ] Sefs MW korrigieren ⟹ nein, einfach ne 6
 - [ ] Mathewettbewerb Punkte eintragen
-- [ ] Noten auf Zettel eintragen
 - [ ] Maulwurf ausschneiden und neue Sticker ⟹ egal sein lassen
 - [ ] Spaziergang 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
