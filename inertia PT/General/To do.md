@@ -305,7 +305,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] woe viele tr sollen bestellt werden
+- [ ] Aus der 8d schul.cloud raus
+- [ ] wie viele tr sollen bestellt werden
 - [ ] muss mich für andere Schulen bewerben 
 - [ ] im gesamten Landkreis bewerben 
 - [ ] arbeitslos melden 
