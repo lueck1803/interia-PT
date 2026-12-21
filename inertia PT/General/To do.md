@@ -309,6 +309,8 @@
 - [ ] Essen 
 - [ ] Kaffeesatz weg
 - [ ] Experimente Beutel ausräumen 
+- [ ] Restmüll 
+- [ ] guitar pro leeren
 - [ ] Spülmaschine ausräumen
 - [ ] Papiermüll
 - [ ] gelben Sack
@@ -349,13 +351,11 @@
 	- [ ] schleudern 
 	- [x] aufhängen 
 	- [ ] zusammen legen
-- [x] Brokkoli kochen
 - [ ] Sefs MW korrigieren ⟹ nein, einfach ne 6
 - [ ] Mathewettbewerb Punkte eintragen
 - [ ] Noten auf Zettel eintragen
 - [ ] Maulwurf ausschneiden und neue Sticker ⟹ egal sein lassen
 - [ ] Spaziergang 
-- [x] Nudeln kochen 
 - [ ] 60° Wäsche mit Decke und Taschentüchern
 	- [x] anstellen 
 	- [x] schleudern 
