@@ -307,6 +307,7 @@
 
 - [ ] wie lange habe ich morgen Unterricht?
 - [ ] in annas one drive schauen 
+- [ ] Erbsenrest wegwerfen 
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
 - [ ] Konto checken 
 - [ ] Obsidian aufräumen 
