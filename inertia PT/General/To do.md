@@ -321,7 +321,7 @@
 - [ ] aldi Prospekte neues anschauen und alte entsorgen 
 - [ ] aus dpg raus?
 - [ ] wie groß ist der p Ordner? Löschen/archivieren?
-- [ ] Essen 
+- [x] Essen 
 - [ ] Pflanzenecke
 	- [ ] checken und reinigen
 	- [ ] lebt der Lotus noch?
