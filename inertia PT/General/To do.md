@@ -306,6 +306,9 @@
 	- [ ] zusammen legen
 
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
+- [ ] Konto checken 
+- [ ] Obsidian aufräumen 
+- [ ] ein bisschen schlummeen
 - [ ] Thunderbird am Laptop und Rechner öffnen 
 - [ ] Zähne putzen 
 - [ ] Küchenflächen wischen 
