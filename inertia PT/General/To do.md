@@ -314,29 +314,27 @@
 - [ ] Tisch aufräumen
 - [ ] Mathewettbewerb abhaken
 - [ ] Protokoll weiter bei **Level Up**
-- [x] Aus der 8d schul.cloud raus löschen?
 - [ ] Unterrichtseinträge
 - [ ] Noten in Arbeitsverhalten und Sozialverhalten eintragen
 - [ ] Mathewettbewerbe abhefte fertig machen
 - [ ] physik von heute in die Gruppe schicken 
-- [x] Physik in andere Datei rüber 
-- [ ] wie viele tr sollen bestellt werden
-	- [ ] alle 8a
-	- [ ] 8b mit Amela und Viktoria aber ohne Fynn
 - [ ] muss mich für andere Schulen bewerben 
 - [ ] im gesamten Landkreis bewerben 
 - [ ] arbeitslos melden 
 	- [ ] wie mache ich das?
-- [x] Matteo auf discord hinzufügen 
 - [ ] Mathenote von Viktoria Herrn Brümmer melden ⟹ in der Notenkonferenz 
 - [ ] was soll auf den Spickzettel 
-- [x] salma und daria mw einscannen 
 - [ ] kleinen Mathe test mit einer Tabelle aus graph ablesen
 - [ ] graph zu einer Tabelle erstellen 
 - [ ] was sind die wichtigten Informationen eines Streifen Diagramms
 	- [ ] was sind die beiden arten eines Streifen Diagramms, wie heißen und unterscheiden sie sich
 
-- [x] Einkaufswagen weg bringen
+- [x] Physik in andere Datei rüber 
+- [x] wie viele tr sollen bestellt werden
+	- [x] alle 8a
+	- [x] 8b mit Amela und Viktoria aber ohne Fynn
+- [x] Aus der 8d schul.cloud raus löschen?
+
 - [ ] 30°C Wäsche
 	- [x] anstellen 
 	- [x] schleudern 
