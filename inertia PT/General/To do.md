@@ -307,13 +307,13 @@
 
 - [ ] wie lange habe ich morgen Unterricht?
 - [ ] in annas one drive schauen 
-- [ ] Erbsenrest wegwerfen 
+- [x] Erbsenrest wegwerfen 
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
 - [ ] Konto checken 
 - [ ] Obsidian aufräumen 
 - [x] ein bisschen schlummern 
 - [ ] Thunderbird am Laptop und Rechner öffnen 
-- [ ] Zähne putzen 
+- [x] Zähne putzen 
 - [ ] Küchenflächen wischen 
 - [ ] bis wann geht der aktuelle Vertrag?
 - [x] Hustensaft 
