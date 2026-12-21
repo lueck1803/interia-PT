@@ -330,7 +330,7 @@
 - [x] Matteo auf discord hinzufügen 
 - [ ] Mathenote von Viktoria Herrn Brümmer melden ⟹ in der Notenkonferenz 
 - [ ] was soll auf den Spickzettel 
-- [ ] salma und daria mw einscannen 
+- [x] salma und daria mw einscannen 
 - [ ] kleinen Mathe test mit einer Tabelle aus graph ablesen
 - [ ] graph zu einer Tabelle erstellen 
 - [ ] was sind die wichtigten Informationen eines Streifen Diagramms
