@@ -383,7 +383,7 @@
 
 - [ ] wo ist mein 5er Mathebuch?
 	- [ ] 5er Mathebuch Namen rein und vorne beschriften 
-- [ ] halliday leiter nicht Leiter Halbleiter 
+- [x] halliday leiter nicht Leiter Halbleiter 
 - [ ] 5a Mathearbeit Termin eintragen 
 - [ ] ali und dastan ärgern ilayda
 - [ ] akteneintrag elias
@@ -391,7 +391,6 @@
 - [ ] andere Bilder für die Bandlücke finden 
 - [ ] Metallbindung/Kovaltente Bindung 
 
-![[../../Leiter-Isolator-Halbleiter.jpg]]
 
 - [ ] yusufs Mutter schreiben dass Yusuf so ein Mysterium ist😅
 - [ ] Alexia 
