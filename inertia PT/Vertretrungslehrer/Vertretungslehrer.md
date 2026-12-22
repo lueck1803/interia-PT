@@ -1894,7 +1894,7 @@ Uhrzeit 14:00 -16:35Uhr
 	- ⟹ Fördergelder von AOK gehen nicht verloren
 	- brauchen dafür nicht unbedingt mehrere Lösung
 	- 1400€ aus dem städtischen Haushalt
-	- keine Einwende:
+	- keine Einwände:
 		- keine Gegenstimmen
 		- eine Enthaltung
 		- Rest stimmt dafür
@@ -1923,12 +1923,12 @@ Uhrzeit 14:00 -16:35Uhr
 	- sollte aber auch ohne große Finanzielle Mittel möglich sein
 - ⤷mit Auszeichnung kann man sich für Fördermöglichkeiten bewerben
 
-Abstimmung:
-- Antrag: ob wir uns zum 31.3.27 als hessische Umweltschule bewerben
+- Abstimmung:
+	- Antrag: ob wir uns zum 31.3.27 als hessische Umweltschule bewerben
 	- keine erste Vorlesung
-	- keine Einwende
-	- 3 Enthaltungen
-	- Rest stimmt zu
+		- keine Einwände
+		- 3 Enthaltungen
+		- Rest stimmt zu
 
 #### Workshops mit Ida (Siede, Hirsch)
 - Architekturbüro: was, die Schule plant, Bedürfnis der Schulgemeinde für neue Schule
