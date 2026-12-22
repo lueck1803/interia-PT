@@ -24,7 +24,23 @@
 > Also zwei Punket: 
 -kein "falls" (man muss eklig selbstbewusst klingen, war mir auch immer unangenehm, aber muss so 😅) besser: Ich würde mich freuen, als engagierter und einfühlsamer Lehrer bei ihnen Verantwortung zu übernehmen
 -Perspektiven und damit einhergehende Fehlvorstellung klingt ein bisschen arrogant, finde ich 😆 Würde die Fehlvorstellungen streichen. Eventl ersetzen durch irgendwas mit, dass du Schüler herausforderst, zu hinterfragen und neue Sichtweisen bla bla
+### Stadtteil Schule
+Sehr geehrter Herr Dilcher,
 
+Ich habe einen pragmatischen und lösungsorientierten Lehrstil, bei dem ich mit den verschiedenen Perspektiven und Fehlvorstellungen der Schülern arbeite und sie ermuntere ihre Gedanken zu teilen ohne zu verurteilen. Eigene Fehler zu erkennen und eine gesunde Fehlerkultur zu erlernen ist essentiell im eigenständigen Lernen und beim Unterstützen gleichaltriger und jüngerer Mitschüler
+
+Ich habe einen Bachelor in Physik und hatte bis zuletzt an der TU Darmstadt Physik im Master studiert. Hier habe ich viel Erfahrung mit vielen heranwachsenden Studenten verschiedenster Herkünfte und Fachbereiche sammeln können und diese durch allerlei mathematische und physikalische Problemstellungen und Experimente begleiten dürfen.
+
+Ich habe das letzte Dreiviertel Jahr an der BAS mit einem TV-H-Vertrag gearbeitet. Im Letzten halben Jahr habe ich Mathematik in einer 5. und zwei 8. Klassen, sowie Physik in drei 8. Klassen und zwei 10. Klassen unterrichtet.
+Darüber hinaus war ich Mentor von vier 10.-Klässler bei deren Abschlussprojekten.
+
+Ich würde mich als engagierter und einfühlsamer Lehrer freuen, bei Ihnen Verantwortung übernehmen zu dürfen. Dabei stütze ich mich auf langjährige Unterrichtserfahrung an der Universität sowie an mehreren Schulen.
+
+Die Schulleitung der BAS hat viele neue Lehrer zum Halbjahr eingestellt, sodass für mich leider keine Stunden übrig blieben. Zu Beginn des Schuljahres waren an der BAS viele Stunden unterbesetzt, weshalb zwischenzeitlich mehrere Stundenplanwechsel durchgeführt werden mussten.
+
+Freundliche Grüße
+
+Lukas Walter
 ### Erich Kästner Schule
 
 
@@ -34,7 +50,7 @@ Sehr geehrter Herr Dilcher,
 
 von meinem Kollegen Herrn Lukas Melcher, der bei Ihnen, sowie seit dem Sommer an der BAS Lehrer ist, habe ich erfahren, dass Sie ein neues klassenübergreifendes Lernkonzept eingeführt haben.
 
-In dieses würde ich sehr gut hinein passen, da dies mit meinem pragmatischen, mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler arbeitenden Lehrstil sehr gut im Einklang steht. Eigene Fehler zu erkennen und eine gesunde Fehlerkultur zu erlernen ist essentiell im eigenständigen lernen und beim Unterstützen gleichaltriger und jüngerer Mitschüler
+In dieses würde ich sehr gut hinein passen, da dies mit meinem pragmatischen, mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler arbeitenden Lehrstil sehr gut im Einklang steht. Eigene Fehler zu erkennen und eine gesunde Fehlerkultur zu erlernen ist essentiell im eigenständigen Lernen und beim Unterstützen gleichaltriger und jüngerer Mitschüler
 
 Ich habe einen Bachelor in Physik und hatte bis zuletzt an der TU Darmstadt Physik im Master studiert. Hier habe ich viel Erfahrung mit vielen heranwachsenden Studenten verschiedenster Herkünfte und Fachbereiche sammeln können und diese durch allerlei mathematische und physikalische Problemstellungen und Experimente begleiten dürfen.
 
