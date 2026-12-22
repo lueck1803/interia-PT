@@ -306,7 +306,9 @@
 	- [ ] zusammen legen
 
 - [ ] Ulrike mertins mornewegschule
-- [ ] kranichstein 
+- [ ] kranichstein Dominik hilcher
+- [ ] Stadtteilschule 
+- [ ] wilhelm Leuschner 
 - [ ] ins Fach schauen 
 - [ ] in annas one drive schauen 
 - [ ] jede unentschuldigte Stunde ist eine 6
