@@ -305,12 +305,9 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Ulrike mertins mornewegschule
-- [ ] kranichstein Dominik hilcher
-- [ ] Stadtteilschule 
-- [ ] wilhelm Leuschner 
-- [ ] niebergall 
-- [ ] ins Fach schauen 
+
+- [x] ins Fach schauen 
+- [ ] rational zahl / 
 - [ ] in annas one drive schauen 
 - [ ] jede unentschuldigte Stunde ist eine 6
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
@@ -343,6 +340,11 @@
 	- [ ] andere lehrer fragen wegen Schulen die suchen
 	- [ ] im gesamten Landkreis bewerben 
 		- [ ] Darmstadt 
+			- [ ] Ulrike mertins mornewegschule
+- [ ] kranichstein Dominik hilcher
+- [ ] Stadtteilschule 
+- [ ] wilhelm Leuschner 
+- [ ] niebergall 
 			- [ ] lio
 			- [ ] Ello
 			- [ ] Viktoria 
