@@ -341,10 +341,10 @@
 	- [ ] im gesamten Landkreis bewerben 
 		- [ ] Darmstadt 
 			- [ ] Ulrike mertins mornewegschule
-- [ ] kranichstein Dominik hilcher
-- [ ] Stadtteilschule 
-- [ ] wilhelm Leuschner 
-- [ ] niebergall 
+			- [ ] kranichstein Dominik hilcher
+			- [ ] Stadtteilschule 
+			- [ ] wilhelm Leuschner 
+			- [ ] niebergall 
 			- [ ] lio
 			- [ ] Ello
 			- [ ] Viktoria 
