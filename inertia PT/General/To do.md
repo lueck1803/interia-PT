@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [x] wie lange habe ich morgen Unterricht?
+- [ ] ins Fach schauen 
 - [ ] in annas one drive schauen 
 - [ ] jede unentschuldigte Stunde ist eine 6
 - [x] Erbsenrest wegwerfen 
