@@ -60,7 +60,7 @@ Sehr geehrtes Team der Mornewegschule, sehr geehrte Frau Mertins, 
 
 Ich habe das letzte 3/4 Jahr an der BAS mit einem TVH-Vertrag gearbeitet. Im Letzten halben Jahr habe ich Mathematik in einer 5. und zwei 8. Klassen, sowie Physik in drei 8. Klassen und zwei 10. Klassen unterrichtet.  
   
-Darüber hinaus war ich Mentor für vier 10. Klässler in deren Abschlusspräsentationen.
+Darüber hinaus war ich Mentor für vier 10. Klässler in deren Abschlusspräsentationen.
 
   
 
@@ -68,7 +68,7 @@ Da an der BAS zu Beginn des Schuljahres viele Stunden unterbesetzt waren und zwi
   
 Dies wusste die Schulleitung leider auch erst seit letzter Woche und ich habe es gestern erfahren.  
   
-Falls Sie also Bedarf nach einem engagierten und einfühlsamen Lehrer mit viel Erfahrung im Unterrichten an der Universität und mehreren Schulen würde ich mich Freuen bei Ihnen Verantwortung übernehmen zu dürfen.  
+Falls Sie also Bedarf nach einem engagierten und einfühlsamen Lehrer, der genre mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler auf und zu einem Gedanken, einem Konzept arbeitet und mit viel Erfahrung im Unterrichten an der Universität und mehreren Schulen würde ich mich Freuen bei Ihnen Verantwortung übernehmen zu dürfen.  
   
 Ich habe einen Bachelor in Physik und hatte bis zu letzt an der TU im Physik im Master studiert.  
   
