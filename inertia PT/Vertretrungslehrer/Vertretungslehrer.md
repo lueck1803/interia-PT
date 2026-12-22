@@ -1889,15 +1889,15 @@ Uhrzeit 14:00 -16:35Uhr
 	- Kooperation mit Händler
 	- mindestens zwei ausgebildete Lehrer
 
-Abstimmung: 
-- soll zur Erfüllung der Bedingungen das Radfahren in das Schulprogramm mit aufgenommen werden
-- ⟹ Fördergelder von AOK gehen nicht verloren
-- brauchen dafür nicht unbedingt mehrere Lösung
-- 1400€ aus dem städtischen Haushalt
-- keine Einwende:
-	- keine Gegenstimmen
-	- eine Enthaltung
-	- Rest stimmt dafür
+- Abstimmung: 
+	- soll zur Erfüllung der Bedingungen das Radfahren in das Schulprogramm mit aufgenommen werden
+	- ⟹ Fördergelder von AOK gehen nicht verloren
+	- brauchen dafür nicht unbedingt mehrere Lösung
+	- 1400€ aus dem städtischen Haushalt
+	- keine Einwende:
+		- keine Gegenstimmen
+		- eine Enthaltung
+		- Rest stimmt dafür
 
 #### Moos (Umweltschule)
 - Wie können wir umwelt /natur an der Schule voran treiben?
