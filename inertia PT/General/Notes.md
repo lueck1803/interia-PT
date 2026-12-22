@@ -13,6 +13,14 @@
 
 ## 2026-12-22
 
+
+> [!NOTE] von lechat umgewandelt
+> Falls Sie also Bedarf nach einem engagierten und einfühlsamen Lehrer, der gerne mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler auf und zu einem Gedanken, einem Konzept arbeitet und mit viel Erfahrung im Unterrichten an der Universität und mehreren Schulen würde ich mich Freuen bei Ihnen Verantwortung übernehmen zu dürfen.
+
+> [!Attention]
+> Falls Sie also Bedarf nach einem engagierten und einfühlsamen Lehrer haben, würde ich mich freuen, bei Ihnen Verantwortung übernehmen zu dürfen. In meiner Arbeit gehe ich gezielt auf die Perspektiven und einhergehenden Fehlvorstellungen der Schüler ein und entwickle gemeinsam mit ihnen Gedanken und Konzepte weiter. Dabei stütze ich mich auf langjährige Unterrichtserfahrung an der Universität sowie an mehreren Schulen.
+
+
 ### Erich Kästner Schule
 Sehr geeherter Herr Dilcher,
 
