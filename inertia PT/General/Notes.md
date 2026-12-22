@@ -32,9 +32,9 @@
 
 Sehr geehrter Herr Dilcher,
 
-von Herrn Lukas Melcher, der bei Ihnen und seit dem Sommer Lehrer an der BAS ist, habe ich erfahren, dass Sie ein neues klassenübergreifendes Lernkonzept eingeführt haben.
+von Herrn Lukas Melcher, der bei Ihnen, sowie seit dem Sommer an der BAS Lehrer ist, habe ich erfahren, dass Sie ein neues klassenübergreifendes Lernkonzept eingeführt haben.
 
-In dieses würde ich sehr gut hinein passen, da dies mit meinem pragmatischen, mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler arbeitenden und als Tutor an der Uni erprobten Lehrstil sehr gut im Einklang steht.
+In dieses würde ich sehr gut hinein passen, da dies mit meinem pragmatischen, mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler arbeitenden Lehrstil sehr gut im Einklang steht 
 
 Ich habe einen Bachelor in Physik und hatte bis zuletzt an der TU Darmstadt Physik im Master studiert.
 
