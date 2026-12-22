@@ -10,6 +10,30 @@
 - ich möchte definitiv etwas machen bei dem ich konzentriert und in Ruhe arbeiten kann und nicht so viel reden und erklären muss.
 # Geschäftliche Nachrichten
 
+
+## 2026-12-22
+Sehr geehrtes Team der Mornewegschule, 
+
+  
+
+Ich habe das letzte 3/4 Jahr an der BAS mit einem TVH-Vertrag gearbeitet. Im Letzten halben Jahr habe ich Mathematik in einer 5. und zwei 8. Klassen, sowie Physik in drei 8. Klassen und zwei 10. Klassen unterrichtet.  
+  
+Darüberhinaus war ich Mentor für vier 10. Klässler in deren Abschlusspräsentationen.
+
+  
+
+Da an der BAS zu Beginn des Schuljahres viele Stunden unterbesetzt waren und zwischenzeitlich mehrere Stundenplanwechsel durchgeführt wurden, wurden von der Schulleitung viele neue Lehrer zum Halbjahr eingestellt und es blieben leider für mich keine Stunden übrig.  
+  
+Dies wusste die Schulleitung leider auch erst seit letzter Woche und ich habe es gestern erfahren.  
+  
+Falls Sie also bedarf nach einem engagierten und einfühlsamen Lehrer mit viel Erfahrung im Unterrrichten an der Universität und auch mehreren Schulen würde ich mich Freuen bei Ihnen Verantwortung übernehmen zu dürfen.  
+  
+Ich habe einen Bachelor in Physik und hatte bis zu letzt an der TU im Physik im Master studiert.  
+  
+Freundliche Grüße   
+  
+Lukas Walter
+
 ## ebay 26-07-06
 Hi,
 I am writing in english since you are operating from poland?
