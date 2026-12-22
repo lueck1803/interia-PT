@@ -1872,30 +1872,30 @@ Uhrzeit 14:00 -16:35Uhr
 - Was ist bikepool Hessen e.V.
 	- seit 2011 
 	- um das Radfahren an Schulen zu stärken
-	- Konzeptionen und durchführung von  Fortbildungen für Lehrkräfte zur Unterstützunh der Schulen auf dem weg zur Bikeschool
+	- Konzeptionen und Durchführung von Fortbildungen für Lehrkräfte zur Unterstützung der Schulen auf dem Weg zur Bikeschool
 	- ZfS Fahrradabitur
 - Ziele:
-	- alle kinder in der Schule sollen mit dem Rad in Kontakt gekommen sein
-	- verbesserung der motorischen fähigkeiten
-	- Verbesserung Mobilitätsverhalten
-	- An schulen sollen fahrräder (verkehrsicher) vorhanden sein
+	- alle Kinder in der Schule sollen mit dem Rad in Kontakt gekommen sein
+	- Verbesserung der motorischen Fähigkeiten
+	- Verbesserung des Mobilitätsverhaltens
+	- An schulen sollen Fahrräder (verkehrssicher) vorhanden sein
 	- ⤷ bikeschools (schulen mit eigenem Fahrradbestand)
-	- Projekt von AOK finanziert (eigenanteil 100€ pro Rad bis zu 14 Räder)
+	- Projekt von AOK finanziert (Eigenanteil 100€ pro Rad bis zu 14 Räder)
 - Bedingungen für Bikeschool
-	- kooperationsvertrag mit bikeschool hessen e.v
+	- Kooperationsvertrag mit bikeschool Hessen e.V
 	- mind 14 Fahrräder
-	- Verankertes radfahren im Schulprogramm
-	- regelmäßiges Radfahrangebot (fahrrad AG)
-	- kooperation mit händler
+	- Verankertes Radfahren im Schulprogramm
+	- regelmäßiges Radfahrangebot (Fahrrad AG)
+	- Kooperation mit Händler
 	- mindestens zwei ausgebildete Lehrer
 
 Abstimmung: 
-- soll das mit in den Schul... mit aufgenommen werden
-- ⟹ fördergelder von AOK gehen nicht verloren
+- soll zur Erfüllung der Bedingungen das Radfahren in das Schulprogramm mit aufgenommen werden
+- ⟹ Fördergelder von AOK gehen nicht verloren
 - brauchen dafür nicht unbedingt mehrere Lösung
 - 1400€ aus dem städtischen Haushalt
 - keine Einwende:
-	- keine gegenstimmen
+	- keine Gegenstimmen
 	- eine Enthaltung
 	- Rest stimmt dafür
 
