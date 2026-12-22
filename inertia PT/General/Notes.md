@@ -191,6 +191,12 @@ I look forward to your reply.
 Kind regards 
 Lukas Walter 
 # Nachrichten an Leute
+
+Hier ein für die Verhältnisse extrem kurzer Song. ( viele sind so ~10 min)
+
+Da geht es eigentlich nur um das Sweep Picking ab 0:15, das hört sich ein bisschen nach Keyboard an, ist aber Gitarre.
+
+Muss ich mal wieder üben, wenn ich wieder die Muse dazu haben.
 ## 2026-12-16
 
 Super lustig dass mich die Kunstlehrerin die auf der Weihnachtsfeier mit mir gequatscht mich anruft dass ich ihrer Klasse sagen soll, dass sie später kommt und sie vor dem Kunstraum warten sollen😅
