@@ -36,17 +36,14 @@ von Herrn Lukas Melcher, der bei Ihnen, sowie seit dem Sommer an der BAS Lehrer 
 
 In dieses würde ich sehr gut hinein passen, da dies mit meinem pragmatischen, mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler arbeitenden Lehrstil sehr gut im Einklang steht. Eigene Fehler zu erkennen und eine gesunde Fehlerkultur zu erlernen ist essentiell im eigenständigen lernen und beim Unterstützen gleichaltriger und jüngerer Mitschüler
 
-Ich habe einen Bachelor in Physik und hatte bis zuletzt an der TU Darmstadt Physik im Master studiert. Hier habe ich viel Erfahrung mit vielen heranwachsenden Studenten verschiedenster Herkünfte und Fachbereiche sammeln können und diese durch allerlei mathemattische und physikalische Problemstellungen und Expe be
+Ich habe einen Bachelor in Physik und hatte bis zuletzt an der TU Darmstadt Physik im Master studiert. Hier habe ich viel Erfahrung mit vielen heranwachsenden Studenten verschiedenster Herkünfte und Fachbereiche sammeln können und diese durch allerlei mathematische und physikalische Problemstellungen und Experimente begleiten dürfen.
 
 Ich habe das letzte Dreiviertel Jahr an der BAS mit einem TV-H-Vertrag gearbeitet. Im Letzten halben Jahr habe ich Mathematik in einer 5. und zwei 8. Klassen, sowie Physik in drei 8. Klassen und zwei 10. Klassen unterrichtet.
-
 Darüber hinaus war ich Mentor von vier 10.-Klässler bei deren Abschlussprojekten.
 
 Ich würde mich als engagierter und einfühlsamer Lehrer freuen, bei Ihnen Verantwortung übernehmen zu dürfen. Dabei stütze ich mich auf langjährige Unterrichtserfahrung an der Universität sowie an mehreren Schulen.
 
 Da an der BAS zu Beginn des Schuljahres viele Stunden unterbesetzt waren und zwischenzeitlich mehrere Stundenplanwechsel durchgeführt wurden, hat die Schulleitung viele neue Lehrer zum Halbjahr eingestellt, sodass für mich leider keine Stunden übrig blieben.
-
-Dies wusste die Schulleitung allerdings auch erst seit letzter Woche, und ich habe es gestern erfahren.
 
 Freundliche Grüße
 
