@@ -1894,7 +1894,7 @@ Uhrzeit 14:00 -16:35Uhr
 	- ⟹ Fördergelder von AOK gehen nicht verloren
 	- brauchen dafür nicht unbedingt mehrere Lösung
 	- 1400€ aus dem städtischen Haushalt
-	- keine Einwände:
+		- keine Einwände:
 		- keine Gegenstimmen
 		- eine Enthaltung
 		- Rest stimmt dafür
