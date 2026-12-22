@@ -1872,7 +1872,7 @@ Uhrzeit 14:00 -16:35Uhr
 - Was ist bikepool Hessen e.V.
 	- seit 2011 
 	- um das Radfahren an Schulen zu stärken
-	- konzeptionen und durchführung von  Fortbildungen für Lehrkräfte zur Unterstützunh der Schulen auf dem weg zur Bikeschool
+	- Konzeptionen und durchführung von  Fortbildungen für Lehrkräfte zur Unterstützunh der Schulen auf dem weg zur Bikeschool
 	- ZfS Fahrradabitur
 - Ziele:
 	- alle kinder in der Schule sollen mit dem Rad in Kontakt gekommen sein
