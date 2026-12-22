@@ -305,6 +305,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] Ulrike mertins mornewegschule
+- [ ] kranichstein 
 - [ ] ins Fach schauen 
 - [ ] in annas one drive schauen 
 - [ ] jede unentschuldigte Stunde ist eine 6
