@@ -34,9 +34,9 @@ Sehr geehrter Herr Dilcher,
 
 von Herrn Lukas Melcher, der bei Ihnen, sowie seit dem Sommer an der BAS Lehrer ist, habe ich erfahren, dass Sie ein neues klassenübergreifendes Lernkonzept eingeführt haben.
 
-In dieses würde ich sehr gut hinein passen, da dies mit meinem pragmatischen, mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler arbeitenden Lehrstil sehr gut im Einklang steht 
+In dieses würde ich sehr gut hinein passen, da dies mit meinem pragmatischen, mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler arbeitenden Lehrstil sehr gut im Einklang steht. Eigene Fehler zu erkennen und eine gesunde Fehlerkultur zu erlernen ist essentiell im eigenständigen lernen und beim Unterstützen gleichaltriger und jüngerer Mitschüler
 
-Ich habe einen Bachelor in Physik und hatte bis zuletzt an der TU Darmstadt Physik im Master studiert.
+Ich habe einen Bachelor in Physik und hatte bis zuletzt an der TU Darmstadt Physik im Master studiert. Hier habe ich viel Erfahrung mit vielen heranwachsenden Studenten verschiedenster Herkünfte und Fachbereiche sammeln können und diese durch allerlei mathemattische und physikalische Problemstellungen und Expe be
 
 Ich habe das letzte Dreiviertel Jahr an der BAS mit einem TV-H-Vertrag gearbeitet. Im Letzten halben Jahr habe ich Mathematik in einer 5. und zwei 8. Klassen, sowie Physik in drei 8. Klassen und zwei 10. Klassen unterrichtet.
 
