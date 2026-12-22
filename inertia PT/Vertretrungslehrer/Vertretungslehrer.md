@@ -2004,7 +2004,7 @@ Uhrzeit 14:00 -16:35Uhr
 		- ansonsten nur mit Kind
 - Mitarbeit an den Entwicklungsgesprächen
 	- Burak
-- Keine Termine für entwicklungsgespräche in der Prufungswoche
+- Keine Termine für Entwicklungsgespräche in der Prüfungswoche
 	- 30.11-4.12
 
 ### Verschiedenes
