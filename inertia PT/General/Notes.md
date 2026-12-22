@@ -43,7 +43,7 @@ Darüber hinaus war ich Mentor von vier 10.-Klässler bei deren Abschlussprojekt
 
 Ich würde mich als engagierter und einfühlsamer Lehrer freuen, bei Ihnen Verantwortung übernehmen zu dürfen. Dabei stütze ich mich auf langjährige Unterrichtserfahrung an der Universität sowie an mehreren Schulen.
 
-Die Schulleitung der BAS hat viele neue Lehrer zum Halbjahr eingestellt, sodass für mich leider keine Stunden übrig blieben. Zu Beginn des Schuljahres viele Stunden unterbesetzt waren und deshalb zwischenzeitlich mehrere Stundenplanwechsel durchgeführt werden mussten,.
+Die Schulleitung der BAS hat viele neue Lehrer zum Halbjahr eingestellt, sodass für mich leider keine Stunden übrig blieben. Zu Beginn des Schuljahres waren an der BAS viele Stunden unterbesetzt, weshalb zwischenzeitlich mehrere Stundenplanwechsel durchgeführt werden mussten.
 
 Freundliche Grüße
 
