@@ -305,7 +305,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
+- [ ] Laptop Tastatur wischen
 - [x] ins Fach schauen 
 - [x] rational zahl / bruch auf englisch
 - [ ] in annas one drive schauen 
