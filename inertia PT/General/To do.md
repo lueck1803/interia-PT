@@ -307,7 +307,7 @@
 
 
 - [x] ins Fach schauen 
-- [ ] rational zahl / 
+- [x] rational zahl / bruch auf englisch
 - [ ] in annas one drive schauen 
 - [ ] jede unentschuldigte Stunde ist eine 6
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
