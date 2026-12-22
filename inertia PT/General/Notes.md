@@ -25,7 +25,7 @@
 -kein "falls" (man muss eklig selbstbewusst klingen, war mir auch immer unangenehm, aber muss so 😅) besser: Ich würde mich freuen, als engagierter und einfühlsamer Lehrer bei ihnen Verantwortung zu übernehmen
 -Perspektiven und damit einhergehende Fehlvorstellung klingt ein bisschen arrogant, finde ich 😆 Würde die Fehlvorstellungen streichen. Eventl ersetzen durch irgendwas mit, dass du Schüler herausforderst, zu hinterfragen und neue Sichtweisen bla bla
 ### Stadtteil Schule
-Sehr geehrter Herr Dilcher,
+Sehr geehrtes Team der Stadtteilschule, sehr geehrter Herr Frank,
 
 Ich habe einen pragmatischen und lösungsorientierten Lehrstil, bei dem ich mit den verschiedenen Perspektiven und Fehlvorstellungen der Schülern arbeite und sie ermuntere ihre Gedanken zu teilen ohne zu verurteilen. Eigene Fehler zu erkennen und eine gesunde Fehlerkultur zu erlernen ist essentiell im eigenständigen Lernen und beim Unterstützen gleichaltriger und jüngerer Mitschüler
 
