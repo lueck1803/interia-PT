@@ -307,6 +307,7 @@
 
 - [x] wie lange habe ich morgen Unterricht?
 - [ ] in annas one drive schauen 
+- [ ] jede unentschuldigte Stunde ist eine 6
 - [x] Erbsenrest wegwerfen 
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
 - [ ] Konto checken 
