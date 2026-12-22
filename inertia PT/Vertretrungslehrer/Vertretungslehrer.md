@@ -1900,19 +1900,19 @@ Uhrzeit 14:00 -16:35Uhr
 		- Rest stimmt dafür
 
 #### Moos (Umweltschule)
-- Wie können wir umwelt /natur an der Schule voran treiben?
+- Wie können wir die Themen Umwelt und Natur an der Schule vorantreiben?
 - BNE - Bildung für nachhaltige Entwicklung
 - Zertifikat (Hessische Umweltschule)
-	- zwei umweltprojekte
-	- planen
-	- protokolieren
-	- langfristig verankern
-- wo können wir das mit einbauen
-	- bienenhaltung
+	- zwei Umweltprojekte
+	- Planen
+	- Protokolieren
+	- langfristig Verankern
+- Wo können wir das mit einbauen?
+	- Bienenhaltung
 	- Schulgarten
 	- Ressourcenschutz: 
 		- Fahrradwerkstatt
-		- repair cafe
+		- Repair Café
 	- Umbau der Schule
 		- Flächenentsieglung
 	- AL
