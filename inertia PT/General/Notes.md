@@ -32,7 +32,7 @@
 
 Sehr geehrter Herr Dilcher,
 
-von Herrn Lukas Melcher, der bei Ihnen, sowie seit dem Sommer an der BAS Lehrer ist, habe ich erfahren, dass Sie ein neues klassenübergreifendes Lernkonzept eingeführt haben.
+von meinem Kollegen Herrn Lukas Melcher, der bei Ihnen, sowie seit dem Sommer an der BAS Lehrer ist, habe ich erfahren, dass Sie ein neues klassenübergreifendes Lernkonzept eingeführt haben.
 
 In dieses würde ich sehr gut hinein passen, da dies mit meinem pragmatischen, mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler arbeitenden Lehrstil sehr gut im Einklang steht. Eigene Fehler zu erkennen und eine gesunde Fehlerkultur zu erlernen ist essentiell im eigenständigen lernen und beim Unterstützen gleichaltriger und jüngerer Mitschüler
 
@@ -43,7 +43,7 @@ Darüber hinaus war ich Mentor von vier 10.-Klässler bei deren Abschlussprojekt
 
 Ich würde mich als engagierter und einfühlsamer Lehrer freuen, bei Ihnen Verantwortung übernehmen zu dürfen. Dabei stütze ich mich auf langjährige Unterrichtserfahrung an der Universität sowie an mehreren Schulen.
 
-Da an der BAS zu Beginn des Schuljahres viele Stunden unterbesetzt waren und zwischenzeitlich mehrere Stundenplanwechsel durchgeführt wurden, hat die Schulleitung viele neue Lehrer zum Halbjahr eingestellt, sodass für mich leider keine Stunden übrig blieben.
+Die Schulleitung der BAS hat viele neue Lehrer zum Halbjahr eingestellt, sodass für mich leider keine Stunden übrig blieben. Zu Beginn des Schuljahres viele Stunden unterbesetzt waren und deshalb zwischenzeitlich mehrere Stundenplanwechsel durchgeführt werden mussten,.
 
 Freundliche Grüße
 
