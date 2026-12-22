@@ -27,11 +27,35 @@
 
 ### Erich Kästner Schule
 
-#### Nadines Hilfe und Rechschreibkorrektur
+
+#### wieder zurück korrigiert
 
 Sehr geehrter Herr Dilcher,
 
-von Herrn Lukas Melcher, der seit dem Sommer Lehrer an der BAS ist, habe ich erfahren, dass Sie ein neues klassenübergreifendes Lernkonzept eingeführt haben. Ich glaube, dass ich sehr gut hineinpassen würde, da es mit meinem pragmatischen Lehrstil, der die Perspektiven und einhergehenden Fehlvorstellungen der Schüler aufgreift und der sich als Tutor an der Universität bereits bewährt hat, sehr gut im Einklang steht.
+Von Herrn Lukas Melcher, der bei Ihnen und seit dem Sommer Lehrer an der BAS ist, habe ich erfahren, dass Sie ein neues klassenübergreifendes Lernkonzept eingeführt haben.
+
+In dieses würde ich sehr gut hinein passen, da dies mit meinem pragmatischen, mit den Perspektiven und den einhergehenden Fehlvorstellungen der Schüler arbeitenden und als Tutor an der Uni erprobten Lehrstil sehr gut im Einklang steht.
+
+Ich habe einen Bachelor in Physik und hatte bis zu letzt an der TU Darmstadt Physik im Master studiert.
+
+Ich habe das letzte 3/4 Jahr an der BAS mit einem TVH-Vertrag gearbeitet. Im Letzten halben Jahr habe ich Mathematik in einer 5. und zwei 8. Klassen, sowie Physik in drei 8. Klassen und zwei 10. Klassen unterrichtet.
+
+Darüber hinaus war ich Mentor von vier 10. Klässler für deren Abschlussprojekte .
+
+Ich würde mich als engagierter und einfühlsamer Lehrer freuen, bei Ihnen Verantwortung übernehmen zu dürfen. Dabei stütze ich mich auf langjährige Unterrichtserfahrung an der Universität sowie an mehreren Schulen.
+
+Da an der BAS zu Beginn des Schuljahres viele Stunden unterbesetzt waren und zwischenzeitlich mehrere Stundenplanwechsel durchgeführt wurden, wurden von der Schulleitung viele neue Lehrer zum Halbjahr eingestellt und es blieben leider für mich keine Stunden übrig.
+
+Dies wusste die Schulleitung leider auch erst seit letzter Woche und ich habe es gestern erfahren.
+
+Freundliche Grüße
+
+Lukas Walter
+#### Nadines Hilfe und Rechtschreibkorrektur
+
+Sehr geehrter Herr Dilcher,
+
+von Herrn Lukas Melcher, der seit dem Sommer Lehrer an der BAS ist, habe ich erfahren, dass Sie ein neues klassenübergreifendes Lernkonzept eingeführt haben. Ich glaube, dass ich sehr gut hineinpassen würde, da es mit meinem pragmatischen Lehrstil, der die Perspektiven und die damit einhergehenden Fehlvorstellungen der Schüler aufgreift und der sich als Tutor an der Universität bereits bewährt hat, sehr gut im Einklang steht.
 
 Ich habe einen Bachelor in Physik und habe bis vor Kurzem an der TU Darmstadt Physik im Master studiert.
 
