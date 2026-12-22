@@ -20,6 +20,10 @@
 > [!Attention]
 > Falls Sie also Bedarf nach einem engagierten und einfühlsamen Lehrer haben, würde ich mich freuen, bei Ihnen Verantwortung übernehmen zu dürfen. In meiner Arbeit gehe ich gezielt auf die Perspektiven und einhergehenden Fehlvorstellungen der Schüler ein und entwickle gemeinsam mit ihnen Gedanken und Konzepte weiter. Dabei stütze ich mich auf langjährige Unterrichtserfahrung an der Universität sowie an mehreren Schulen.
 
+> [!NOTE] Korrektur von Nadine
+> Also zwei Punket: 
+-kein "falls" (man muss eklig selbstbewusst klingen, war mir auch immer unangenehm, aber muss so 😅) besser: Ich würde mich freuen, als engagierter und einfühlsamer Lehrer bei ihnen Verantwortung zu übernehmen
+-Perspektiven und damit einhergehende Fehlvorstellung klingt ein bisschen arrogant, finde ich 😆 Würde die Fehlvorstellungen streichen. Eventl ersetzen durch irgendwas mit, dass du Schüler herausforderst, zu hinterfragen und neue Sichtweisen bla bla
 
 ### Erich Kästner Schule
 Sehr geeherter Herr Dilcher,
@@ -44,7 +48,7 @@ Dies wusste die Schulleitung leider auch erst seit letzter Woche und ich habe es
 
   
 
-Falls Sie also Bedarf nach einem engagierten und einfühlsamen Lehrer mit viel Erfahrung im Unterrrichten an der Universität und an mehreren Schulen haben, der sich gerne über die normale Arbeit hinaus einbringt, würde ich mich Freuen bei Ihnen Verantwortung übernehmen zu dürfen.  
+Falls Sie also Bedarf nach einem engagierten und einfühlsamen Lehrer mit viel Erfahrung im Unterrichten an der Universität und an mehreren Schulen haben, der sich gerne über die normale Arbeit hinaus einbringt, würde ich mich Freuen bei Ihnen Verantwortung übernehmen zu dürfen.  
   
 Von Herrn Lukas Melcher, der bei Ihnen und seitdem Sommer Lehrer an der BAS ist, habe ich erfahren, dass Sie ein neues klassenübergreifendes Lernkonzept eingeführt haben.  
 Ich denke, da würde ich sehr gut hinein passen, da dies mit meinem pragmatischen, mit den Fehlvorstellungen der Schüler arbeitenden und als Tutor an der Uni erprobten Lehrstil sehr gut im Einklang steht.
