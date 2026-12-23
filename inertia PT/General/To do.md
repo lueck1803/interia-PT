@@ -315,11 +315,6 @@
 	- [ ] nö ist eigentlich ganz geil so^^
 - [ ] apfel schneiden und essen
 
-- [x] duschen
-- [x] Friseur f
-- [x] Email an Erich Kästner Schule abschicken
-- [x] ins Fach schauen 
-- [x] rational zahl / bruch auf englisch
 - [ ] in annas one drive schauen 
 - [ ] jede unentschuldigte Stunde ist eine 6
 - [ ] wie schiebe ich Links in Obsidian von Datei zu Datei 
