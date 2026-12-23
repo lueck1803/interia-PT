@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] im Aldi Einkaufen
+- [ ] Unbedingt die Gitarre zurück schicken...
 - [x] Spülmaschine  anstellen 
 - [ ] Spülmaschine ausräumen 
 - [x] Essen 
