@@ -308,9 +308,9 @@
 - [ ] im Aldi Einkaufen
 - [ ] Essen 
 - [ ] essen kochen 
-- [ ] Dampfdruck Kochtopf 
-- [ ] Kaffeesatz 
-- [ ] Krafttraining 
+- [ ] Dampfdruck Kochtopf
+- [ ] ==🟢Kaffeesatz== 
+- [ ] ==🟣Krafttraining== 
 - [x] neuen Obsidian stil am handy zurück ändern?
 	- [x] nö ist eigentlich ganz geil so^^
 - [ ] apfel schneiden und essen
@@ -3239,3 +3239,5 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [ ] Messer 
 - [ ] Pflaster 
 - [ ] kleines Handtuch 
+
+[^1]: 
