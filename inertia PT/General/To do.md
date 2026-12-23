@@ -306,16 +306,17 @@
 	- [ ] zusammen legen
 
 - [ ] im Aldi Einkaufen
-- [ ] Spülmaschine 
-- [ ] Essen 
-- [ ] essen kochen 
-- [ ] <font color="#ff6e6e">Messer abziehen</font> 
+- [x] Spülmaschine  anstellen 
+- [ ] Spülmaschine ausräumen 
+- [x] Essen 
+- [x] essen kochen 
+- [x] <font color="#ff6e6e">Messer abziehen</font> 
 - [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
 - [ ] ==🟠Kaffeesatz== 
 - [ ] ==🟢Krafttraining== 
 - [x] neuen Obsidian stil am handy zurück ändern?
 	- [x] nö ist eigentlich ganz geil so^^
-- [ ] apfel schneiden und essen
+- [x] apfel schneiden und essen
 
 - [ ] in annas one drive schauen 
 - [ ] jede unentschuldigte Stunde ist eine 6
