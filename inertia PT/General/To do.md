@@ -314,6 +314,7 @@
 	- [ ] gitarre vorher putzen
 	- [ ] den rest behalte ich denke ich..
 	- [ ] den anderen gurt mal anschauen und das gitarren kabel ausprobieren
+	- [ ] schonmal auf session nach der 6 oder 7 saiter ibanez schauen 
 - [x] Spülmaschine  anstellen 
 - [ ] Spülmaschine ausräumen 
 - [x] Essen 
