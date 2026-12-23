@@ -305,8 +305,9 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [x] Laptop Tastatur wischen
 - [ ] im Aldi Einkaufen
+- [ ] Essen 
+- [ ] essen kochen 
 - [x] zähne putzen
 - [x] rasieren
 - [x] duschen
