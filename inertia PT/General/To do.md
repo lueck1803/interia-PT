@@ -308,7 +308,9 @@
 - [ ] Laptop Tastatur wischen
 - [ ] im Aldi Einkaufen
 - [ ] zähne putzen
+- [ ] rasieren
 - [ ] duschen
+- [ ] Friseur 
 - [x] Email an Erich Kästner Schule abschicken
 - [x] ins Fach schauen 
 - [x] rational zahl / bruch auf englisch
@@ -407,7 +409,6 @@
 - [ ] alte schwarze Kugelschreiber weg schmeißen, ich bin es wert gutes Material zu benutzen ich muss mich nicht quälen 
 - [ ] badfußmatte wechseln 
 - [ ] Spülmaschine ausräumen + Regeneriersalz kontrollieren 
-- [ ] Friseur 
 
 - [ ] wo ist mein 5er Mathebuch?
 	- [ ] 5er Mathebuch Namen rein und vorne beschriften 
