@@ -308,9 +308,9 @@
 - [ ] im Aldi Einkaufen
 - [ ] Essen 
 - [ ] essen kochen 
-- [ ] Dampfdruck Kochtopf
-- [ ] ==🟢Kaffeesatz== 
-- [ ] ==🟣Krafttraining== 
+- [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
+- [ ] ==🟠Kaffeesatz== 
+- [ ] ==🟢Krafttraining== 
 - [x] neuen Obsidian stil am handy zurück ändern?
 	- [x] nö ist eigentlich ganz geil so^^
 - [ ] apfel schneiden und essen
