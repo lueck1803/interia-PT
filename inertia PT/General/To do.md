@@ -306,7 +306,10 @@
 	- [ ] zusammen legen
 
 - [ ] im Aldi Einkaufen
-- [ ] Unbedingt die Gitarre zurück schicken...
+- [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font>
+	- [ ] die Saiten auch zurück.
+	- [ ] den rest behalte ich denke ich..
+	- [ ] den anderen gurt mal anschauen und das gitarren kabel ausprobieren
 - [x] Spülmaschine  anstellen 
 - [ ] Spülmaschine ausräumen 
 - [x] Essen 
