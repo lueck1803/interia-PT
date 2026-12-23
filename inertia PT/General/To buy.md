@@ -23,7 +23,7 @@
 - [ ] Elmex Gel
 - [ ] Nudeln 
 - [ ] tofu
-- [ ] haferm
+- [ ] Hafermilch 
 - [x] Äpfel 
 - [x] Toast 
 - [x] Pizza
