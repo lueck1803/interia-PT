@@ -314,10 +314,7 @@
 - [x] neuen Obsidian stil am handy zurück ändern?
 	- [ ] nö ist eigentlich ganz geil so^^
 - [ ] apfel schneiden und essen
-- [ ] neuen Obsidian stil am handy zurück ändern?
 
-- [x] zähne putzen
-- [x] rasieren
 - [x] duschen
 - [x] Friseur f
 - [x] Email an Erich Kästner Schule abschicken
