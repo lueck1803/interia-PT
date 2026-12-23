@@ -305,12 +305,12 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Laptop Tastatur wischen
+- [x] Laptop Tastatur wischen
 - [ ] im Aldi Einkaufen
-- [ ] zähne putzen
-- [ ] rasieren
-- [ ] duschen
-- [ ] Friseur 
+- [x] zähne putzen
+- [x] rasieren
+- [x] duschen
+- [x] Friseur f
 - [x] Email an Erich Kästner Schule abschicken
 - [x] ins Fach schauen 
 - [x] rational zahl / bruch auf englisch
