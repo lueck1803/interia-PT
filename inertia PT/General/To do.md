@@ -307,6 +307,7 @@
 
 - [ ] im Aldi Einkaufen
 - [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font>
+	- [ ] nochmal testen die untere
 	- [ ] die Saiten auch zurück.
 	- [ ] mir vorher nochmal das eine video zum sound der 8 saiter anschauen/hören...
 	- [ ] gitarrenkabel und werkzeug was dabei war nicht vergessen
