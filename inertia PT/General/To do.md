@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] im Aldi Einkaufen
+- [ ] Spülmaschine 
 - [ ] Essen 
 - [ ] essen kochen 
 - [ ] <font color="#ff6e6e">Messer abziehen</font> 
