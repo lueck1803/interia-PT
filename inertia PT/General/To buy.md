@@ -22,6 +22,8 @@
 - Einkaufswagen 
 - [ ] Elmex Gel
 - [ ] Nudeln 
+- [ ] tofu
+- [ ] haferm
 - [x] Äpfel 
 - [x] Toast 
 - [x] Pizza
