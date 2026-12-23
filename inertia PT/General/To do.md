@@ -310,6 +310,8 @@
 - [ ] essen kochen 
 - [ ] Dampfdruck Kochtopf 
 - [ ] Kaffeesatz 
+- [ ] Krafttraining 
+- [ ] neuen Obsidian stil am handy zurück ändern?
 
 
 - [x] zähne putzen
