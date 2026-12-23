@@ -308,6 +308,7 @@
 - [ ] im Aldi Einkaufen
 - [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font>
 	- [ ] nochmal testen in dem ich die unteren 6 Saiten auf D und dann auf C tune
+	- [ ] Tonabnehmer etwas höher drehen 
 	- [ ] die Saiten auch zurück.
 	- [ ] mir vorher nochmal das eine video zum sound der 8 saiter anschauen/hören...
 	- [ ] gitarrenkabel und werkzeug was dabei war nicht vergessen
