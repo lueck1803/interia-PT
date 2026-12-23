@@ -310,6 +310,8 @@
 - [ ] essen kochen 
 - [ ] Dampfdruck Kochtopf 
 - [ ] Kaffeesatz 
+
+
 - [x] zähne putzen
 - [x] rasieren
 - [x] duschen
