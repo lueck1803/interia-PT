@@ -312,6 +312,7 @@
 - [ ] Kaffeesatz 
 - [ ] Krafttraining 
 - [ ] neuen Obsidian stil am handy zurück ändern?
+- [ ] apfel schneiden und essen
 
 
 - [x] zähne putzen
