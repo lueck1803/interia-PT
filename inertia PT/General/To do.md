@@ -308,6 +308,9 @@
 - [ ] im Aldi Einkaufen
 - [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font>
 	- [ ] die Saiten auch zurück.
+	- [ ] mir vorher nochmal das eine video zum sound anschauen/hören...
+	- [ ] gitarrenkabel und werkzeug was dabei war nicht vergessen
+	- [ ] gitarre vorher putzen
 	- [ ] den rest behalte ich denke ich..
 	- [ ] den anderen gurt mal anschauen und das gitarren kabel ausprobieren
 - [x] Spülmaschine  anstellen 
