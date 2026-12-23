@@ -311,6 +311,8 @@
 - [ ] Dampfdruck Kochtopf 
 - [ ] Kaffeesatz 
 - [ ] Krafttraining 
+- [x] neuen Obsidian stil am handy zurück ändern?
+	- [ ] nö ist eigentlich ganz geil so^^
 - [ ] apfel schneiden und essen
 - [ ] neuen Obsidian stil am handy zurück ändern?
 
