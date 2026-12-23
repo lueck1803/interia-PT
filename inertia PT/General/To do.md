@@ -308,6 +308,7 @@
 - [ ] im Aldi Einkaufen
 - [ ] Essen 
 - [ ] essen kochen 
+- [ ] <font color="#ff6e6e">Messer abziehen</font> 
 - [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
 - [ ] ==🟠Kaffeesatz== 
 - [ ] ==🟢Krafttraining== 
