@@ -306,6 +306,10 @@
 	- [ ] zusammen legen
 
 - [ ] Laptop Tastatur wischen
+- [ ] im Aldi Einkaufen
+- [ ] zähne putzen
+- [ ] duschen
+- [x] Email an Erich Kästner Schule abschicken
 - [x] ins Fach schauen 
 - [x] rational zahl / bruch auf englisch
 - [ ] in annas one drive schauen 
