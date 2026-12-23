@@ -313,7 +313,7 @@
 - [ ] Krafttraining 
 - [x] neuen Obsidian stil am handy zurück ändern?
 	- [x] nö ist eigentlich ganz geil so^^
-- apfel schneiden und essen
+- [ ] apfel schneiden und essen
 
 - [ ] in annas one drive schauen 
 - [ ] jede unentschuldigte Stunde ist eine 6
