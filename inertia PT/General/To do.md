@@ -308,6 +308,8 @@
 - [ ] im Aldi Einkaufen
 - [ ] Essen 
 - [ ] essen kochen 
+- [ ] Dampfdruck Kochtopf 
+- [ ] 
 - [x] zähne putzen
 - [x] rasieren
 - [x] duschen
