@@ -310,6 +310,7 @@
 - [x] creases raus
 	- [x] auch am Mac
 - [x] fold sync testen
+	- scheint nicht zu funktionieren?
 - [x] foldstate raus, sieht hässlich aus
 - [x] Maulwurf einscannen
 - [x] im Aldi Einkaufen
