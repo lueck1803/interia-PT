@@ -1,7 +1,7 @@
 - ich <font color="#ff0000">will meine Arbeit Publikations fähig machen</font>
 - regelmäßig den <font color="#00fa9a">Blutdruck</font> messen
 - ohr eincremen /Teebaumöl test
-# Mantra %% fold %%
+# Mantra 
 -  wer am <font color="#92d050">Schlaf spart</font>, <font color="#ff0000">zahlt</font> mit dem <font color="#ff0000">ganzen Tag.</font> 
 	- Schlafquantität 
 	- Schlafqualität
@@ -26,10 +26,10 @@
 	- eine Ausrede löst weder meine Probleme noch löst sie mein emotionales Joch in Luft auf 
 	- sie wirft lediglich ein schmutziges Tuch über meine eiternden Wunden 
 	- schwatze so lange du willst, jammere so lange du willst 
-	- an der Absolutät meiner Verantwortung ändert sich nichts, niemand wird mich retten, nur ich kann mich retten %% fold %%
+	- an der Absolutät meiner Verantwortung ändert sich nichts, niemand wird mich retten, nur ich kann mich retten 
 	- Fatalismus beschreibt sämtliche Phänomene, aber diktiert keine konkreten Handlungen, alle Gegebenheiten sind auf inhaltlicher ebene mit dem Fatalismus vereinbar und nicht vereinbar, Fatalismus ist keine gültige Ausflucht
 	- es ist irrelevant was wer was wann getan hat oder was weshalb aus wessen Initiative heraus geschehen ist
-	- ⤷das einzige was zählt ist: wer tut heute jenes oder solches %% fold %%
+	- ⤷das einzige was zählt ist: wer tut heute jenes oder solches 
 - alles was sofort erledigt werden kann erledige sofort 
 	- für alles andere durch denke einen Plan den du ausführen kannst wenn sich die Gelegenheit ergibt 
 	- sobald sich die Gelegenheit ergibt ziehe den Plan emotionslos durch
@@ -146,14 +146,14 @@
 	- <font color="#92cddc">Perfektionismus</font> hat auf einmal <font color="#ff69b4">keinen Angriffspunkt</font> mehr
 	- wenn die Sache nur eine Minute dauert, dann kann man <font color="#76923c">keine Ausrede</font> dass man <font color="#76923c">keine Zeit</font> hat
 	- aus einer Minute werden häufig mehrere Minuten und wenn nicht dann ist auch schon diese eine Minute ein Gewinn 
-- Suche dir die Gewohnheit aus die du aufbauen möchtest  %% fold %%
-- finde eine <font color="#00b050">kleinste Version</font> davon, so klein dass du schon <font color="#ffff00">fast lachen</font> musst. %% fold %%
+- Suche dir die Gewohnheit aus die du aufbauen möchtest  
+- finde eine <font color="#00b050">kleinste Version</font> davon, so klein dass du schon <font color="#ffff00">fast lachen</font> musst. 
 - genau das ist deine Startlinie und von dieser Startlinie aus wirst du dich Tag für Tag um winzige Schritte verbessern 
-### 2 - Gemba %% fold %%
+### 2 - Gemba 
 - <font color="#7cfc00">gehe an den Ort des Geschehens</font>
 - wörtlich: der echte Ort
 - wenn in der Produktion ein Problem auftaucht, dann sitzt du nicht im Büro und spekulierst, sondern gehst an den Ort wo es passiert und beobachtest.
-- Manager die ein Problem lösen wollten sind nicht in Meetings gegangen, sondern raus in die Produktion an das Fließband, wo der Fehler tatsächlich entstand %% fold %%
+- Manager die ein Problem lösen wollten sind nicht in Meetings gegangen, sondern raus in die Produktion an das Fließband, wo der Fehler tatsächlich entstand 
 	- ⤷ können wir uns für unsere eigenen Gewohnheiten zu Nutze machen 
 	- ⤷ bevor wir irgendetwas verändern, <font color="#ffc000">beobachten wir erstmal</font>
 - Greifst du zur Zigarette?
@@ -188,7 +188,7 @@
 		- <font color="#0070c0">Du bleibst eher dran</font>, wenn jemand anders weiß, was du dir vorgenommen hast
 		- Es ist nicht nur ein Gedanke in deinem Kopf, sondern du erzählst nächste Woche, wie es gelaufen ist.
 		- ⤷ motivierter dran zu bleiben
-### 3 - Hansei %% fold %%
+### 3 - Hansei 
 - <font color="#7cfc00">reflektiere ohne Selbstvorwurf</font>
 - ehrliche Selbstreflexion 
 - man schaut nach den Fehlern ganz nüchtern zurück und fragt:
@@ -210,13 +210,13 @@
 
 - <font color="#ffc000">Rückfall</font> kein Beweis fürs Scheitern, sondern eine <font color="#48d1cc">Information</font>
 
-### 4- Fünf-Warum-Methode %% fold %%
-- <font color="#7cfc00">Frag fünfmal nach dem Warum</font> %% fold %%
+### 4- Fünf-Warum-Methode 
+- <font color="#7cfc00">Frag fünfmal nach dem Warum</font> 
 - Wenn bei Toyota ein Fehler auftauchte, dann fragten sie nicht einmal Warum, sondern fünfmal hintereinander. ⟹ immer tiefer, um <font color="#c71585">an die Wurzel</font> zu kommen
 - <u>Gedanke dahinter:</u> die erste Antwort ist selten die ganze Geschichte dahinter
 - <u>Handy scrollen:</u>
 	- Warum scrolle ich abends stundenlang auf meinem Handy?
-		- <font color="#b7dde8">1. Antwort: </font>weil ich müde bin 😴 %% fold %%
+		- <font color="#b7dde8">1. Antwort: </font>weil ich müde bin 😴 
 	- Warum bin ich müde?
 		- <font color="#92cddc">2. Antwort: </font>weil ich schlecht geschlafen habe?
 	- Warum habe ich schlecht geschlafen?
@@ -233,7 +233,7 @@
 	- kannst dir noch so viele App-Sperren einrichten, wenn der eigentliche Antrieb ein unverarbeitetes Problem ist
 	- ⤷ Gehirn sucht sich andere Gewohnheit zum Flüchten
 
-### 5 - Poka-Yoke %% fold %%
+### 5 - Poka-Yoke 
 - <font color="#7cfc00">Mach Fehler unmöglich</font> - hört sich perfektionistisch an? 🤔
 - Konzept aus der japanischen Fertigung und beschreibt <font color="#00b050">Mechanismen die Fehler von vorneherein verhindern</font>
 	- <font color="#92d050">SIM Karte</font>, die nur in eine Richtung ins Handy passt
@@ -260,7 +260,7 @@
 - ⟹❌ Keine Schwäche 
 	- <font color="#00b0f0">⤷ intelligenteste Form der Stärke</font>
 
-### 6 - Wabi - Sabi  %% fold %%
+### 6 - Wabi - Sabi  
 - <font color="#7cfc00">Das Unvollkommene hat seinen Wert</font>
 - Tiefverankerte Ästhetische Haltung
 - ⤷ <font color="#00b0f0">Die Schönheit erkennen im </font>
@@ -284,7 +284,7 @@
 	- <font color="#ff69b4">schlägt</font> ⚡
 	- <font color="#92d050">perfektes</font> <font color="#ff0000">Nichtstun</font> 😴
 
-### Fazit  %% fold %%
+### Fazit  
 - Verhaltensänderung scheitert selten im Kern an zu wenig Willenskraft im Moment 
 - Sie scheitert daran, dass wir uns überhaupt in die Lage bringen, dauernd gegen uns Selbst kämpfen zu müssen.
 - Leute mit der besten Selbstkontrolle nutzen sie, in dem sie Versuchungen von Vorneherein aus dem Weg räumen
@@ -503,19 +503,19 @@
 - [ ] video mit waage und archimedischem Prinzip 
 - [ ] Aufschrieb zum Unterricht 10er Physik
 - [ ] Trae und Anouar Hausmeisterdienst
-- [ ] Bettwäsche ausmessen  %% fold %%
+- [ ] Bettwäsche ausmessen  
 - [ ] Bettwäsche wechseln
-- [ ] hab nen Download Link für guitar rig 7 %% fold %%
-- [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen  %% fold %%
-	- [x] ist er bei schul.cloud? %% fold %%
-		- ⟹<font color="#ff0000">Nein</font> %% fold %%
-	- [x] schloss zum Fahrradkontainer ölen %% fold %%
+- [ ] hab nen Download Link für guitar rig 7 
+- [ ] Hausmeister Dienst Brief an Eltern und mit Daniel sprechen  
+	- [x] ist er bei schul.cloud? 
+		- ⟹<font color="#ff0000">Nein</font> 
+	- [x] schloss zum Fahrradkontainer ölen 
 - [ ] Mathebuch Seite 43
-	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
-	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus %% fold %%
+	- [ ] 2 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus 
+	- [ ] 3 sucht euch je 2 Aufgaben von <font color="#ff0000">rot</font> und <font color="#00b0f0">blau</font> aus 
 	- [ ] 4 
 - [ ] S. 44
-	- [ ] <font color="#00b0f0">5 c) blau</font> <font color="#ff0000">5c) rot</font> %% fold %%
+	- [ ] <font color="#00b0f0">5 c) blau</font> <font color="#ff0000">5c) rot</font> 
 	- [ ] <font color="#00b0f0">6 d) blau</font> <font color="#ff0000">6 d) rot</font>
 - [ ] S 45
 	- [ ] 1
@@ -534,7 +534,7 @@
 - [ ] Mathewettbewerb korrigieren
 	- [ ] Notendatei für Mathewettbewerb anlegen
 		- [x] 8a
-		- [x] 8b %% fold %%
+		- [x] 8b 
 	- 8a
 		- mia <font color="#ff0000">2</font>
 		- Melanie <font color="#ff0000">2+</font>
@@ -565,9 +565,9 @@
 	- [ ] Mathewettbewerb raus 
 - [ ] Rucksack aussaugen
 - [ ] Platz neben Drucker aufräumen
-- [ ] Mail von Jamil: %% fold %%
-    Liebe Kolleginnen und Kollegen, %% fold %%
-	in der 2. Pause am 02.12. wurde das Rolltor des Kiosks beschädigt. Die Befestigung auf einer Seite wurde fast vollständig aus der Wand gerissen. %% fold %%
+- [ ] Mail von Jamil: 
+    Liebe Kolleginnen und Kollegen, 
+	in der 2. Pause am 02.12. wurde das Rolltor des Kiosks beschädigt. Die Befestigung auf einer Seite wurde fast vollständig aus der Wand gerissen. 
 	
 	Aus diesem Grund bleibt das Schülercafé in den Pausen bis zur Reparatur, mindestens aber bis zu den Weihnachtsferien, geschlossen. Die Maßnahme dient vorrangig der Sicherheit und dem Schutz unserer Schülerinnen und Schüler sowie dem Schutz des Kiosks.
 	
@@ -580,9 +580,9 @@
 
 - [ ] Notizen für Gespräche mit Mentees machen 
 - [ ] Schmelzsicherungen
- %% fold %%
-- [ ] mit mentees über präsi sprechen  %% fold %%
-	- [ ] samiha  %% fold %%
+ 
+- [ ] mit mentees über präsi sprechen  
+	- [ ] samiha  
 	- [ ] lina
 	- [ ] maya 
 	- [ ] Elias 
@@ -590,36 +590,36 @@
 - [ ] wann bekomme ich nächstes landes Ticket?
 - [ ] Meditation, Ordnung und Reduktion 
 
-- [ ] M8b heute ergänzen %% fold %%
-- [x] M8b aktuell  %% fold %%
-	- [ ] noch Fotos hinzufügen  %% fold %%
-- [x] P8b aktuell  %% fold %%
-	- [ ] noch Fotos hinzufügen  %% fold %%
-- [ ] M8a aktuell  %% fold %%
-	- [ ] noch Fotos hinzufügen  %% fold %%
-- [ ] P8a aktuell  %% fold %%
-	- [ ] noch Fotos hinzufügen  %% fold %%
-- [ ] P8c aktuell  %% fold %%
-	- [ ] noch Fotos hinzufügen  %% fold %%
-- [ ] P10a aktuell %% fold %%
+- [ ] M8b heute ergänzen 
+- [x] M8b aktuell  
+	- [ ] noch Fotos hinzufügen  
+- [x] P8b aktuell  
+	- [ ] noch Fotos hinzufügen  
+- [ ] M8a aktuell  
+	- [ ] noch Fotos hinzufügen  
+- [ ] P8a aktuell  
+	- [ ] noch Fotos hinzufügen  
+- [ ] P8c aktuell  
+	- [ ] noch Fotos hinzufügen  
+- [ ] P10a aktuell 
 	- [ ] noch Fotos hinzufügen 
 - [ ] P10b aktuell
 	- [ ] noch Fotos hinzufügen 
 - [ ] M5a aktuell 
 	- [ ] noch Fotos hinzufügen 
 - [ ] anna wegen dem Link fragen
-- [x] Toilette putzen  %% fold %%
+- [x] Toilette putzen  
 - [ ] AOK anrufen, wegen Pflichtversicherung herausgefallen
 - [ ] bei Frau Brückmann wegen Versicherung nachhaken 
 - [x] Konto checken
 	- [ ] Geld von dataprotect?
 		- [ ] Kontoauszüge checken
-	- [x] Kontoauszüge herunterladen %% fold %%
-- [ ] jamils Email lesen Noteneingabe 1. Halbjahr %% fold %%
-    Liebes Kollegium, %% fold %%
-	die Eingabe der Noten, Fehlzeiten, Bemerkungen etc. für das 1. Halbjahr startet am 09.12.2026. Neu ist, dass ihr die Noten wahlweise im ENC oder direkt in der LUSD über die Schul-ID eintragen könnt. %% fold %%
+	- [x] Kontoauszüge herunterladen 
+- [ ] jamils Email lesen Noteneingabe 1. Halbjahr 
+    Liebes Kollegium, 
+	die Eingabe der Noten, Fehlzeiten, Bemerkungen etc. für das 1. Halbjahr startet am 09.12.2026. Neu ist, dass ihr die Noten wahlweise im ENC oder direkt in der LUSD über die Schul-ID eintragen könnt. 
 	
-	Fristen %% fold %%
+	Fristen 
 	
 	Jahrgänge    
 	Dateneingabe
@@ -769,7 +769,7 @@
 
 - [ ] große Spritze kaufen 
 
-- [ ] Luftballon präparieren so dass ich den Versuch machen kann %% fold %%
+- [ ] Luftballon präparieren so dass ich den Versuch machen kann 
 - [ ] Video drehen zu den beiden versuchen 
 - [ ] Selfie Stick/stativ kaufen 
 - [ ] Bestimmungen für den Spickzettel 
@@ -780,101 +780,101 @@
 	- [ ] Berechnung mit Magdeburger Halbkugeln mal selbst rechnen
 	- [ ] Abschätzung machen wie viel Unterdruck mal mit dem Mund aufbaut 
 
-- [ ] fragen ob oli eigenes hmdi kabel mitgebracht hat?  %% fold %%
+- [ ] fragen ob oli eigenes hmdi kabel mitgebracht hat?  
 - [ ] beim nächsten Mal mein usb c - HDMI Kabel mitbringen 
- %% fold %%
-- [ ] Aufgabenblatt: %% fold %%
+ 
+- [ ] Aufgabenblatt: 
 	- [ ] kraft auf Magdeburger Halbkugeln 
 		- [ ] Zeichnung 
 		- [ ] verweis auf Video 
-		- [ ] macht eine Abschätzung  %% fold %%
+		- [ ] macht eine Abschätzung  
 		- [ ] F die in dem Video gemessen wurde versuchen zu berechnen
 		- [ ] Hinweis nur die parallel zur Zugkraft wirkende kraft darf berücksichtigt werden 
 		- [ ] deshalb ist es effektiv nur die Querschnittsfläche 
-	- [ ] Formel herleiten mit spritze %% fold %%
-		- [ ] Formel soll auf spicker  %% fold %%
-	- [ ] Aufgabe mit kommunizierende Röhren stellen  %% fold %%
-	- [ ] reicht der Druck von Schlittschuhen aus um eis zu verflüssigen? %% fold %%
-		- [ ] Ausschnitt vom pt Diagramm von Wasser  %% fold %%
-	- [ ] archimedisches Prinzip herleiten auf das blatt mit %% fold %%
+	- [ ] Formel herleiten mit spritze 
+		- [ ] Formel soll auf spicker  
+	- [ ] Aufgabe mit kommunizierende Röhren stellen  
+	- [ ] reicht der Druck von Schlittschuhen aus um eis zu verflüssigen? 
+		- [ ] Ausschnitt vom pt Diagramm von Wasser  
+	- [ ] archimedisches Prinzip herleiten auf das blatt mit 
 		- [ ] Formel soll auf spicker
 	- [ ] aufgabenblatt mit
 		- [ ] https://youtube.com/shorts/HZjRoKgDnow?is=sqo3Yfb1ULT8O9VP
-- [ ] Bernoulli effect experiment basteln  %% fold %%
-	- [ ] Zeichnung machen %% fold %%
-	- https://youtu.be/5LKDAW7Xx4Y?is=z25yxQvF7xa6ewT_ %% fold %%
-	- [ ] experiment venturi effekt %% fold %%
+- [ ] Bernoulli effect experiment basteln  
+	- [ ] Zeichnung machen 
+	- https://youtu.be/5LKDAW7Xx4Y?is=z25yxQvF7xa6ewT_ 
+	- [ ] experiment venturi effekt 
 
-- Saif anschreiben wegen Tutorenrolle %% fold %%
+- Saif anschreiben wegen Tutorenrolle 
 	- [ ] Hausaufgabe: Mathewettbewerb B2025 und B2024 rechnen
-	- [ ] soll mir Seine lösungen zeigen -> sauber aufschreiben %% fold %%
+	- [ ] soll mir Seine lösungen zeigen -> sauber aufschreiben 
 	- [ ] Hilfe im Unterricht bei Mathe
 	- [ ] Hilfe um Anas, Anuar, Imad, yahya und auch Trae
-	- [ ] ⤷ mündlich von 3 auf 1 noch in diesem halbjahr %% fold %%
- %% fold %%
-- [ ] AOK  %% fold %%
- %% fold %%
-- [ ] Ceranfeld putzen  %% fold %%
-- [ ] Experimente einscannen  %% fold %%
-- [ ] Physik Experiment Beutel sortieren  %% fold %%
-	- [ ] die Aufhängung mit dem Löffel nochmal besser machen  %% fold %%
-		- [ ] besserer Knoten  %% fold %%
-- [ ] Zeug basteln  %% fold %%
+	- [ ] ⤷ mündlich von 3 auf 1 noch in diesem halbjahr 
+ 
+- [ ] AOK  
+ 
+- [ ] Ceranfeld putzen  
+- [ ] Experimente einscannen  
+- [ ] Physik Experiment Beutel sortieren  
+	- [ ] die Aufhängung mit dem Löffel nochmal besser machen  
+		- [ ] besserer Knoten  
+- [ ] Zeug basteln  
 	- [ ] schwimmer
-	- [ ] pascalsches Prinzip  %% fold %%
-	- [ ] kommunizierende röhren (gibt's was in der Sammlung?) oder ich male ein Bild  %% fold %%
-- [ ] waage ein packen %% fold %%
-- [ ] Versuch überlegen mit Archimedes  %% fold %%
-	- [ ] veritasium Video schauen  %% fold %%
-- Zielscheibe plus Zielvereinbarung Protokoll  %% fold %%
-	- In der Klasse ab 9 Uhr %% fold %%
+	- [ ] pascalsches Prinzip  
+	- [ ] kommunizierende röhren (gibt's was in der Sammlung?) oder ich male ein Bild  
+- [ ] waage ein packen 
+- [ ] Versuch überlegen mit Archimedes  
+	- [ ] veritasium Video schauen  
+- Zielscheibe plus Zielvereinbarung Protokoll  
+	- In der Klasse ab 9 Uhr 
 	- Im Besprechungsraum
 	- Und saif 8:15 - 8:30
 		- Mit Bruder
 		- Saif
 		- Probleme mit mason
 		- Brezel 
-		- 8 Kinder %% fold %%
-	- Handy-Problematik %% fold %%
-- [ ] Entwicklungsgespräche Mittwoch eintragen die mir Nicole genannt hat  %% fold %%
- %% fold %%
+		- 8 Kinder 
+	- Handy-Problematik 
+- [ ] Entwicklungsgespräche Mittwoch eintragen die mir Nicole genannt hat  
+ 
 - [x] Email von HNO lesen
 	- [ ] Mo. 30.11.2026  um 15:00 
 
 - [ ] Situation in 8c beruht auf Gegenseitigkeit, sind in der Pause befreundet. Nutzen das als Spiel um Unterrichtszeit zu schinden
 - [ ] protokoll von GK2 lesen ⟹ um es zu genehmigen
-- [ ] Entwicklungsgespräche Protokoll für Ansia fertig machen %% fold %%
-- [ ] Ilayda und Marie mitteilen: es wurde sich um sofian gekümmert %% fold %%
-- [ ] dean and berkay antworten  %% fold %%
-- [ ] fehlend eintragen P %% fold %%
-	- [ ] dean %% fold %%
-	- [ ] Salma  %% fold %%
-	- [ ] anas  %% fold %%
-	- [ ] rayan %% fold %%
-- [x] orange hose flicken  %% fold %%
-- [ ] Punkte 8b Mathe  %% fold %%
-	- [ ] nedim 4  %% fold %%
-	- [ ] emir ? %% fold %%
-	- [ ] zaynaba %% fold %%
-	- [ ] finn %% fold %%
-- [ ] Biomüll runter %% fold %%
-- [ ] Spülmaschine ausräumen  %% fold %%
-- [ ] Arbeitsblätter Mathe-Wettbewerb checken  %% fold %%
+- [ ] Entwicklungsgespräche Protokoll für Ansia fertig machen 
+- [ ] Ilayda und Marie mitteilen: es wurde sich um sofian gekümmert 
+- [ ] dean and berkay antworten  
+- [ ] fehlend eintragen P 
+	- [ ] dean 
+	- [ ] Salma  
+	- [ ] anas  
+	- [ ] rayan 
+- [x] orange hose flicken  
+- [ ] Punkte 8b Mathe  
+	- [ ] nedim 4  
+	- [ ] emir ? 
+	- [ ] zaynaba 
+	- [ ] finn 
+- [ ] Biomüll runter 
+- [ ] Spülmaschine ausräumen  
+- [ ] Arbeitsblätter Mathe-Wettbewerb checken  
 	- [ ] B 2024 genug Blätter für a und b Klasse?
 	- [ ] ich glaube für die a Klasse hatte ich Mittwoch schon welche ausgeteilt 
 	- [ ] auch sicherheitshalber A2025 nochmal kopieren 
-- [ ] Protokollführung anschauen %% fold %%
-- [ ] Mathearbeit fertig korrigieren %% fold %%
-- [ ] mein Wissenssammlung für Montag ausdrucken zur Anschauung  %% fold %%
-- [ ] fluidik für 10er einscannen, muss man in den Kapiteln zusammen suchen  %% fold %%
-- [ ] Ohrentropfen ins linke ohr %% fold %%
-- [ ] Kürbis aus der Truhe holen %% fold %%
-- [ ] Ventilator in den Keller %% fold %%
-	- [ ] kein platz, muss ich hier irgendwie unterkriegen %% fold %%
+- [ ] Protokollführung anschauen 
+- [ ] Mathearbeit fertig korrigieren 
+- [ ] mein Wissenssammlung für Montag ausdrucken zur Anschauung  
+- [ ] fluidik für 10er einscannen, muss man in den Kapiteln zusammen suchen  
+- [ ] Ohrentropfen ins linke ohr 
+- [ ] Kürbis aus der Truhe holen 
+- [ ] Ventilator in den Keller 
+	- [ ] kein platz, muss ich hier irgendwie unterkriegen 
 - [ ] Spülmaschine einräumen 
 - [ ] paprika verkochen mit kürbis aus der Truhe
 - [ ] gitarre und tastatur putzen
-- [ ] Elektroskop richten %% fold %%
+- [ ] Elektroskop richten 
 	- [ ] mit Batterie laden 
 - [ ] Mathe-Wettbewerb  anschauen 
 	- [ ] Kombinatorik anschauen 
@@ -886,13 +886,13 @@
 	- [ ] Folgen
 	- [ ] Diagramme (auch zu erstellende, z. B. Streifen- oder Kreisdiagramme oder Graph im Kosy)
 - kursmappe
-	- [ ] m 5a %% fold %%
-	- [ ] m 8a %% fold %%
+	- [ ] m 5a 
+	- [ ] m 8a 
 	- [ ] m 8b
-	- [ ] p 8a %% fold %%
+	- [ ] p 8a 
 	- [ ] p 8b
-	- [ ] p 8c %% fold %%
-	- [x] p 10b %% fold %%
+	- [ ] p 8c 
+	- [x] p 10b 
 	- [ ] p 10a
 - [ ] Spaziergang 
 - [ ] Küche 
@@ -900,15 +900,15 @@
 - [ ] dicke braune Schuhe mit pattex kleben 
 
 
-- [ ] Kartesischer Taucher bauen %% fold %%
+- [ ] Kartesischer Taucher bauen 
 	- [ ] ![[../../Pasted image 20261113141924.png]]
 
-- [ ] Korrektur  %% fold %%
-- [ ] Mathe Arbeit Vorlage  %% fold %%
+- [ ] Korrektur  
+- [ ] Mathe Arbeit Vorlage  
 	- [ ] G kurs punkte
 	- [ ] und Feld für Kurs hinschreiben 
 - [ ] Mir Elias Folien/Portfolio anschauen
-- [ ] Korrektur: %% fold %%
+- [ ] Korrektur: 
 	- [ ] Punkte in 7a geben, wenn dort direkt $5x+5$ steht. Korrigieren:
 		- [ ] 8a
 		- [ ] 8b 
@@ -917,20 +917,20 @@
 - [ ] Linas Portfolio anschauen
 - [ ] Infos von heute in Vertretungslehrer 
 - [ ] tafel von heute abtippen. 10a Hausaufgabe: kraft auf fass berechnen -> in kg
-- [ ] HNO Termin  %% fold %%
-- [ ] dafür nächste Woche Doppelstunde (Raum?) %% fold %%
-- [ ] mo 16.11 GK - ich bin Protokollant  %% fold %%
-	- [ ] letztes Protokoll anschauen  %% fold %%
-- [ ] Raum 4 kinder zum Förderkurs do 13:45 Uhr  %% fold %%
-- [ ] ma 8a Arbeit überall mündliche Note  %% fold %%
-	- [ ] Melanie+ mia g kurs Bewertung  %% fold %%
- %% fold %%
-- [ ] Physikfachkonferenz %% fold %%
-	- [ ] Anna Vorschlag: Tag ausplanen, um die Physiksammlung aufzuräumen %% fold %%
+- [ ] HNO Termin  
+- [ ] dafür nächste Woche Doppelstunde (Raum?) 
+- [ ] mo 16.11 GK - ich bin Protokollant  
+	- [ ] letztes Protokoll anschauen  
+- [ ] Raum 4 kinder zum Förderkurs do 13:45 Uhr  
+- [ ] ma 8a Arbeit überall mündliche Note  
+	- [ ] Melanie+ mia g kurs Bewertung  
+ 
+- [ ] Physikfachkonferenz 
+	- [ ] Anna Vorschlag: Tag ausplanen, um die Physiksammlung aufzuräumen 
 		- [ ] Unterrichtsfrei dafür beantragen
 	- [ ] eine Klassenarbeit kann im Jahr als ersatzleistung gemacht werden
 
-- [ ] Tag der offenen Tür 28.11. ein Samstag %% fold %%
+- [ ] Tag der offenen Tür 28.11. ein Samstag 
 	- [ ] Eltern werden durch Stationen durch geschleust
 		- [ ] ⤷ bio
 		- [ ] ⤷ chemie
@@ -938,44 +938,44 @@
 	- [ ] nicht alle Türen offen - nicht eigenständig herumlaufen
 	- [ ] ⤷ Werbung für Schüler von der Grundschule machen
 
- %% fold %%
+ 
 - [ ] Duolingo
-- [ ] blaue Zipperjacke in die Wäsche  %% fold %%
-- [x] 22 mal Mathewettbewerbsaufgaben drucken %% fold %%
-- [x] Strahlensatz fertig aufschreiben %% fold %%
-	- [x] Blatt ausdrucken %% fold %%
-- [x] zählen wie viele Physikblätter ich für die 8b habe. %% fold %%
-	- [x] ⤷ E-Lehre Arbeitsblätter für 8b drucken. %% fold %%
-		- 6 %% fold %%
-	- [x] ⤷ 17 Stück drucken %% fold %%
+- [ ] blaue Zipperjacke in die Wäsche  
+- [x] 22 mal Mathewettbewerbsaufgaben drucken 
+- [x] Strahlensatz fertig aufschreiben 
+	- [x] Blatt ausdrucken 
+- [x] zählen wie viele Physikblätter ich für die 8b habe. 
+	- [x] ⤷ E-Lehre Arbeitsblätter für 8b drucken. 
+		- 6 
+	- [x] ⤷ 17 Stück drucken 
 	- Wie viele Arbeitsblätter für die Ergänzungsaufgabe habe ich noch?
-		- 10 %% fold %%
-		- [x] 4 mal drucken %% fold %%
-- [ ] HNO Termin vom 19.11 verlegen wegen Stundenplanänderung  %% fold %%
-- [ ] Mathe nachschreiben %% fold %%
-	- [ ] Nachschreiberegelung checken %% fold %%
-	- [ ] wie viele Arbeiten habe ich noch? %% fold %%
-	- [ ] 8a - <font color="#ff0000">11.11 Nachschreiben</font> %% fold %%
-		- [ ] Salma Adnan %% fold %%
-		- [ ] Hamza Azaouagh %% fold %%
-		- [ ] Marharyta Khakhuda %% fold %%
-	- 8b - <font color="#ff0000">10.11 Nachschreiben</font> %% fold %%
-		- [ ] Rohiv  %% fold %%
-		- [x] Shanaja -> krank %% fold %%
-		- [ ] Ismail %% fold %%
-- [ ] mit spritze ausprobieren Vakuum zu erzeugen / Wasser kocht. %% fold %%
-- [ ] Alle Winkel identitäten an geometrischen Objekten aufschreiben %% fold %%
-	- [ ] Winkel an Parallelen aufschreiben  %% fold %%
-	- [ ] Winkel am Kreis  %% fold %%
-		- [ ] Satz des Thales %% fold %%
-		      ![[../../01_Satz_des_Thales.gif]] %% fold %%
-		  - Halbkreis: Winkel des gegenüberliegenden Winkels (Punkt C, Winkel $\gamma$) der Durchmesserlinie ist immer 90° falls der Punkt C auf der Kreislinie liegt %% fold %%
+		- 10 
+		- [x] 4 mal drucken 
+- [ ] HNO Termin vom 19.11 verlegen wegen Stundenplanänderung  
+- [ ] Mathe nachschreiben 
+	- [ ] Nachschreiberegelung checken 
+	- [ ] wie viele Arbeiten habe ich noch? 
+	- [ ] 8a - <font color="#ff0000">11.11 Nachschreiben</font> 
+		- [ ] Salma Adnan 
+		- [ ] Hamza Azaouagh 
+		- [ ] Marharyta Khakhuda 
+	- 8b - <font color="#ff0000">10.11 Nachschreiben</font> 
+		- [ ] Rohiv  
+		- [x] Shanaja -> krank 
+		- [ ] Ismail 
+- [ ] mit spritze ausprobieren Vakuum zu erzeugen / Wasser kocht. 
+- [ ] Alle Winkel identitäten an geometrischen Objekten aufschreiben 
+	- [ ] Winkel an Parallelen aufschreiben  
+	- [ ] Winkel am Kreis  
+		- [ ] Satz des Thales 
+		      ![[../../01_Satz_des_Thales.gif]] 
+		  - Halbkreis: Winkel des gegenüberliegenden Winkels (Punkt C, Winkel $\gamma$) der Durchmesserlinie ist immer 90° falls der Punkt C auf der Kreislinie liegt 
 		  - Falls der Punkt C außerhalb des Halbkreises liegt, ist der Winkel $\gamma<90°$
 		  - Falls der Punkt C innerhalb des Halbkreises liegt, ist der Winkel $\gamma>90°$ 
-		  - ⤷ Wenn die Mittel/Durchmesserlinie verschoben ist gilt:  %% fold %%
-			  - Grundlinie unterhalb des Mittelpunkts  %% fold %%
-			    ⟹ $\gamma<90°$ %% fold %%
-			  - Grundlinie oberhalb des Mittelpunkts  %% fold %%
+		  - ⤷ Wenn die Mittel/Durchmesserlinie verschoben ist gilt:  
+			  - Grundlinie unterhalb des Mittelpunkts  
+			    ⟹ $\gamma<90°$ 
+			  - Grundlinie oberhalb des Mittelpunkts  
 			    ⟹ $\gamma>90°$
 	- [ ] Ähnlichkeit von Dreiecken
 	- [ ] Strahlensatz
@@ -1036,12 +1036,12 @@
 	- [ ] Brief checken
 	- [ ] Wegen freiwilliger mitgliedschaft
 	- [ ] krankenhausüberweisung
-- [ ] auberginen waschen ⟹kühlschrank %% fold %%
+- [ ] auberginen waschen ⟹kühlschrank 
 - [ ] konto checken 
 - [ ] to do aufräumen 
 - [ ] nach jamils Anleitung schauen bzgl byod
 - [ ] Punkteverteilung/Skala nachschauen 
-- [ ] Die anderen Beamer auf das PW 12345678 umstellen %% fold %%
+- [ ] Die anderen Beamer auf das PW 12345678 umstellen 
 - [ ] Leute 10b einladen in schul.cloud gruppe
 - [ ] schulportal ->medienzentrum -> wie logge ich mich in vom medienzentrum verwaltete Wlans ein 
 	- [ ] byod - interimsgebäude
@@ -1049,10 +1049,10 @@
 
 - [ ] 10b in die Gruppe schreiben 
 	- [ ] von heute abtippen 
-	- [ ] auch der 10a schicken. Sie sollen sich das mal anschauen  %% fold %%
- %% fold %%
-- [ ] Paprika ernten  %% fold %%
-- [ ] hydraulische presse bauen  %% fold %%
+	- [ ] auch der 10a schicken. Sie sollen sich das mal anschauen  
+ 
+- [ ] Paprika ernten  
+- [ ] hydraulische presse bauen  
 - [ ] gemeinsamer Nachschreibe Termin wie läuft das?
 - [ ] Apple TV einrichten am Mac 
 	- [ ] wie verbinde ich das?
@@ -1080,7 +1080,7 @@
 - [ ] Nachricht von eBay lesen 
 - [ ] Muffinformen putzen 
 - [ ] duschen 
-- [ ] Physik 10. Klassenarbeit : Tabelle mit Einheiten und symbolen zum Ausfüllen  %% fold %%
+- [ ] Physik 10. Klassenarbeit : Tabelle mit Einheiten und symbolen zum Ausfüllen  
 - [ ] Mathe-Wettbewerb 
 	- [ ] e kurs b arbeit
 	- [ ] g kurs c Arbeit 
@@ -1117,48 +1117,48 @@
 	- [ ] je zwei schriftliche 
 		- [ ] Addition 
 		- [ ] Subtraktion 
-		- [ ] Multiplikation  %% fold %%
+		- [ ] Multiplikation  
 		- [ ] Division 
 	- [ ] Tabellen/Umfrage Aufgabe 
 - [ ] spazieren 
 - [ ] carnivorenwasser auffüllen 
 - [ ] Einzelflecken wischen 
-- [ ] Crystal Mountain  %% fold %%
-- [ ] tisch wischen %% fold %%
-- [ ] daria additions/subtraktions Aufgaben mit negativen Zahlen bzw. Verschiebungen über die 0 %% fold %%
-	- [ ] die Erklärung von gestern nochmal aufschreiben %% fold %%
-	- [ ] mit Zahlenstrahl  %% fold %%
-- [ ] 10er  %% fold %%
-	- [ ] Packung Mehl  %% fold %%
+- [ ] Crystal Mountain  
+- [ ] tisch wischen 
+- [ ] daria additions/subtraktions Aufgaben mit negativen Zahlen bzw. Verschiebungen über die 0 
+	- [ ] die Erklärung von gestern nochmal aufschreiben 
+	- [ ] mit Zahlenstrahl  
+- [ ] 10er  
+	- [ ] Packung Mehl  
 	- [ ] Maßband 
 	- [ ] Pa so eine kleine einheit, aber der Atmosphären Druck ist im Vergleich auch doch schon Recht hoch
 	- [ ] Atmosphären Druck - Vakuum 
-	- [ ] Experiment zum Vakuum  %% fold %%
+	- [ ] Experiment zum Vakuum  
 - [ ] fcheck dings den powershell notes hinzufügen
 - [ ] 8b Donnerstag salma, Shanaja,hana fehlen 
 - [ ] luna und sofiia in schul.cloud?
-- [ ] 5a %% fold %%
-	- [ ] Mathearbeit erstellen %% fold %%
+- [ ] 5a 
+	- [ ] Mathearbeit erstellen 
 		- [ ] Grundrechenarten
-			- [ ] im kopf %% fold %%
+			- [ ] im kopf 
 			- [ ] schriftlich
 		- [ ] Umfragen und Tabellen richtig deuten lesen
 	- [ ] Arbeitsblatt schriftliche Grundrechenarten erstellen
-	- [ ] Unterricht vorbereiten, wie mache ich sauber Addition, Subtraktion, Multiplikation und Division schriftlich %% fold %%
+	- [ ] Unterricht vorbereiten, wie mache ich sauber Addition, Subtraktion, Multiplikation und Division schriftlich 
 		- [ ] Subtraktion und Addition mit 3 Summanden/2Subtrahenden
 		- [ ] Multiplikation und Division mehrstellig
-- [ ] Klausur 8ter %% fold %%
-	- [ ] probeklausur durchrechnen mit Zeit %% fold %%
-	- [ ] für Klausur Bruchrechnung vereinfachen dafür mehr terme zusammenfassen  %% fold %%
+- [ ] Klausur 8ter 
+	- [ ] probeklausur durchrechnen mit Zeit 
+	- [ ] für Klausur Bruchrechnung vereinfachen dafür mehr terme zusammenfassen  
 		- [ ] ne, aber die letzte Aufgabe in zwei nach x auflösen Aufgaben umwandeln
 	- [ ] Klausur Bepunktung überlegen
 	- [ ] Erklärung: Was ist eine Variable, was ist ein Term, was ist der Wert eines Terms 
 	- [ ] Schema aufschreiben wie man ne Gleichung umstellt und Klammer auflöst
 - [ ] teilen mit komma wie mache ich das sauber 
 - [ ] 10er Physiknoten korrigieren... Zu viele gute Noten..
-- [ ] 2m usb-A↔usb-c kabel bestellen %% fold %%
-- [ ] Aufgabe: %% fold %%
-	- [ ] Verfolgungsjagd zweier Senioren %% fold %%
+- [ ] 2m usb-A↔usb-c kabel bestellen 
+- [ ] Aufgabe: 
+	- [ ] Verfolgungsjagd zweier Senioren 
 	- [ ] Abstand 5 m 
 	- [ ] Rollator 
 	- [ ] Geschwindigkeit 2 km/h
@@ -1172,13 +1172,13 @@
 	- [ ] Mehrere Beispiele 
 	- [ ] immer Brüche verwenden statt ÷ wegen distributivgesetz
 - [ ] 8te Klassen invarianz Prinzip anhand der Aufgabe Biene mit Fahrrädern 
-	- [ ] daraus für die Klassen einen kleinen test machen  %% fold %%
-- [ ] 10te klasse Aufgaben zum Druck %% fold %%
-- [ ] 10te Klasse Handout zu Einheiten  %% fold %%
-- [ ] 10te Klasse Experimente zum Druck überlegen  %% fold %%
-	- [ ] welcher Behälter läuft schneller leer? Dünner/dicker Behälter  %% fold %%
-	- [ ]  %% fold %%
-- [ ] Treffpunkt ausrechnen von zwei Fahrrädern mit verschiedenen Geschwindigkeiten %% fold %%
+	- [ ] daraus für die Klassen einen kleinen test machen  
+- [ ] 10te klasse Aufgaben zum Druck 
+- [ ] 10te Klasse Handout zu Einheiten  
+- [ ] 10te Klasse Experimente zum Druck überlegen  
+	- [ ] welcher Behälter läuft schneller leer? Dünner/dicker Behälter  
+	- [ ]  
+- [ ] Treffpunkt ausrechnen von zwei Fahrrädern mit verschiedenen Geschwindigkeiten 
 	- $\pu{ 32km }=\pu{ 8 km/h}\cdot t+\pu{ 16km/h }\cdot t$
 	- $\pu{ 32km }=(\pu{ 8 km/h}+\pu{ 16km/h })\cdot t$
 	- da beide Fahrräder aufeinander zufahren muss man die Geschwindigkeiten addieren 
@@ -1259,82 +1259,82 @@
 - [ ] wie geht es weiter mit Physik der 10er?
 - [ ] wie geht's weiter mit Physik der 8er?
 - [ ] Mathe-Wettbewerb 
-- [ ] asteracea Samen lesen  %% fold %%
-- [ ] Herbstzeitlose lesen  %% fold %%
+- [ ] asteracea Samen lesen  
+- [ ] Herbstzeitlose lesen  
 - [ ] Balkon kehren 
-- [ ] Medikamenten Packungen Front aufschneiden+einheften  %% fold %%
-- [ ] Krafttraining  %% fold %%
+- [ ] Medikamenten Packungen Front aufschneiden+einheften  
+- [ ] Krafttraining  
 - [ ] türkisch aufschreiben 
 - [ ] soße mit fisch, brokkoli und oliven kochen
-- [ ] aldi nachrechnen  %% fold %%
-- [ ] Was zu $2^{1/2}$ aufschreiben in das Handout %% fold %%
-	- [ ] https://www.youtube.com/watch?v=NbKa-o3ztDo&list=WL&index=21 %% fold %%
+- [ ] aldi nachrechnen  
+- [ ] Was zu $2^{1/2}$ aufschreiben in das Handout 
+	- [ ] https://www.youtube.com/watch?v=NbKa-o3ztDo&list=WL&index=21 
 - [ ] HNO Ambulanz termin machen
 	- 📞☎️06151 107 4213
-- [ ] Sofalehne dampfen %% fold %%
-- [ ] Krankenhauszeug einheften %% fold %%
-- [ ] Ibuprofen und Antibiotika wegräumen %% fold %%
-- [ ] ebay Nachrichten checken  %% fold %%
-- [ ] Papierkram  %% fold %%
-- [ ] Bildschirmproblem %% fold %%
-	- [ ] nochmal probieren an usb 3_4 zu stecken %% fold %%
- %% fold %%
+- [ ] Sofalehne dampfen 
+- [ ] Krankenhauszeug einheften 
+- [ ] Ibuprofen und Antibiotika wegräumen 
+- [ ] ebay Nachrichten checken  
+- [ ] Papierkram  
+- [ ] Bildschirmproblem 
+	- [ ] nochmal probieren an usb 3_4 zu stecken 
+ 
 - [ ] fix homebrew - reinstall ninja ⟹ vorher macos updaten
-- [ ] laptophülle dampfen %% fold %%
+- [ ] laptophülle dampfen 
 - [ ] rot-grauen Rucksack waschen
 - [ ] Ausarbeitung Distributiv - exponential gesetz fertig machen
-- [ ] Elias  %% fold %%
+- [ ] Elias  
 	- [ ] Abschnitt aus dem Griffith lesen
 
- %% fold %%
-- [ ] dpg Beitragsgruppe wechseln  %% fold %%
-- [ ] Dusche schrubben  %% fold %%
-- [ ] Farben in Xournal ergänzen %% fold %%
-- [x] dünne pics kaufen %% fold %%
-	- Plektrumstärke: <font color="#00b050">0,6mm</font> %% fold %%
+ 
+- [ ] dpg Beitragsgruppe wechseln  
+- [ ] Dusche schrubben  
+- [ ] Farben in Xournal ergänzen 
+- [x] dünne pics kaufen 
+	- Plektrumstärke: <font color="#00b050">0,6mm</font> 
 - [ ] 8a 1+ für freitag eintragen, alle die am Freitag heft abgegeben haben, rest 4.
-- [ ] kleines grünes Gewächshaus aus und Aufräumen  %% fold %%
-- [ ] Konto checken %% fold %%
-- [ ] Mischa schreiben ob Geld da ist %% fold %%
-- [ ] reformerboard testen  %% fold %%
-- [ ] Bürstenaufsatz bestellen %% fold %%
-- [ ] Briefkasten  %% fold %%
- %% fold %%
+- [ ] kleines grünes Gewächshaus aus und Aufräumen  
+- [ ] Konto checken 
+- [ ] Mischa schreiben ob Geld da ist 
+- [ ] reformerboard testen  
+- [ ] Bürstenaufsatz bestellen 
+- [ ] Briefkasten  
+ 
 
 
 
 - [ ] Haftpflicht Versicherung 
-- [ ] Schlüsselhaftpflicht  %% fold %%
- %% fold %%
+- [ ] Schlüsselhaftpflicht  
+ 
 - [ ] checkliste für 8te klasse mathe, so wie anas sie mir geschickt hat
 - [ ] Mathe Arbeit 8te Klasse machen 
 - [ ] Physik 8 Arbeitsblatt D) da ist ein "um"  zu viel
 - [ ] 2) Satz umschreiben mit Beispiel $5\cdot 1=5$
 - [ ] bei der Aufgabe die Einheitsidentitäten ; machen 
 
-- [ ] proposal fertig schreiben %% fold %%
- %% fold %%
-- [ ] Checkliste Mathe schreiben  %% fold %%
-	- [ ] letzte plus  %% fold %%
-	- [ ] terme zusammen fassen  %% fold %%
-	- [ ] und variablen einsetzen können  %% fold %%
- %% fold %%
-- [ ] sus Akkorde am Klavier probieren  %% fold %%
- %% fold %%
+- [ ] proposal fertig schreiben 
+ 
+- [ ] Checkliste Mathe schreiben  
+	- [ ] letzte plus  
+	- [ ] terme zusammen fassen  
+	- [ ] und variablen einsetzen können  
+ 
+- [ ] sus Akkorde am Klavier probieren  
+ 
 
- %% fold %%
- %% fold %%
- %% fold %%
-- [ ] Haftpflicht und Diensthaftpflicht und Schlüssel Versicherung  %% fold %%
-- [ ] Gespräch mit salma %% fold %%
-	- [ ] warum hat sie sich bei fr güldner am Wochenende nicht gemeldet? %% fold %%
-	- [ ] versteht sie warum die Polizei eingeschaltet werden musste? %% fold %%
-	- [ ] fr. Güldner hat das ja eher alles vermeiden wollen, deshalb wollte sie mit dir am Wochenende sprechen  %% fold %%
-	- [ ] stattdessen hat dein älterer Bruder mit ihr telefoniert, was auch eher einschüchternd wirkte %% fold %%
+ 
+ 
+ 
+- [ ] Haftpflicht und Diensthaftpflicht und Schlüssel Versicherung  
+- [ ] Gespräch mit salma 
+	- [ ] warum hat sie sich bei fr güldner am Wochenende nicht gemeldet? 
+	- [ ] versteht sie warum die Polizei eingeschaltet werden musste? 
+	- [ ] fr. Güldner hat das ja eher alles vermeiden wollen, deshalb wollte sie mit dir am Wochenende sprechen  
+	- [ ] stattdessen hat dein älterer Bruder mit ihr telefoniert, was auch eher einschüchternd wirkte 
 	- [ ] es wurde Freitag schon von anderen Lehrern gesagt dass das einer Maßnahme bedarf, die sie verhindern wollte in dem sie mit dir telefoniert 
 	- [ ] fr ooettel hat Polizei eingeschaltet.
 	- [ ] es muss bei so einer Sache die Polizei eingeschaltet werden, das ist nicht überzogen 
-	- [ ] großes Problem war, dass die Wahrheit so Schritt für Schritt ans Licht kam und warum du nicht alles gleich erzählt hast, das hat vieles unplausibel wirken lassen  %% fold %%
+	- [ ] großes Problem war, dass die Wahrheit so Schritt für Schritt ans Licht kam und warum du nicht alles gleich erzählt hast, das hat vieles unplausibel wirken lassen  
 	- [ ] ist dir bewusst was der Verlust eines Generalschlüssels nachsich zieht 
 	- [ ] warum fr güldner dich in GL nicht angesprochen hat: sie wollte dich vor der gesamten Klasse nicht bloßstellen, sie hat gedacht du kommst auf sie zu bzw wenigstens in der Pause 🤷 so ist das halt jeder hat ne Erwartung und denkt was der andere machen soll
 	- [ ] Mittwoch sprechen fr Güldener und ich nochmal mit fr iwanowa
@@ -1343,7 +1343,7 @@
 
 - [ ] Zahnarzt 8.märz 8 uhr in den Kalender eingetragen 
 
-- [ ] Matheprüfung Aufgrundlage der Deutscharbeit machen  %% fold %%
+- [ ] Matheprüfung Aufgrundlage der Deutscharbeit machen  
 	- [ ] max 60 min
 	- [ ] zwei verschiedene Prüfungen für a und b
 	- [ ] 4 Aufgaben Brüche vergleichen 
@@ -1352,40 +1352,40 @@
 - [ ] kleinen Tisch aufräumen 
 - [ ] Papierkram
 - [ ] Französisch aufschreiben
-- [ ] sofalehne dampfen %% fold %%
-- [ ] Mich dringend um den Rechner kümmern %% fold %%
- %% fold %%
+- [ ] sofalehne dampfen 
+- [ ] Mich dringend um den Rechner kümmern 
+ 
 - [ ] Arbeitsblatt der 10ten Klasse ab ändern
 	- [ ] A) oben weg machen
 	- [ ] Formulierung der Aufgabe 1
 	- [ ] Kasten und die Beschreibung Info/Formel mit dazu schreiben
 
- %% fold %%
-- [ ] Epson beamer - usb video Wlan %% fold %%
+ 
+- [ ] Epson beamer - usb video Wlan 
 
-- [ ] hab ich das mesa metalcore preset auf dem podgo %% fold %%
-- [ ] grüne schuhe aufrauen %% fold %%
+- [ ] hab ich das mesa metalcore preset auf dem podgo 
+- [ ] grüne schuhe aufrauen 
 
- %% fold %%
+ 
 
 
- %% fold %%
-- [ ] Griffe in der Küche %% fold %%
-- [ ] AOK die neuste Abrechnung vom August dann einreichen  %% fold %%
- %% fold %%
- %% fold %%
- %% fold %%
+ 
+- [ ] Griffe in der Küche 
+- [ ] AOK die neuste Abrechnung vom August dann einreichen  
+ 
+ 
+ 
 
- %% fold %%
- %% fold %%
-- [ ] Mathe 8 %% fold %%
-	- [ ] in den lehrplan schauen %% fold %%
+ 
+ 
+- [ ] Mathe 8 
+	- [ ] in den lehrplan schauen 
 	- [ ] ins Mathebuch schauen
 	- [ ] Arbeitsblatt 
 		- [ ] Seite und Aufgabe aus dem Mathebuch
 		- [ ] Dreisatz
 		- [ ] Prozentrechnung
-		- [ ] Gleichungen %% fold %%
+		- [ ] Gleichungen 
 			- [ ] rechengesetze mit beispielen mit auf das Blatt
 				- [ ] kommutativ gesetz
 					- [ ] beispiele von heute
@@ -1394,39 +1394,39 @@
 			- [ ] Übungen zu den Rechen gesetzen
 
  
- %% fold %%
+ 
 
 
- %% fold %%
-- [ ] Video https://youtu.be/08We3mhQbAg?is=TFBWFRDAFpD9Duzu schauen  %% fold %%
-- [x] arbeitsverhalten schulportal Eintrag ? %% fold %%
-- [ ] gibts ne regel für linter, dass man one-liner einfügen kann? %% fold %%
- %% fold %%
- %% fold %%
-- [ ] Mathe handout %% fold %%
+ 
+- [ ] Video https://youtu.be/08We3mhQbAg?is=TFBWFRDAFpD9Duzu schauen  
+- [x] arbeitsverhalten schulportal Eintrag ? 
+- [ ] gibts ne regel für linter, dass man one-liner einfügen kann? 
+ 
+ 
+- [ ] Mathe handout 
 	- [ ] Beispiel für
-		- [x] kleinstes gemeinsames Vielfaches %% fold %%
+		- [x] kleinstes gemeinsames Vielfaches 
 		- [x] größter gemeinsamer Teiler
-	- [x] kleinstes gemeinsames Vielfaches von zahlen der gleichen Reihe? kürzen? %% fold %%
+	- [x] kleinstes gemeinsames Vielfaches von zahlen der gleichen Reihe? kürzen? 
 - [ ] in meinem Bericht die Reihenfolge mit dem stuhl ändern
 - [ ] sofiia ne schul cloud Einladung schicken
 	- [ ] hab ihr erstmal empfohlen das Passwort zurückzusetzen 
- %% fold %%
-- [ ] Mathe 5a  %% fold %%
-	- [ ] Seite 8 im Buch machen %% fold %%
-	- [ ] montesorri arbeitsblatt 22 mal kopieren %% fold %%
+ 
+- [ ] Mathe 5a  
+	- [ ] Seite 8 im Buch machen 
+	- [ ] montesorri arbeitsblatt 22 mal kopieren 
 	- [ ] grundrechenarten ohne balken 22 mal kopieren
 - [ ] Erklärung dezimal zu bruch Zeilennummern und Aufzählung nummerieren
 
- %% fold %%
-- [ ] Mathe 8 Übungsaufgaben  %% fold %%
-	- [ ] dreisatz %% fold %%
-	- [ ] prozentrechnung %% fold %%
-	- [ ] neues Thema - Lineare Gleichungen /ungleichungen %% fold %%
+ 
+- [ ] Mathe 8 Übungsaufgaben  
+	- [ ] dreisatz 
+	- [ ] prozentrechnung 
+	- [ ] neues Thema - Lineare Gleichungen /ungleichungen 
 		- [ ] Terme mit Klammern
 - [ ] kühlschrank putzen
 - [ ] Papierkram
- %% fold %%
+ 
 - [ ] grüne Laufschuhe nur noch als normale Schuhe tragen
 - [ ] interimsgebäude testen über beamer am Laptop mit Xournal zu schreiben
 - [ ] Materialliste 5er anschauen
@@ -1434,21 +1434,21 @@
 - [ ] schuhe kaufen
 	- [ ] Laufschuhe 
 	- [ ] Wanderschuhe 
-- [ ] Tisch aufräumen  %% fold %%
-- [ ] Gitarre stimmen  %% fold %%
-	- [ ] ich  hab das Stimmgerät am podGo auf coarse gestellt, das ist viel angenehmer xD %% fold %%
-- [ ] mich um pc kümmern  %% fold %%
-  %% fold %%
+- [ ] Tisch aufräumen  
+- [ ] Gitarre stimmen  
+	- [ ] ich  hab das Stimmgerät am podGo auf coarse gestellt, das ist viel angenehmer xD 
+- [ ] mich um pc kümmern  
+  
 - [ ] Display Schutz Hülle 
-- [ ] Reformer board testen %% fold %%
-- [x] Kostenvorschlag einreichen  %% fold %%
-- für Unterrichtsstörer %% fold %%
-	- euch steht frei den Unterricht zu verlassen  %% fold %%
+- [ ] Reformer board testen 
+- [x] Kostenvorschlag einreichen  
+- für Unterrichtsstörer 
+	- euch steht frei den Unterricht zu verlassen  
 	- ich bin euch persönlich nicht böse 
 	- ich verstehe wenn man keine Lust hat und sich nicht konzentrieren kann
 	- so lange ihr auf dem Schulgelände seid, trage ich euch nicht als fehlend ein
-	- ich hab hier lieber Ruhe und eure Mitarbeit ist wenn ihr so laut seid besser wenn ihr außerhalb der Klasse seid  %% fold %%
-	- ihr müsst kein Mathe machen wenn ihr kein Bock habt. Ihr müsst auch keinen Abschluss machen. Es zwingt euch keiner dazu. Zumindest ich nicht. Ich halte nix vom Schulzwang. %% fold %%
+	- ich hab hier lieber Ruhe und eure Mitarbeit ist wenn ihr so laut seid besser wenn ihr außerhalb der Klasse seid  
+	- ihr müsst kein Mathe machen wenn ihr kein Bock habt. Ihr müsst auch keinen Abschluss machen. Es zwingt euch keiner dazu. Zumindest ich nicht. Ich halte nix vom Schulzwang. 
 	- mein Unterricht ist ein Angebot
 	- entweder ihr seid hier und tragt konstruktiv mit eurem Redeanteil zum Unterricht bei
 	- ihr seid einfach leise 
@@ -1456,36 +1456,36 @@
 	- oder wenn euch der Kram zu leicht ist gebe ich euch schwere Aufgaben🤷
 	- in der Lautstärke und störend geht einfach nicht. Das ist für mich extrem anstrengend und mir geht's dann nachmittags körperlich einfach extrem schlecht. Habt davor einfach Respekt 
 	- ich habe auch vor euch Respekt und auch davor dass ihr keinen Bock habt. 
-	- ich finde keiner sollte gezwungen sein zum Matheunterricht zu gehen insbesondere nicht zu meinem. Es gibt definitiv bessere Lehrer das verstehe ich. Ich bin nunmal da und das ist das beste was ihr habt. %% fold %%
-- Unterrichtskonzept  %% fold %%
+	- ich finde keiner sollte gezwungen sein zum Matheunterricht zu gehen insbesondere nicht zu meinem. Es gibt definitiv bessere Lehrer das verstehe ich. Ich bin nunmal da und das ist das beste was ihr habt. 
+- Unterrichtskonzept  
 	- absolut angstfreier Unterricht 
 	- keine Frage oder Aussage ist schlecht wenn sie ernst gemeint ist. Klar darf auch mal konstruktiver Sarkasmus/ironie/spaß sein wenn es dazu beiträgt und keinen abwertet
 	- denn jede Aussage und Frage gibt mir Infos über eure Gedanken 
- %% fold %%
-- Taschenrechner  %% fold %%
-	- mir gefällt der calcoom z8 plus nicht.... %% fold %%
-		- aber der ist meinem casio vom Layout noch am nächsten %% fold %%
+ 
+- Taschenrechner  
+	- mir gefällt der calcoom z8 plus nicht.... 
+		- aber der ist meinem casio vom Layout noch am nächsten 
 		- extrem ähnlich 😅
-	- der Casio fx-810 gefällt mir noch weniger %% fold %%
+	- der Casio fx-810 gefällt mir noch weniger 
 		- das Layout ist ganz anders
 		- gefällt mir überhaupt nicht
-	- sharp el-w550tg %% fold %%
+	- sharp el-w550tg 
 		- scheint ganz nett zu sein 
 		- ist vor allem für bis zu 5€ weniger zu haben
 	- der ti 30 prio
-- [ ] Jamil zur Differenzierung: %% fold %%
+- [ ] Jamil zur Differenzierung: 
 	- [ ] rote Aufgaben im Mathebuch für E
 	- [ ] in der Arbeit gibt es andere Punkteverteilung und eventuell Zusatzaufgaben 
-- [ ] Mathebuch 5a Aufgaben  %% fold %%
-- [ ] Brüche:  %% fold %%
+- [ ] Mathebuch 5a Aufgaben  
+- [ ] Brüche:  
 	- kgV (kleinstes gemeinsames Vielfaches) beim Hauptnenner bilden
 	- ggT (größter gemeinsamer Teiler) beim Kürzen
 - [ ] Ordnung in Vertretungslehrer herstellen. Ordner für Physik erstellen 
 - [ ] Vektor Beispiel bild mit Kurvenfahrt und den drei Vektoren s,v, a
-- [ ] 8a Elternabend 31.8 %% fold %%
-	- [ ] was zum Mathe-Wettbewerb sagen? %% fold %%
-		- [ ] was meinen Unterricht angeht bin ich eh gerade dabei viel aufzufrischen  %% fold %%
-		- [ ] da ich das Thema was ansteht für sinnlos halte anzufangen wenn gewisse Grundlagen nicht sitzen und ich dann herum rätseln muss warum etwas nicht verstanden wird.  %% fold %%
+- [ ] 8a Elternabend 31.8 
+	- [ ] was zum Mathe-Wettbewerb sagen? 
+		- [ ] was meinen Unterricht angeht bin ich eh gerade dabei viel aufzufrischen  
+		- [ ] da ich das Thema was ansteht für sinnlos halte anzufangen wenn gewisse Grundlagen nicht sitzen und ich dann herum rätseln muss warum etwas nicht verstanden wird.  
 		- [ ] ich plane aber auch je nach Bedarf etwas extra Unterricht für die willigen zu halten. Da kann gerne der ganze Jahrgang teilnehmen. Da werden wir Mathe-Wettbewerbs Aufgaben rechnen. Es kann da frei geübt und fragen gestellt werden.
 	- [ ] Taschenrechner 
 		- [ ] casio fx-991de x
@@ -1497,7 +1497,7 @@
 		- [ ] oder Wolfram Alpha 
 		- [ ] in der Realschule unnötig 
 		- [ ] ich bin im Gespräch mit den Kollegen ob die im gesamten Jahrgang beschafft werden, dann sind die ein paar Euro günstiger.
-- [ ] Vorgehen beim Lösen der Perioden Aufgabe  %% fold %%
+- [ ] Vorgehen beim Lösen der Perioden Aufgabe  
 	- [ ] Berkay ist da intuitiv mit einer sinnvollen und gut überlegten Herangehensweise heran gegangen 
 	- [ ] es gibt dabei aber ein sehr strukturiertes Schema von dem ich ausgegangen bin dass ihr das nicht kennt.
 	- [ ] Ziel: wir wollen die Periode loswerden 
@@ -1511,37 +1511,37 @@
 	- [ ] an dieser Stelle ist das total normal dass ihr das nicht versteht
 	- [ ] merkt euch dieses Vorgehen/diesen Algorithmus, da müsst ihr nicht viel verstehen 
 	- [ ] wenn ihr jetzt bei dem Vorgehen ein kleines bisschen mitkommt, dann habt ihr schon die halbe Miete beim kommenden Thema.
-- [ ] Körnung Aufsätze und andere in Akkuschrauber box %% fold %%
-- [ ] English 5b %% fold %%
-	- [ ] alle in grundschule englisch %% fold %%
-		- [ ] Fragewörter  %% fold %%
-	- [ ] wie stelle ich mich vor? %% fold %%
-		- [ ] wie heiße ich %% fold %%
-		- [ ] wie alt bin ich %% fold %%
+- [ ] Körnung Aufsätze und andere in Akkuschrauber box 
+- [ ] English 5b 
+	- [ ] alle in grundschule englisch 
+		- [ ] Fragewörter  
+	- [ ] wie stelle ich mich vor? 
+		- [ ] wie heiße ich 
+		- [ ] wie alt bin ich 
 		- [ ] wo wohne ich?
 		- [ ] wie geht es mir heute
 		- [ ] lieblings Aktivität
 	- [ ] Satzbau in Englisch 
-	- [ ] Der englische Satzbau ist fest und folgt fast immer der  %% fold %%
-	- Grundregel **Subjekt – Verb – Objekt (SVO)**.  %% fold %%
-		Das bedeutet:  %% fold %%
-		- Wer tut etwas? %% fold %%
-		- Was tut er oder sie? %% fold %%
+	- [ ] Der englische Satzbau ist fest und folgt fast immer der  
+	- Grundregel **Subjekt – Verb – Objekt (SVO)**.  
+		Das bedeutet:  
+		- Wer tut etwas? 
+		- Was tut er oder sie? 
 		- Wen oder was betrifft es?
 		- Danach kommen Ort und Zeit.
-	- Die Grundregel: SVO %% fold %%
+	- Die Grundregel: SVO 
 		- **Subjekt:** Wer oder was? (z. B. I, the dog, Sarah)
 		- **Verb (Prädikat)**: Was tut das Subjekt? (z. B. play, * eats*, reads)
 		- **Objekt:** Wen oder was? (z. B. tennis, an apple, a book)
 		- <u>Beispiel:</u> Sarah [Subjekt] reads [Verb] a book [Object].
 		- *Tipp:* Das Subjekt und das Verb stehen im Englischen fast immer direkt zusammen. Du darfst sie nicht trennen.
-	- **Ort und Zeit (Place and Time)** %% fold %%
+	- **Ort und Zeit (Place and Time)** 
 	  Wenn du sagst, wo und wann etwas passiert, gilt die Reihenfolge **Ort vor Zeit**.
 		- **Regel:** Subjekt + Verb + Objekt + Ort + Zeit
 		- <u>Beispiel:</u> I play football [Objekt] in the park [Ort] on Sunday [Zeit].
 		- Du kannst die ==Zeitangabe== auch an den **Anfang** des Satzes stellen. Dann machst du ein Komma danach: *On Sunday, I play football in the park*.
-	- **Fragen (Questions)** %% fold %%
-	  Bei Fragen mit den meisten Verben brauchst du ein Hilfsverb wie do oder did an den Anfang: %% fold %%
+	- **Fragen (Questions)** 
+	  Bei Fragen mit den meisten Verben brauchst du ein Hilfsverb wie do oder did an den Anfang: 
 		- **Reihenfolge:** Fragewort + Hilfsverb + Subjekt + Vollverb
 		- <u>Beispiel:</u> Where do you live?
 	- **1. Verneinungen (Negations)**
@@ -1606,14 +1606,14 @@
 
 - [ ] Unterricht 10a/b
 - [ ] rechten neuen flipflop reparieren 
-- [ ] matheblatt mit bruchrechenaufgaben %% fold %%
+- [ ] matheblatt mit bruchrechenaufgaben 
 	- [ ] den bisherigen Infos 
 	- [ ] auch die erklärung warum 0.9 periode gleich 1 ist
 	- [ ] aufgabe mit 2,567 periode 7 in bruch umwandeln als aufgabe 
 	- [ ] dreisatz aufgaben
 	- [ ] prozentrechnung
 	- [ ] Einheiten umrechnen
-- [ ] preset leadout einstellen  %% fold %%
+- [ ] preset leadout einstellen  
 - [ ] Arbeitsblatt Physik zusammenstellen
 	- [ ] darauf erklärung eines Vektors
 	- [ ] koordinatensystem
@@ -1623,7 +1623,7 @@
 	- [ ] Bild Tangential Geschwindigkeit eines Satteliten um die Erde
 		- [ ] dessen Betrag (näherungsweise) gleich bleibt
 		- [ ] sich aber dessen Richtung ändert ⟹ es handelt sich um eine Beschleunigung
-- [ ] Fermiaufgabe heraussuchen %% fold %%
+- [ ] Fermiaufgabe heraussuchen 
 - [ ] Physik verlaufsplan bis Herbstferien 
 - [ ] Matheaufgaben zu Brüchen 
 - [ ] Mathe Handout 
@@ -1635,7 +1635,7 @@
 - [ ] floyed rose Stimmen 
 	- [ ] von den mittleren Saiten heraus nach außen stimmen 
 	- [ ] darauf achten dass die Bridge flach liegt, lieber nochmal die saiten entspannen 
-- die lead von swamphell lässt sich abgesehen vom intro auf std Tuning leichter spielen.  %% fold %%
+- die lead von swamphell lässt sich abgesehen vom intro auf std Tuning leichter spielen.  
 	- ich glaube nur dass solo 2 geht nicht, wegen dem höchsten Ton
 	- doch natürlich die Gitarre ist ja höher und es geht auch einfacher 
 - [ ] weiße Gitarre nochmal gescheit stimmen 
@@ -1657,16 +1657,16 @@
 	- [ ] Vergleich mit was ich im Internet finde
 	- [ ] 15 min Montag für Mathe-Wettbewerb nutzen
 	- [ ] Mathe-Wettbewerb ist im November 
-- [ ] wie heißt der der mir seine Fotos von der Sonnenfinsternis gezeigt hat %% fold %%
+- [ ] wie heißt der der mir seine Fotos von der Sonnenfinsternis gezeigt hat 
 	- [ ] Klassenliste 8d schauen 
 	- [ ] Julian 
 - [ ] Strahlensatz
 	- [ ] wann kommt er dran?
 	- [ ] Herleitung 
 - [ ] Lochkamera neu
-	- [ ] ausrechnen wie groß das Bild sein soll %% fold %%
-- [ ] mathe info blatt %% fold %%
-	- [ ] Zahlenstrahl  %% fold %%
+	- [ ] ausrechnen wie groß das Bild sein soll 
+- [ ] mathe info blatt 
+	- [ ] Zahlenstrahl  
 		- [ ] N
 		- [ ] Z
 		- [ ] Q
@@ -1681,48 +1681,48 @@
 	- [ ] Arbeitsblatt 
 
 
-- [ ] edit toolbar updaten, damit man die einträge eventuell wieder sortieren kann %% fold %%
+- [ ] edit toolbar updaten, damit man die einträge eventuell wieder sortieren kann 
 	- [ ] vorher neu backuppen 
 	- [ ] wie update ich meine änderungen?
 	- [ ] das update hatte den bug nicht behoben
-	- [ ] obsidian neustarten am pc %% fold %%
-	- [ ] gurt anbringen  %% fold %%
-	- [ ] schön langsam Feeling üben  %% fold %%
-	- [ ] tremolo picking ganz langsam sauber üben - 50 % %% fold %%
-	- [ ] beim rhythmischen Teil nicht zu sehr rein hauen und weniger Emotion, ganz nüchtern und präzise spielen so dass auch die pinches sitzen - 80% %% fold %%
-	- [ ] den ruhigen part richtig üben - 50% %% fold %%
-- [ ] device manager bzw. tb karte über terminal suchen   %% fold %%
-	- [ ] gibts ne möglichkeit sie über das terminal oder anderweitig aufzuwecken? %% fold %%
-	- [ ] Formel für arithmetisches mittel an die Tafel schreiben mit Erklärung der einzelnen Komponenten  %% fold %%
-		- [ ] wie geht nochmal das arithmetische Mittel  %% fold %%
-	- [ ] Brüche wiederholen  %% fold %%
-		- [ ] zahlen Strahl im vergleich zu N und Z %% fold %%
-		- [ ] Brüche anordnen %% fold %%
+	- [ ] obsidian neustarten am pc 
+	- [ ] gurt anbringen  
+	- [ ] schön langsam Feeling üben  
+	- [ ] tremolo picking ganz langsam sauber üben - 50 % 
+	- [ ] beim rhythmischen Teil nicht zu sehr rein hauen und weniger Emotion, ganz nüchtern und präzise spielen so dass auch die pinches sitzen - 80% 
+	- [ ] den ruhigen part richtig üben - 50% 
+- [ ] device manager bzw. tb karte über terminal suchen   
+	- [ ] gibts ne möglichkeit sie über das terminal oder anderweitig aufzuwecken? 
+	- [ ] Formel für arithmetisches mittel an die Tafel schreiben mit Erklärung der einzelnen Komponenten  
+		- [ ] wie geht nochmal das arithmetische Mittel  
+	- [ ] Brüche wiederholen  
+		- [ ] zahlen Strahl im vergleich zu N und Z 
+		- [ ] Brüche anordnen 
 		- [ ] die vier rechen Arten
-	- [ ] prozent %% fold %%
-	- [ ] Dazu aufgaben aus dem Buch oder selbst welche finden und ausdenken %% fold %%
- %% fold %%
+	- [ ] prozent 
+	- [ ] Dazu aufgaben aus dem Buch oder selbst welche finden und ausdenken 
+ 
 - [ ] MTB sattel einstellen
-	- [x] erstmal ein tick runter  %% fold %%
-		- Höhe lass ich so %% fold %%
-	- [ ] und dann eventuell ein tick hinter %% fold %%
-		- [ ] ja definitiv  %% fold %%
+	- [x] erstmal ein tick runter  
+		- Höhe lass ich so 
+	- [ ] und dann eventuell ein tick hinter 
+		- [ ] ja definitiv  
 
 - [ ] ![[../../Pasted image 20260809105942.png]]
-	    ⤷ ausgestellt %% fold %%
-- [ ] Lenkergetränkehalter von cube xlc %% fold %%
-- [ ] da ich das tb kabel eh behalte %% fold %%
+	    ⤷ ausgestellt 
+- [ ] Lenkergetränkehalter von cube xlc 
+- [ ] da ich das tb kabel eh behalte 
       ⤷ zusätzlich an ex4 karte und docking station anschließen
- %% fold %%
-- [ ] Unterricht Montag vorbereiten %% fold %%
-	- [ ] Plan bis zur ersten Klausur vorbereiten das den Leuten zeigen  %% fold %%
+ 
+- [ ] Unterricht Montag vorbereiten 
+	- [ ] Plan bis zur ersten Klausur vorbereiten das den Leuten zeigen  
 		- [ ] was wird erwartet bzw was ist der Plan 
-	- [ ] Vorstellungsrunde  %% fold %%
-		- [ ] erstmal Anwesenheit  %% fold %%
+	- [ ] Vorstellungsrunde  
+		- [ ] erstmal Anwesenheit  
 			- [ ] Regina laumann wegen der aktuellen Pläne fragen
 		- [ ] was erwarte ich vom Unterricht 
 			- [ ] jeder schlauer herausgeht als zuvor 
-			- [ ] aha Erlebnis  %% fold %%
+			- [ ] aha Erlebnis  
 			- [ ] gute Zusammenarbeit 
 			- [ ] gegenseitiger Respekt 
 			- [ ] gute Mitarbeit 
@@ -1735,7 +1735,7 @@
 			- [ ] die Welt ein bisschen besser verstehen 
 			- [ ] sich in der Welt etwas besser zurecht finden. 
 			- [ ] unabhängig zu sein
-		- [ ] jeder soll mal etwas über sich erzählen (15 min Vorbereitungszeit) %% fold %%
+		- [ ] jeder soll mal etwas über sich erzählen (15 min Vorbereitungszeit) 
 			- [ ] seine Einstellung zum Unterrichtsfach 
 				- [ ] was bedeutet es für einen
 				- [ ] was ist die Gesellschaftliche Bedeutung 
@@ -1758,8 +1758,8 @@
 
 
 - [ ] Von papa zeigen lassen wie man schuhe richtig pflegt 
- %% fold %%
-- [ ] Wie funktioniert das mit Tasks  %% fold %%
+ 
+- [ ] Wie funktioniert das mit Tasks  
        Bzw den hash tags
 
 - [ ] Ich behalte alles Zeug ⟹ Kosten zusammen rechnen 
@@ -1770,26 +1770,26 @@
 
 - [ ] separate bildschirme mac - mission control - wie funktioniert das richtig
 
-- [ ] eventuell andere dockingstation für mac kaufen bzw. die nehmen die ich momentan für den rechner verwende %% fold %%
+- [ ] eventuell andere dockingstation für mac kaufen bzw. die nehmen die ich momentan für den rechner verwende 
 
-- [ ] noch den kalender von lukasludwig hinzufügen %% fold %%
- %% fold %%
-- [ ] tasks aufräumen   %% fold %%
-- [ ] meditieren  %% fold %%
+- [ ] noch den kalender von lukasludwig hinzufügen 
+ 
+- [ ] tasks aufräumen   
+- [ ] meditieren  
 
- %% fold %%
- %% fold %%
-- [ ] neue schicke Schuhe pflegen %% fold %%
- %% fold %%
- %% fold %%
-- oh wow Aufzug im Keller ist leise  %% fold %%
- %% fold %%
- %% fold %%
-- [ ] images in Obsidian aufräumen %% fold %%
- %% fold %%
- %% fold %%
-- [ ] Papierkram %% fold %%
-	- [ ] Kassenbons %% fold %%
+ 
+ 
+- [ ] neue schicke Schuhe pflegen 
+ 
+ 
+- oh wow Aufzug im Keller ist leise  
+ 
+ 
+- [ ] images in Obsidian aufräumen 
+ 
+ 
+- [ ] Papierkram 
+	- [ ] Kassenbons 
 	- [ ] Hefter
 	- [ ] BAS Arbeitsvertrag 📅 2026-08-07 13:00
 		- [ ] Wo ist der von Mai?
@@ -1804,22 +1804,22 @@
 		- [ ] App checken
 		- [ ] Muss ich neue Angaben machen?
 
-- [x] Laptop mit tb -> dp an Bildschirm  %% fold %%
-      ⤷ funktioniert <font color="#ff1493">wunderbar</font> %% fold %%
-- [ ] mich um den pc kümmern %% fold %%
- %% fold %%
- %% fold %%
-- [ ] Wie nutze ich zum Kalender sync mit obsidian? %% fold %%
-	- <font color="#ff1493">Day Planner</font>??? %% fold %%
-		- sieht irgendwie genauso aus wie das was ich will??? %% fold %%
-	- Google Calendar and Tasks Sync %% fold %%
-	       - ⟹ hab ich quasi eingerichtet, aber wie funktioniert das mit  %% fold %%
-		- reminder %% fold %%
-		- oder tasks %% fold %%
-	- Google Calendar Importer  %% fold %%
+- [x] Laptop mit tb -> dp an Bildschirm  
+      ⤷ funktioniert <font color="#ff1493">wunderbar</font> 
+- [ ] mich um den pc kümmern 
+ 
+ 
+- [ ] Wie nutze ich zum Kalender sync mit obsidian? 
+	- <font color="#ff1493">Day Planner</font>??? 
+		- sieht irgendwie genauso aus wie das was ich will??? 
+	- Google Calendar and Tasks Sync 
+	       - ⟹ hab ich quasi eingerichtet, aber wie funktioniert das mit  
+		- reminder 
+		- oder tasks 
+	- Google Calendar Importer  
 	      - ⟹ sieht sehr ähnlich aus zu dem oberen
-	- <font color="#ff6e6e">Sync Google Calendar </font><font color="#00b0f0">Obsidian x Google Calendar Plugin</font> %% fold %%
-	      - ⟹ sieht am ehesten so aus wie das was ich möchte. %% fold %%
+	- <font color="#ff6e6e">Sync Google Calendar </font><font color="#00b0f0">Obsidian x Google Calendar Plugin</font> 
+	      - ⟹ sieht am ehesten so aus wie das was ich möchte. 
 	      - ⟹ ist 3 Jahre alt...
 		- kombiniert mit 
 			- todoist
@@ -1827,7 +1827,7 @@
 			- dataview
 		- hier könnte ich die sachen die ich für das erste schon eingestellt habe verwenden
 	-  Obsidian to iCal
-		- Save calendar to GitHub Gist %% fold %%
+		- Save calendar to GitHub Gist 
 			-  [Save calendar to GitHub Gist](app://obsidian.md/README.md#save-calendar-to-gitHub-gist) 
 			- This plugin only makes network requests when you explicitly enable a destination that requires them. No telemetry or analytics are collected.
 			  
@@ -1844,21 +1844,21 @@
 			- [Day Planner plugin](https://github.com/ivan-lednev/obsidian-day-planner) 
 	-  UniCalendar
 
- %% fold %%
+ 
 
- %% fold %%
+ 
 - [ ] Lehrpläne für meine Jahrgänge
-	- [ ] raus suchen %% fold %%
-	- [ ] wichtige teile ausdrucken  %% fold %%
-	- [ ] Unterrichtsplanung erstellen  %% fold %%
-		- [ ] wie viele Stunden hab ich pro Thema  %% fold %%
+	- [ ] raus suchen 
+	- [ ] wichtige teile ausdrucken  
+	- [ ] Unterrichtsplanung erstellen  
+		- [ ] wie viele Stunden hab ich pro Thema  
 		- [ ] wann müssen Klausuren geschrieben werden
 		- [ ] nur das wichtigste, möglichst den Unterricht immer an einer Fragestellung aufhängen, die triggert
 			- [ ] eine Behauptung 
 			- [ ] ein in fragestellen
 			- [ ] diskussions/Fragerunde zu Beginn 
 			- [ ] <font color="#c815ff">Checkliste für den Unterricht</font> um den nachbereiten zu können mit <font color="#7cfc00">was hat funktioniert</font> und <font color="#ff3d3d">was nicht</font>
-			- [ ] welche Experimente oder welche praktischen Übungen kann ich mitbringen/vorbereiten  %% fold %%
+			- [ ] welche Experimente oder welche praktischen Übungen kann ich mitbringen/vorbereiten  
 			- [ ] möglichst schnell in Tätigkeit kommen 
 		- [ ] Checkliste/was muss ich wissen und wo kann ich es nachlesen bis zur nächsten Klausur erstellen 
 		- [ ] Regeln für den Unterricht klar überlegen 
@@ -1867,8 +1867,8 @@
 - [ ] wie nennt man das was ich an der Schläfe habe?
 	- [ ] welche weiteren Mittel gibt es
 
-- [x] thunderbolt ex4 Anschluss prüfen %% fold %%
-	- [x] testweise usb e1234 ausschalten  %% fold %%
+- [x] thunderbolt ex4 Anschluss prüfen 
+	- [x] testweise usb e1234 ausschalten  
 		- [x] ausschalten ohne power trennung nach ausschaltung ⟹ Bildschirm geht trotzdem
 		      ⤷ Grund für die fehlkommunikation? also geht es auch ohne USB bzw. ist der vielleicht nicht angeschlossen?
 		- mal richtig herunterfahren mit powerloss
@@ -1888,27 +1888,27 @@ Es ist offenbar auch egal ob man <font color="#a0522d">titan ridge</font> oder <
 Mit Titan ridge wird aber beim herunterfahren länger etwas angezeigt. Dafür erscheint nach Neustart nichts.
 Wie sieht es mit der obersten Einstellung (<font color="#ff69b4">Alpine ridge</font>) aus? 
 - bios screen erscheint hier im Gegensatz zu titan ridge 
-- aber nach direktem start keine Bildschirme  %% fold %%
+- aber nach direktem start keine Bildschirme  
 	- ⤷nichts im device manager zu sehen 
 - nach shutdown?
 	- Bildschirme gehen an 
 
 <font color="#ff0000">Jetzt</font> 2026-08-06 22:53 gehen die Bildschirme seit mehreren Stunden. ich musste allerdings wieder von <font color="#ff3d3d">Alpine ridge</font> ⟹ <font color="#7cfc00">Titan ridge</font> <font color="#ff1493">umstellen</font>
 - [ ] was ist memory mbist? Hatte ich angestellt. Wieder aus?
-- [ ] pcie  %% fold %%
+- [ ] pcie  
 	- [ ] ari Support 
 	- [ ] ari enumeration
-- [ ] pci subsystem  %% fold %%
+- [ ] pci subsystem  
 	- [ ] above 4g decoding 
 	- [ ] resize bar support 
 	- [ ] sr-iov support 
-- [ ] apm configuration  %% fold %%
+- [ ] apm configuration  
 	- [ ] restore ac power loss
 	- [ ] power on by pci-e
 	- [ ] power on by rtc
-- [ ] Einstellung für %% fold %%
-	- [ ] pcieex16_2 Mode %% fold %%
-	- [ ] pcieex16_2 4x-1x Switch  %% fold %%
+- [ ] Einstellung für 
+	- [ ] pcieex16_2 Mode 
+	- [ ] pcieex16_2 4x-1x Switch  
 	- ⤷ mit gen3 und 4x scheint es jedenfalls nicht zu funktionieren unter Windows 🤔🤷
 	- Windows bootscreen kommt auf tb Bildschirmen
 	- wieder auf auto stellen?
@@ -1933,7 +1933,7 @@ Wie sieht es mit der obersten Einstellung (<font color="#ff69b4">Alpine ridge</f
 - [ ] verschiedene tb Einstellungen testen 
 - [ ] unkown usb device (set address failed) ergründen 
 - [ ] nvme raid mode
-- [ ] nb config %% fold %%
+- [ ] nb config 
 	- [ ] igfx multi monitor 
 	- [ ] primary video device 
 - [ ] csm (was bedeutet das?)
@@ -1958,12 +1958,12 @@ Wie sieht es mit der obersten Einstellung (<font color="#ff69b4">Alpine ridge</f
 - abgestorbene marone raus und neue einsetzen 
 	- ne scheint noch zu leben
 - [ ] bei shin son hab kido anmelden/vorbei schauen, wann die Training haben 
-- [ ] Turnbeutel in Wäsche  %% fold %%
+- [ ] Turnbeutel in Wäsche  
 
 
 - [ ] letzte Simulationen checken und snapshots machen
-- [ ] französisch aufschreiben  %% fold %%
-- [ ] PC fertig machen  %% fold %%
+- [ ] französisch aufschreiben  
+- [ ] PC fertig machen  
 	- Puuh so nice, dass es geht🥰🥳
 	- [ ] braucht nach dem Neustart halt ein bisschen bis die Bildschirme angehen 🤔
 		- [ ] ⤷was ist der Grund?
@@ -1974,14 +1974,14 @@ Wie sieht es mit der obersten Einstellung (<font color="#ff69b4">Alpine ridge</f
 	- [ ] Bildschirme richtig ausrichten
 	- [ ] Tisch an die Wand rücken
 	- [ ] Tisch aufräumen
-- [ ] Zeug zum zurück schicken bereit machen  %% fold %%
+- [ ] Zeug zum zurück schicken bereit machen  
 	- [ ] brauche ich das 1,5m tb Kabel?
 	- [ ] brauche ich eines der beiden tb⟹dp Kabel?
 - [ ] fraught
 - [ ] yoga
 - [ ] probieren mit knöchel zu tappen, wie das jassy im video gemacht hat
 - [ ] Handydisplay Folie 
-- [ ] schuhe kaufen  %% fold %%
+- [ ] schuhe kaufen  
 	- [ ] über Laufschuhe informieren
 	- [ ] Laufschuhe 
 	- [x] Wanderschuhe 
@@ -1992,18 +1992,18 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 - [ ] Bluetooth box modden 🥰 [sound mod Anleitung](https://olegkutkov.me/2021/02/27/hacking-a-firmware-of-bluetooth-speaker-fm-radio/)
 
 - [ ] usb-c -> dp so verlegen, dass ich den bildschirm gescheit nutzen kann
-- [ ] usb-c > dp mit 3. bildschirm testen, den schonmal hinstellen %% fold %%
-- [ ] laptop mit ubc->dp kabel am bildschirm testen %% fold %%
-- [ ] briefkasten checken nach thunderbolt kabel? %% fold %%
-- [ ] zurück schicken, wenn die docking station am samstag da ist %% fold %%
+- [ ] usb-c > dp mit 3. bildschirm testen, den schonmal hinstellen 
+- [ ] laptop mit ubc->dp kabel am bildschirm testen 
+- [ ] briefkasten checken nach thunderbolt kabel? 
+- [ ] zurück schicken, wenn die docking station am samstag da ist 
 	- [ ] die beiden Usb-c -> Thunderbolt kabel 
 	- [ ] das thunderbolt kabel, wenn es denn im briefkasten sein sollte...
-- [x] weiße Gitarre auf Drop D stimmen  %% fold %%
+- [x] weiße Gitarre auf Drop D stimmen  
 	- [ ] ⤷ dream and the waking 
 		- [ ] Mal nur rythm während dem Melodie part
 		- [ ] bzw jetzt kann ich es sicherlich auch mit 
 	- [x] fraught
-- [ ] schwarze auf D %% fold %%
+- [ ] schwarze auf D 
 	- [ ] countless skies
 	- [ ] from scythe to scepter 
 	- [ ] smoke of many fires
@@ -2011,7 +2011,7 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 - [ ] 3. bildschirm anschließen ⟹ geht momentan nicht...
 - [ ] schneller schwimmen lernen 
 - [ ] cityrad bremse
-- [ ] Fahrradhelm %% fold %%
+- [ ] Fahrradhelm 
 	- [ ] Band einstellen 
 	- [ ] Filz oder Ähnliches auf Klett machen
 - [ ] neuen Fahrradhelm kaufen 
@@ -2026,7 +2026,7 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 - [ ] bot Garten Ausdrucke lesen 
 	- [x] den am Drucker lochen und einheften
 - [x] Papier Müll 
-  %% fold %%
+  
   - proposal
 	- [ ] Verhalten der 1:3 und 1:5 simulationen anschauen...
 	- [ ] was zu PE schreiben
@@ -2154,9 +2154,9 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 - [ ] neuen Kalender für Schule erstellen 
 - [ ] poisson Verteilung Video schauen 
 - [ ] Halterung für Trainings gummies/expander
-	- [ ] wie trainiere ich damit richtig %% fold %%
-- [ ] pod go preset %% fold %%
-	- [ ] auf laptop speichern %% fold %%
+	- [ ] wie trainiere ich damit richtig 
+- [ ] pod go preset 
+	- [ ] auf laptop speichern 
 		- [ ] out
 		- [ ] phones presets
 		- [ ] nach der Anpassung der phones presets diese auch speichern
@@ -2180,12 +2180,12 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 - [ ] Adverb im englischen aufschreiben 
 - [ ] Notizen zur Shadow work nochmal lesen
 - [ ] paper what's active matter lesen 
-- [ ] Simulationen anschauen  %% fold %%
+- [ ] Simulationen anschauen  
 	- [ ] ~={LimeGreen}Simulationen nutzen um neue Erkenntnisse zu beschreiben =~
 	- [ ] Bilder in die Arbeit rein nehmen 
 	- [ ] Erklärungen in den Mails an Benno verwenden 
 	- [ ] eventuell neue Simulationen für 1:10 anstellen 
-- [ ] mal schnell die original Methode implementieren %% fold %%
+- [ ] mal schnell die original Methode implementieren 
 	- [ ] auf 1:3 Daten anwenden 
 	- [ ] mit dem box algo vergleichen 
 - [ ] lao tzu
@@ -2197,11 +2197,11 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 - [ ] [Change your life now](https://youtu.be/pFhMzPxbY4E?is=o7W8uMv3Vc7oasP8) Notizen machen
 - [ ] [fix your adhd morning](https://youtu.be/gsVYI-l_6G8?is=BUHdgIGMxlNq8KT8) was dazu aufschreiben 
 - [ ] personality tabs am laptop fertig lesen und schließen
-- [ ] was ist das nächste macos nach meinem was sind die issues?  %% fold %%
+- [ ] was ist das nächste macos nach meinem was sind die issues?  
 	- [ ] ⤷ updaten
 	- [ ] macOs sequoia: **Fenster-Kacheln:** Verbessertes organisieren von Fenstern durch einfaches Ziehen an den Bildschirmrand.
 	- [ ] sicherheitshalber warten bis nachdem proposal
-- [ ] machine learning %% fold %%
+- [ ] machine learning 
 	- [x] understand forward process
 	- [ ] under stand score function
 	- [ ] read: Feedforward neural network
@@ -2226,7 +2226,7 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- ne lass ich erstmal
 - [ ] check for new mac os update - the next newer than Sonoma
 - [ ] Aritra fragen wie er genau alles in visual studio code eingerichtet hat
-- [ ] emails aufräumen %% fold %%
+- [ ] emails aufräumen 
 	- [ ] jean-lueck
 	- [ ] lukasludwigwalter
 - [ ] ksk app contactless pay notification anstellen 
@@ -2245,11 +2245,11 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 - [ ] Kühlschrank putzen und abtauen
 - [ ] Zeug vor dem Bad wegräumen 
 - [ ] keller Karton Sammlung aufräumen 
-- [ ] powerbank reparieren %% fold %%
+- [ ] powerbank reparieren 
 	- [ ] welche ist die defekte?
 	- [ ] löten 
 
-- Rennrad  %% fold %%
+- Rennrad  
 	- [ ] Lenkerband video schauen 
 	- [ ] Lenkerband 
 	- [ ] fotos machen
@@ -2267,7 +2267,7 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- [ ] zum radelmal und fragen ob meine Sitzposition passt?
 	- [x] am Hügel testen wie es sich fährt 
 	- [x] Fahrradflasche an anderer Stelle anbringen?
-- [ ] Email von letzter Woche an Arooj schreiben  %% fold %%
+- [ ] Email von letzter Woche an Arooj schreiben  
 	- Ne Antwort werde ich eh nicht bekommen.
 		Ich lasse mir noch ein paar Tage.
 
@@ -2282,27 +2282,27 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 			- so wie Arooj es letztes Jahr auch zu mir gesagt hat 11.5.
 
 	- Email an Arooj aus Nachrichten an Leute heraus kopieren, strukturieren und filtern 
-- [x] Waschbecken putzen  %% fold %%
+- [x] Waschbecken putzen  
 	- [x] Bad 
 	- [x] Küche 
 
 ## egal
 - Katrin mair wegen rezwan
-	- hab mit Axel gesprochen: seine Tochter ist an der Viktoria Schule. Dort gibt es vom Förderverein die Möglichkeit, dass Instrumente gestellt werden und der Unterricht kostenlos ist. Was es hier an der BAS nicht gibt %% fold %%
+	- hab mit Axel gesprochen: seine Tochter ist an der Viktoria Schule. Dort gibt es vom Förderverein die Möglichkeit, dass Instrumente gestellt werden und der Unterricht kostenlos ist. Was es hier an der BAS nicht gibt 
 
 # tägliches
 
-## Wohnbereich  %% fold %%
+## Wohnbereich  
 - [ ] Esstisch wischen 
 - [ ] Sofa saugen 
 - [ ] Boden saugen
 - [ ] Boden wischen 
-## Schlafbereich  %% fold %%
+## Schlafbereich  
 - [x] Bettwäsche wechseln 
 - [x] Boden saugen 
 - [x] Klamottenfach aufräumen 
 
-## Küche %% fold %%
+## Küche 
 - [x] Camembert Tomaten Essen machen 
 - Arbeitsplatte
 	- [x] saugen
@@ -2330,14 +2330,14 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- [ ] mit genug Wasser aufkochen 
 	- [ ] etwas abkühlen lassen
 	- [ ] in Dose füllen und in den Kühlschrank 
-## Bad %% fold %%
+## Bad 
 - [x] Bart schneiden
 - [x] Bart Halsregion rasieren
 - [ ] saugen und wischen
 - [ ] Toilette putzen
 - [ ] Toilettendeckel/sitz tauschen 
 - [x] Dusche schrubben 
-## technisches %% fold %%
+## technisches 
 - Obsidian 
 	- [x] text wrapper size in shortcut einbauen 
 		-  <span style="color:red;font-size:120%">test</span>
@@ -2350,12 +2350,12 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- [x] deinstall the old git version in windows 
 		- <span style="color:gold">⟹nicht nötig</span>
 
-## Wäsche, Kleidung und Stoffe %% fold %%
+## Wäsche, Kleidung und Stoffe 
 - [x] Bettwäsche wechseln
 	- [x] Kopfkissen und Bettdecke 
 	- [x] Spannbettlaken 
 - [x] neuen Schlafanzug 
-## sonstiges %% fold %%
+## sonstiges 
 - [x] Kartons wegräumen 
 - [x] wann ist der Vortrag im hessischen Landesmuseum 
 	- war ein toller Vortrag und ich habe Laura kennengelernt 
@@ -2367,7 +2367,7 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 
 
 
-# Masterarbeit %% fold %%
+# Masterarbeit 
 - [x] susceptibility 
 	- [x] L extract
 	- [x] berechnen 
@@ -2382,14 +2382,14 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- [ ] Theorie 
 - [ ] Code fertig aufräumen 
 
-# Gesundheit %% fold %%
+# Gesundheit 
 - [x] beim nächsten Arzt Besuch bei Herrn lojko die Patienten akte wieder mitnehmen 
 ## körperlich
 
 ## mental
 - [x] Notizen zu *why you can't finish simple tasks* machen
 - [x] Notizen zur Kommunikation Friedemann schulz von Thun 
-# Arbeit %% fold %%
+# Arbeit 
 - [ ] mir überlegen was ich anders mache. Lehrer werde ich nicht
 	- [ ] sind zu viele Namen 
 	- [ ] zu viele Persönlichkeiten
@@ -2559,7 +2559,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 	- [x] pw in heylogin eintragen 
 - [x] Outlook task planner zeug eintragen was mir Mischa aufgetragen und nicht selbst schon eingetragen hat 
 - [ ] 
-# Papierkram %% fold %%
+# Papierkram 
 - [x] Zählerstand eintragen 
 	- [x] Mail an Bauverein geschickt 
 	- [x] in den Briefkasten schauen 
@@ -2607,7 +2607,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] neuen Drucker aufbauen 
 - [ ] 
  
-# Ahl %% fold %%
+# Ahl 
 - [ ] nach Granatapfelpflanzen schauen 
 - [ ] Fahrrad auspacken und fahren 
 - [ ] Maronen in den Wald setzen
@@ -2635,7 +2635,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] Holz holen
 - [x] Papa zeigen wie er gerade und ungerade Seiten eines scans merged
 	- hat mit scan Gear viel besser geklappt als mit pdftk
-# wenn ich lust und zeit habe %% fold %%
+# wenn ich lust und zeit habe 
 - [x] Fenster putzen 
 - Carcassonne 
 	- [ ] Eclipse Updaten
@@ -2669,7 +2669,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] Klarspüler clip zurecht schneiden/schleifen 
 	- hat ganz gut geklappt mit der kleinen Akkuflex 
 
-# Nähen, Malen, Basteln und Reparieren  %% fold %%
+# Nähen, Malen, Basteln und Reparieren  
 - [ ] Uhr reparieren 
 - [ ] Chiphalter reparieren 
 	- metall 2 Komponenten Kleber verwenden 
@@ -2709,7 +2709,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x]  Schlafanzughose flicken
 - [x] Jack Wolfskin Schuhe Schnürsenkel reparieren
 - [x] graue hose Knopf reparieren 
-# Pflanzen  %% fold %%
+# Pflanzen  
 - [x] tieferes basin für Lotus 
 - [ ] spät herbst/Winter neue Maronen stratifizieren 
 	- [ ] dafür die Hydrokultur Töpfe nehmen 
@@ -2750,7 +2750,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 	- [ ] 5 tropfen Apfelessig in auf eine halbe Tasse Wasser ⟹ nur dippen 
 	- [ ] Bananenschalen (bio) wasser 24h einweichen 
 - [x] carnivoren umsetzen 
-# Musik %% fold %%
+# Musik 
 
 - [ ] tapping ⟹ romance is dead zu gp üben
 - [ ] ⟹ anasasis (xenophontis)
@@ -2830,13 +2830,13 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] pod go neben sofa stellen und dort an den strom anschließen 
 - [ ] mal ne flying V anschauen 
 	- [ ] ESP SV-STD WH
-# Lesen und Hören %% fold %%
+# Lesen und Hören 
 - [ ] Universum in einem einzigen Atom 
 - [ ] Einführung in die Charakterkunde 
-# Filme, Serien und Dokus  %% fold %%
+# Filme, Serien und Dokus  
 - [x] <span style="color:gold">ghostbusters runterladen</span> 
 - [x] <span style="color:coral">paartherapie S3 runterladen</span> 
-# Alt %% fold %%
+# Alt 
 - [x] zeit stoppen wie lange ich zum Schulgarten gießen brauche 
 	- ⤷~ 30 min 
 - [x] Handyhalterung an Fahrrad anbringen und ne Testfahrt machen 
@@ -2847,11 +2847,11 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 	- sync mit kalender hat jetzt offenbar funktioniert
 	- ![[../../Pasted image 20260807113817.png]]
 
-- [x] obsidian foldings? %% fold %%
-	- [x] wie merkt sich obsidian foldings?  %% fold %%
-		- [x] offenbar in den os spezifischen daten als binary %% fold %%
-		- [x] foldings are saved using localStorage, which means they only exist per individual installation %% fold %%
-	- [x] Wie kann ich es syncen? %% fold %%
+- [x] obsidian foldings? 
+	- [x] wie merkt sich obsidian foldings?  
+		- [x] offenbar in den os spezifischen daten als binary 
+		- [x] foldings are saved using localStorage, which means they only exist per individual installation 
+	- [x] Wie kann ich es syncen? 
 	      - [x] ⤷ <font color="#daa520">plugins?</font>
 		- [x] foldstate?
 			- [x] habe ich jetzt mal installiert, da es anscheinend automatisch das macht, was man mit creases manuell machen muss
@@ -2861,13 +2861,13 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 			- [x] ⤷ ne offenbar muss man die fold markierung händisch setzen, dass ich ist bei foldstate anders.
 			- [x] am Handy installieren? ✅
 		- [x] sync folds?
-- Bauhaus  %% fold %%
+- Bauhaus  
 	- Innenvierkant 
 		- passt nicht ⟹ umtauschen 
 		- gibt im Bauhaus keinen kleineren als 7mm
 - [x] Vierkant im Schulgarten messen 
 	- [x] ⤷ im Hornbach besorgen 
-- [x] essen mit Bohnen fertig kochen  %% fold %%
+- [x] essen mit Bohnen fertig kochen  
 	- [x] Paprika mark
 	- [x] Zitronensaft 
 	- [x] Kreuzkümmel 
@@ -2886,7 +2886,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] Flaschendeckel Dichtung reinigen 
 	- [x] auch andere überprüfen 
 - [x] elias gudwis Hörbuch als mp3 aufs Handy ziehen 
-- Sofa  %% fold %%
+- Sofa  
 	- [x] Decken ausschütteln
 	- [x] ⤷ in die wäsche
 	- [x] schleudern 
@@ -2897,13 +2897,13 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] helle rot töne dem farb muster hinzufügen
 	- [x] bzw überhaupt eine dieser Spalten überarbeiten/hinzufügen, die sind momentan für mich schon extrem nutzlos
 	- [x] wie mache ich das?
-- [x] DISM /Online /Cleanup-Image /RestoreHealth %% fold %%
+- [x] DISM /Online /Cleanup-Image /RestoreHealth 
 	- [x] DISM <font color="#c71585">reparieren</font>
 	- [x] iso <font color="#ff69b4">runterladen</font>
 	- [ ] DISM /Online /Cleanup-Image /RestoreHealth /source:WIM:X:\Sources\Install.wim:1 /LimitAccess
 	- [ ] DISM /Online /Cleanup-Image /RestoreHealth
 	- [ ] <font color="#ff0000">hat nicht funktioniert</font>
-	- [ ] md C:\test\offline  %% fold %%
+	- [ ] md C:\test\offline  
 		DISM.exe /Mount-Wim /WimFile:e:\sources\install.wim /index:2 /MountDir:C:\test\offline /ReadOnly
 		Dism.exe /Online /Cleanup-Image /restoreHealth /source:C:\test\offline /loglevel:4
 - [x] Steinsammlung weg 
@@ -3068,7 +3068,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] jamils Email lesen + Stundenplan abspeichern 
 - [x] to do proposal in andere Datei  
 - [x] Kette fetten 
-- [x] Mischa schreiben: %% fold %%
+- [x] Mischa schreiben: 
 	- [x] noch kein Geld von Februar 
 	- [x] Gehaltsabrechnung dez-feb
 - [x] physalis ausgraben 
@@ -3237,7 +3237,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] Wetterstation Batterien tauschen
 - [x] job news letter deabonnieren
 
-# Wanderung 26-07-11 mit Freddie %% fold %%
+# Wanderung 26-07-11 mit Freddie 
 ## Daten/Infos
 - Treffen
 	- am Hbf in DA 
