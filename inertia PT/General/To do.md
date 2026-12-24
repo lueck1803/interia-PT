@@ -315,7 +315,7 @@
 - [ ] pilze waschen 
 - [ ] Pizza in den Keller 
 - [ ] Entfernungsmesser testen 
-- [ ] Inventur 
+- [x] Inventur 
 - [ ] Äpfel waschen 
 - [ ] Brokkoli 
 - [ ] Keller Schlüsselloch 
