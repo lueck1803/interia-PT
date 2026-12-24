@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] Decken ordentlich
+- [ ] stab wieder auf Klohalter
 - [x] im Aldi Einkaufen
 - [ ] Nähmaschine einpacken 
 - [ ] Pfandflaschen Sammler aufstellen 
