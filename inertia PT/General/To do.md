@@ -314,7 +314,7 @@
 	- scheint nicht zu funktionieren?
 	- da muss man das gitignore hinzufügen, das mag ich nicht
 	- [ ] wieder deinstallieren
-- [x] foldstate raus, sieht hässlich aus
+- [ ] foldstate verwenden, aber ohne creases
 - [x] Maulwurf einscannen
 - [x] im Aldi Einkaufen
 - [ ] Nähmaschine einpacken 
