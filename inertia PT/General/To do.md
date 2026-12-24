@@ -149,7 +149,7 @@
 - Suche dir die Gewohnheit aus die du aufbauen möchtest  
 - finde eine <font color="#00b050">kleinste Version</font> davon, so klein dass du schon <font color="#ffff00">fast lachen</font> musst. 
 - genau das ist deine Startlinie und von dieser Startlinie aus wirst du dich Tag für Tag um winzige Schritte verbessern 
-### 2 - Gemba  %% fold %%
+### 2 - Gemba  
 - <font color="#7cfc00">gehe an den Ort des Geschehens</font>
 - wörtlich: der echte Ort
 - wenn in der Produktion ein Problem auftaucht, dann sitzt du nicht im Büro und spekulierst, sondern gehst an den Ort wo es passiert und beobachtest.
@@ -188,7 +188,7 @@
 		- <font color="#0070c0">Du bleibst eher dran</font>, wenn jemand anders weiß, was du dir vorgenommen hast
 		- Es ist nicht nur ein Gedanke in deinem Kopf, sondern du erzählst nächste Woche, wie es gelaufen ist.
 		- ⤷ motivierter dran zu bleiben
-### 3 - Hansei  %% fold %%
+### 3 - Hansei  
 - <font color="#7cfc00">reflektiere ohne Selbstvorwurf</font>
 - ehrliche Selbstreflexion 
 - man schaut nach den Fehlern ganz nüchtern zurück und fragt:
@@ -210,7 +210,7 @@
 
 - <font color="#ffc000">Rückfall</font> kein Beweis fürs Scheitern, sondern eine <font color="#48d1cc">Information</font>
 
-### 4- Fünf-Warum-Methode  %% fold %%
+### 4- Fünf-Warum-Methode  
 - <font color="#7cfc00">Frag fünfmal nach dem Warum</font> 
 - Wenn bei Toyota ein Fehler auftauchte, dann fragten sie nicht einmal Warum, sondern fünfmal hintereinander. ⟹ immer tiefer, um <font color="#c71585">an die Wurzel</font> zu kommen
 - <u>Gedanke dahinter:</u> die erste Antwort ist selten die ganze Geschichte dahinter
@@ -233,7 +233,7 @@
 	- kannst dir noch so viele App-Sperren einrichten, wenn der eigentliche Antrieb ein unverarbeitetes Problem ist
 	- ⤷ Gehirn sucht sich andere Gewohnheit zum Flüchten
 
-### 5 - Poka-Yoke  %% fold %%
+### 5 - Poka-Yoke  
 - <font color="#7cfc00">Mach Fehler unmöglich</font> - hört sich perfektionistisch an? 🤔
 - Konzept aus der japanischen Fertigung und beschreibt <font color="#00b050">Mechanismen die Fehler von vorneherein verhindern</font>
 	- <font color="#92d050">SIM Karte</font>, die nur in eine Richtung ins Handy passt
@@ -260,7 +260,7 @@
 - ⟹❌ Keine Schwäche 
 	- <font color="#00b0f0">⤷ intelligenteste Form der Stärke</font>
 
-### 6 - Wabi - Sabi   %% fold %%
+### 6 - Wabi - Sabi   
 - <font color="#7cfc00">Das Unvollkommene hat seinen Wert</font>
 - Tiefverankerte Ästhetische Haltung
 - ⤷ <font color="#00b0f0">Die Schönheit erkennen im </font>
@@ -284,7 +284,7 @@
 	- <font color="#ff69b4">schlägt</font> ⚡
 	- <font color="#92d050">perfektes</font> <font color="#ff0000">Nichtstun</font> 😴
 
-### Fazit   %% fold %%
+### Fazit   
 - Verhaltensänderung scheitert selten im Kern an zu wenig Willenskraft im Moment 
 - Sie scheitert daran, dass wir uns überhaupt in die Lage bringen, dauernd gegen uns Selbst kämpfen zu müssen.
 - Leute mit der besten Selbstkontrolle nutzen sie, in dem sie Versuchungen von Vorneherein aus dem Weg räumen
@@ -2292,17 +2292,17 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 
 # tägliches
 
-## Wohnbereich   %% fold %%
+## Wohnbereich   
 - [ ] Esstisch wischen 
 - [ ] Sofa saugen 
 - [ ] Boden saugen
 - [ ] Boden wischen 
-## Schlafbereich   %% fold %%
+## Schlafbereich   
 - [x] Bettwäsche wechseln 
 - [x] Boden saugen 
 - [x] Klamottenfach aufräumen 
 
-## Küche  %% fold %%
+## Küche  
 - [x] Camembert Tomaten Essen machen 
 - Arbeitsplatte
 	- [x] saugen
@@ -2330,14 +2330,14 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- [ ] mit genug Wasser aufkochen 
 	- [ ] etwas abkühlen lassen
 	- [ ] in Dose füllen und in den Kühlschrank 
-## Bad  %% fold %%
+## Bad  
 - [x] Bart schneiden
 - [x] Bart Halsregion rasieren
 - [ ] saugen und wischen
 - [ ] Toilette putzen
 - [ ] Toilettendeckel/sitz tauschen 
 - [x] Dusche schrubben 
-## technisches  %% fold %%
+## technisches  
 - Obsidian 
 	- [x] text wrapper size in shortcut einbauen 
 		-  <span style="color:red;font-size:120%">test</span>
@@ -2350,12 +2350,12 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- [x] deinstall the old git version in windows 
 		- <span style="color:gold">⟹nicht nötig</span>
 
-## Wäsche, Kleidung und Stoffe  %% fold %%
+## Wäsche, Kleidung und Stoffe  
 - [x] Bettwäsche wechseln
 	- [x] Kopfkissen und Bettdecke 
 	- [x] Spannbettlaken 
 - [x] neuen Schlafanzug 
-## sonstiges  %% fold %%
+## sonstiges  
 - [x] Kartons wegräumen 
 - [x] wann ist der Vortrag im hessischen Landesmuseum 
 	- war ein toller Vortrag und ich habe Laura kennengelernt 
@@ -2367,7 +2367,7 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 
 
 
-# Masterarbeit  %% fold %%
+# Masterarbeit  
 - [x] susceptibility 
 	- [x] L extract
 	- [x] berechnen 
@@ -2382,14 +2382,14 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- [ ] Theorie 
 - [ ] Code fertig aufräumen 
 
-# Gesundheit  %% fold %%
+# Gesundheit  
 - [x] beim nächsten Arzt Besuch bei Herrn lojko die Patienten akte wieder mitnehmen 
 ## körperlich
 
 ## mental
 - [x] Notizen zu *why you can't finish simple tasks* machen
 - [x] Notizen zur Kommunikation Friedemann schulz von Thun 
-# Arbeit  %% fold %%
+# Arbeit  
 - [ ] mir überlegen was ich anders mache. Lehrer werde ich nicht
 	- [ ] sind zu viele Namen 
 	- [ ] zu viele Persönlichkeiten
@@ -2559,7 +2559,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 	- [x] pw in heylogin eintragen 
 - [x] Outlook task planner zeug eintragen was mir Mischa aufgetragen und nicht selbst schon eingetragen hat 
 - [ ] 
-# Papierkram  %% fold %%
+# Papierkram  
 - [x] Zählerstand eintragen 
 	- [x] Mail an Bauverein geschickt 
 	- [x] in den Briefkasten schauen 
@@ -2607,7 +2607,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] neuen Drucker aufbauen 
 - [ ] 
  
-# Ahl  %% fold %%
+# Ahl  
 - [ ] nach Granatapfelpflanzen schauen 
 - [ ] Fahrrad auspacken und fahren 
 - [ ] Maronen in den Wald setzen
@@ -2635,7 +2635,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] Holz holen
 - [x] Papa zeigen wie er gerade und ungerade Seiten eines scans merged
 	- hat mit scan Gear viel besser geklappt als mit pdftk
-# wenn ich lust und zeit habe  %% fold %%
+# wenn ich lust und zeit habe  
 - [x] Fenster putzen 
 - Carcassonne 
 	- [ ] Eclipse Updaten
@@ -2669,7 +2669,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] Klarspüler clip zurecht schneiden/schleifen 
 	- hat ganz gut geklappt mit der kleinen Akkuflex 
 
-# Nähen, Malen, Basteln und Reparieren   %% fold %%
+# Nähen, Malen, Basteln und Reparieren   
 - [ ] Uhr reparieren 
 - [ ] Chiphalter reparieren 
 	- metall 2 Komponenten Kleber verwenden 
@@ -2709,7 +2709,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x]  Schlafanzughose flicken
 - [x] Jack Wolfskin Schuhe Schnürsenkel reparieren
 - [x] graue hose Knopf reparieren 
-# Pflanzen   %% fold %%
+# Pflanzen   
 - [x] tieferes basin für Lotus 
 - [ ] spät herbst/Winter neue Maronen stratifizieren 
 	- [ ] dafür die Hydrokultur Töpfe nehmen 
@@ -2750,7 +2750,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 	- [ ] 5 tropfen Apfelessig in auf eine halbe Tasse Wasser ⟹ nur dippen 
 	- [ ] Bananenschalen (bio) wasser 24h einweichen 
 - [x] carnivoren umsetzen 
-# Musik  %% fold %%
+# Musik  
 
 - [ ] tapping ⟹ romance is dead zu gp üben
 - [ ] ⟹ anasasis (xenophontis)
@@ -2830,13 +2830,13 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] pod go neben sofa stellen und dort an den strom anschließen 
 - [ ] mal ne flying V anschauen 
 	- [ ] ESP SV-STD WH
-# Lesen und Hören  %% fold %%
+# Lesen und Hören  
 - [ ] Universum in einem einzigen Atom 
 - [ ] Einführung in die Charakterkunde 
-# Filme, Serien und Dokus   %% fold %%
+# Filme, Serien und Dokus   
 - [x] <span style="color:gold">ghostbusters runterladen</span> 
 - [x] <span style="color:coral">paartherapie S3 runterladen</span> 
-# Alt  %% fold %%
+# Alt  
 - [x] zeit stoppen wie lange ich zum Schulgarten gießen brauche 
 	- ⤷~ 30 min 
 - [x] Handyhalterung an Fahrrad anbringen und ne Testfahrt machen 
@@ -3237,7 +3237,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] Wetterstation Batterien tauschen
 - [x] job news letter deabonnieren
 
-# Wanderung 26-07-11 mit Freddie  %% fold %%
+# Wanderung 26-07-11 mit Freddie  
 ## Daten/Infos
 - Treffen
 	- am Hbf in DA 
