@@ -305,6 +305,7 @@
 	- [ ] zusammen legen
 
 - [ ] Decken ordentlich
+- [ ] 8saiter gp sachen wieder raus werfen
 - [ ] stab wieder auf Klohalter
 - [ ] fertig kochen
 - [x] scrolling plugin mac
