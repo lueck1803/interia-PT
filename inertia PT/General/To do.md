@@ -334,7 +334,7 @@
 	- [ ] schonmal auf session nach der 6 oder 7 saiter ibanez schauen 
 - [x] Spülmaschine ausräumen 
 - [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
-- [ ] ==🟠Kaffeesatz== 
+- [x] ==🟠Kaffeesatz== 
 - [ ] ==🟢Krafttraining== 
 
 - [ ] in annas one drive schauen 
