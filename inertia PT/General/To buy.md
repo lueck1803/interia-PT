@@ -21,11 +21,11 @@
 ## Jetzt
 - Einkaufswagen 
 - [ ] Elmex Gel
-- [ ] Nudeln 
+- [x] Nudeln 
 - [ ] tofu
 - [ ] Hafermilch 
 - [ ] saft
-- [ ] kohl
+- [x] kohl
 - [ ] hummus
 - [x] Äpfel 
 - [x] Toast 
