@@ -23,10 +23,10 @@
 - [ ] Elmex Gel
 - [x] Nudeln 
 - [ ] tofu
-- [ ] Hafermilch 
-- [ ] saft
+- [x] Hafermilch 
+- [x] saft
 - [x] kohl
-- [ ] hummus
+- [x] hummus
 - [x] Äpfel 
 - [x] Toast 
 - [x] Pizza
