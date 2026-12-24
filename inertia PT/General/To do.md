@@ -304,7 +304,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] Decken ordentlich %% fold %%
+- [ ] Decken ordentlich
 	- [ ] test
 - [ ] 8saiter gp sachen wieder raus werfen
 - [ ] stab wieder auf Klohalter
