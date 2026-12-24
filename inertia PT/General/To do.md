@@ -2,13 +2,13 @@
 - regelmäßig den <font color="#00fa9a">Blutdruck</font> messen
 - ohr eincremen /Teebaumöl test
 # Mantra
--  wer am <font color="#92d050">Schlaf spart</font>, <font color="#ff0000">zahlt</font> mit dem <font color="#ff0000">ganzen Tag.</font> %% fold %%
+-  wer am <font color="#92d050">Schlaf spart</font>, <font color="#ff0000">zahlt</font> mit dem <font color="#ff0000">ganzen Tag.</font> 
 	- Schlafquantität 
 	- Schlafqualität
 		- ⟹ genug Tiefschlafphasen: Erholung
 		- ⟹ genug REM Schlafphasen: emotionale Verarbeitung 
 			- ⤷ wobei mich die <font color="#fac08f">Träume</font>, <font color="#b2a2c7">gerade die kurz</font> vor <font color="#c71585">dem Aufwachen</font>, so sehr <font color="#daa520">benebeln</font>
-## oberste Priorität: %% fold %%
+## oberste Priorität: 
 - wenn es mir <font color="#ff0000">schlecht</font> / <font color="#e36c09">komisch</font> geht ⟹ <font color="#c71585">ohne Ablenkung</font> <font color="#7cfc00">raus gehen</font> 
 	- spazieren 
 	- balancieren 
@@ -102,7 +102,7 @@
 	- ich möchte mit meinem Näheprojekt beginnen 
 	- ich möchte nadines Socken fertig machen 
 	- ich möchte unter Leute gehen 
-## was will ich lassen  %% fold %%
+## was will ich lassen  
 - mich über zu erklären 
 - mich zu rechtfertigen 
 - das Gefühl zu haben auf alles antworten zu müssen
@@ -110,14 +110,14 @@
 - mich von Anderen stressen lassen 
 - ständig etwas hören oder schauen 
 
-## wie will ich sein  %% fold %%
+## wie will ich sein  
 - ich möchte die Sinne beieinander haben
 - von meinen Emotionen und meinem Körper im Griff gehalten werden
 
-## was will ich tun %% fold %%
+## was will ich tun 
 - Knoten lernen und üben
 
-## <font color="#ffc000">Wie schaffe ich es immer aroused zu sein?</font> %% fold %%
+## <font color="#ffc000">Wie schaffe ich es immer aroused zu sein?</font>
 - Angst 
 - Sport 
 - guter Schlaf 
@@ -129,7 +129,7 @@
 - frische Luft %% fold %%
 - mich und mein Leben im Griff haben %% fold %%
  %% fold %%
-## japanische 1-Minutenregel %% fold %%
+## japanische 1-Minutenregel 
 ### 1 - Kaizen
 - <font color="#7cfc00">jeden Tag ein kleiner Schritt </font>
 - wortwörtlich: Veränderung zum Besseren 
@@ -2829,10 +2829,9 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 # Lesen und Hören
 - [ ] Universum in einem einzigen Atom 
 - [ ] Einführung in die Charakterkunde 
-# Filme, Serien und Dokus %% fold %%
-- [x] <span style="color:gold">ghostbusters runterladen</span> %% fold %%
-- [x] <span style="color:coral">paartherapie S3 runterladen</span> %% fold %%
- %% fold %%
+# Filme, Serien und Dokus 
+- [x] <span style="color:gold">ghostbusters runterladen</span> 
+- [x] <span style="color:coral">paartherapie S3 runterladen</span> 
 # Alt
 - [x] zeit stoppen wie lange ich zum Schulgarten gießen brauche 
 	- ⤷~ 30 min 
