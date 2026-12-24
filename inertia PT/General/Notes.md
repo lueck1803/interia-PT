@@ -238,7 +238,6 @@ Ich habe zu Beginn Lehramt an Gymnasium mit den Fächern Mathematik und Physik s
 
 Nachdem ich im letzten Jahr bis Februar diesen Jahres in der IT gearbeitet habe, bin ich seit Anfang März wieder als Vertretungskraft aktiv, da sich bei mir das Bewusstsein gefestigt hat, dass ich im Bereich der Kinder- und Jugendpädagogik meine Stärken und meine Persönlichkeit sehr gut entfalten und am wirksamsten einsetzen kann.  
 Momentan bin ich vorwiegend an der Bernhard-Adelung-Schule (BAS) eingesetzt. 
-
 In meiner Jugend war ich in der katholischen Gemeinde, sowie in Schauspielvereinen meines Geburtsorts sehr aktiv, habe dort Gruppenleiterkurse belegt und war als Obermessdiener, Ferien- und Zeltlagerbetreuer in der Kinder- und Jugendbetreuung eingebunden.
 
 In meiner Freizeit bin ich seit 2022 im Chor der Mathematik Fachschaft aktiv, beteilige mich an den Musikabenden der Fachschaft Physik  und Mathematik und musiziere an verschiedensten Instrumenten mit Freunden in verschiedensten Musik Genres.
@@ -263,12 +262,20 @@ I look forward to your reply.
 Kind regards 
 Lukas Walter 
 # Nachrichten an Leute
+## 2026-12-24 Arthur 
+Ich werde wohl nach ner 7 saiter oder bariton Gitarre Ausschau halten. 
 
-Hier ein für die Verhältnisse extrem kurzer Song. ( viele sind so ~10 min)
+7 saiter auch mit fanned frets. Das gefällt mir schon. 
 
-Da geht es eigentlich nur um das Sweep Picking ab 0:15, das hört sich ein bisschen nach Keyboard an, ist aber Gitarre.
+Der Sprung zur 8 saiter macht wohl viel am scaling (mensur), Saitenstärke, den pick ups und dem gesamt Setup aus. 
 
-Muss ich mal wieder üben, wenn ich wieder die Muse dazu haben.
+Beim spielen hab ich auch festgestellt dass ich die 7. Saite schon sehr nützlich finde. 
+Gute chords und es klingt gut. 
+Ist nicht so matschig. 
+
+Bei 7saitern gibt's dann auch gut passende dünne Saiten Sätze. 
+War mir jetzt doch schon etwas zu hart. Wobei es ging. Bespielbarkeit ist ja schon geil. Die dickeren Sätze klingen dann aber auch metallischer
+
 ## 2026-12-16
 
 Super lustig dass mich die Kunstlehrerin die auf der Weihnachtsfeier mit mir gequatscht mich anruft dass ich ihrer Klasse sagen soll, dass sie später kommt und sie vor dem Kunstraum warten sollen😅
