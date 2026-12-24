@@ -306,7 +306,7 @@
 
 - [ ] Decken ordentlich
 - [ ] stab wieder auf Klohalter
-- [ ] scrolling plugin mac
+- [x] scrolling plugin mac
 - [x] creases raus
 	- [ ] auch am Mac
 - [x] fold sync testen
