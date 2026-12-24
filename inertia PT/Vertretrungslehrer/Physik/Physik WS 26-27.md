@@ -2,15 +2,15 @@
 	- ![[quadratinch-quadratcm.png]]
 	- ![[physik_für_etit-Einheiten umrechnen.png]]
 
-# to do %% fold %%
+# to do 
 - 10er 
 	- [ ] u-rohr manometer experiment. Druck in verschiedenen Etagen berechnen
 	- [ ] Vakuum experiment: Otto von Guericke, Magdeburger Halbkugeln. Muss mir ne gute Pumpe besorgen...
-# <font color="#8db3e2">8a</font> Lisa-Marie Rohr (roh) %% fold %%
-## 2026-08-17 %% fold %%
+# <font color="#8db3e2">8a</font> Lisa-Marie Rohr (roh) 
+## 2026-08-17 
 - [ ] <font color="#ff69b4">Blitzlichtrunde</font> - aber selbstständig
 - [ ] Fahrplan bis Herbstferien
-- [ ] Einheiten umrechnen? ⟹ dann mach ich das nicht mit denen in Mathe %% fold %%
+- [ ] Einheiten umrechnen? ⟹ dann mach ich das nicht mit denen in Mathe 
 - [ ] Arbeitsblatt zur Radtour etc
 - [ ] Was ist ein Vektor
 
@@ -24,7 +24,7 @@
 - Inhalt der nächsten Stunden anschreiben
 - Aufgaben aus dem Denksportphysik
 ## 2026-08-12
-- da ich die klasse Dienstag schon in Mathe hatte, brauchen wir ja keine Vorstellungsrunde mehr %% fold %%
+- da ich die klasse Dienstag schon in Mathe hatte, brauchen wir ja keine Vorstellungsrunde mehr 
 - Auch <font color="#ff69b4">Blitzlichtrunde</font> in Physik machen - Wer war deren Lehrer?
 
  1. Heute ist Sonnenfinsternis
@@ -176,7 +176,7 @@
 - Basiswissen aufbauen:
 	- Was ist das Denkprinzip der Naturwissenschaften und insbesondere der Physik?
 		- Physikalische Begriffsbildung gegenüber Alltagsvorstellungen
-	- Größenordnung %% fold %%
+	- Größenordnung 
 	- Physikalische Größen und ihre Einheiten
 	- Einheitenumrechnen
 	- Was ist ein Vektor?
@@ -186,10 +186,10 @@
 		- mal euren Kopf ausleeren, was ihr für Begriffe im Kopf habt
 	- newtonsche Axiome
 	- Wirkung von Kräften - Scheinkräfte
-		- dazu videos zeigen %% fold %%
+		- dazu videos zeigen 
 		- und etwas alltags erleben durchsprechen
 		- Ich fahre mit einem Auto in die Kurve
-		- Corrioliskraft %% fold %%
+		- Corrioliskraft 
 	- Federwirkung - Schwingung
 		- Hookesches Gesetz
 	- Kräfte als Vektoren
@@ -237,7 +237,7 @@
 		- $\pu{ 64cm }=\pu{ 64 \cancel{cm} } \cdot \frac{\pu{ 1in }}{\pu{ 2.54\cancel{cm} }}= \frac{64}{2.54}\pu{ in }=\pu{ 25.19685 in }$
 	- Aufgabe: 
 	  55 miles per hour $\pu{ 55 mi//h}$ in $\pu{ km//h }$ und $\pu{ m//s }$ 
-		- $1~\mathrm{inch} =2.54~\mathrm{ cm}$  %% fold %%
+		- $1~\mathrm{inch} =2.54~\mathrm{ cm}$  
 		- $\pu{ 1mi }=\pu{ 5280 ft }$
 		- $\pu{ 1ft }=\pu{ 12in }$
 		- $\pu{ 1m }=\pu{ 100cm }$
@@ -347,13 +347,13 @@ $1s^2\quad 2s^2\; 2p^6 \quad3s^2\;3p^6 \;3d^{10}\quad4s^1$
 
 
 # Kräfte
-- wir verwenden umgangssprachliche Begriffe, um Vorgänge oder Objekte zu beschreiben. Dadurch kann es Missverständnisse geben und redet eventuell über etwas meint aber etwas ganz anderes %% fold %%
+- wir verwenden umgangssprachliche Begriffe, um Vorgänge oder Objekte zu beschreiben. Dadurch kann es Missverständnisse geben und redet eventuell über etwas meint aber etwas ganz anderes 
 - ⤷ versuchen sie präzisier auszudrücken
 - Worum geht es in der physik?
 	- Vorgänge und Gesetzmäßigkeiten möglichst zu isolieren und sie so einfach wie möglich darzustellen
 	- unwichtige Dinge wegzulassen
 	- Abschätzungen zu treffen
-	- Ist etwas Plausibel? %% fold %%
+	- Ist etwas Plausibel? 
 	- In Größenordnungen zu Denken
 - In der Physik und den Naturwissenschaften überhaupt geht es häufig darum sich möglichst präzise und differenziert auszudrücken.
 	- differenziert meint, dass man versucht Abgrenzungen zu Dingen zu machen die man nicht meint
@@ -534,7 +534,7 @@ Nehmen wir jetzt mal an, wir hätten im Fass keinen Gegendruck, also perfektes V
 
 $$
 p_{\text{außen}}-p_{\text{innen}}=\frac{F_{\text{Luft$\rightarrow$Fass}}}{A_{\text{Oberfläche-Fass}}}
-$$ %% fold %%
+$$ 
 Wir nehmen an, dass $p_{\text{innen}}=\pu{ 0Pa }$ ist. Das Fass hat die Form eines Zylinders, dessen Oberfläche ergibt sich aus der Fläche des Deckels, des Bodens und der Mantelfläche. Der Deckel und der Boden haben die Form eines Kreis und der Mantel hat die Form eines Rechtecks mit einer Seitenlänge, die der Höhe des Fass entspricht und einer Seitenlänge die dem Umfang des Kreis entspricht.
 $$
 O_{\text{Zylinder}}= 2\cdot A_{\text{Kreis}} + A_{\text{Zylindermantel}}
@@ -606,7 +606,7 @@ Auf der Oberfläche des Fass lastest also ungefähr eine Masse von $21,6$ Tonnen
 		- $\frac{F_{\text{ein}}}{A_{\text{ein}}}=\frac{F_{aus}}{A_{aus}}$
 		- ![[../../../Pasted image 20260819012216.png]]
 		- ![[../../../Pasted image 20260826010231.png]]
-		- ![[../../../Pasted image 20260826010249.png]] %% fold %%
+		- ![[../../../Pasted image 20260826010249.png]] 
 		- ![[../../../Pasted image 20260826010303.png]]
 		- ![[../../../Pasted image 20260826010318.png]]
 		- ![[../../../Pasted image 20260826010356.png]]
@@ -619,18 +619,18 @@ Auf der Oberfläche des Fass lastest also ungefähr eine Masse von $21,6$ Tonnen
 		- $p(h)=p_{0}+\rho \cdot g\cdot h$
 		- Beim Bau von Staudämmen
 	- Medizin:
-		- Blutdruck %% fold %%
-		- Herzkreislauf %% fold %%
+		- Blutdruck 
+		- Herzkreislauf 
 		- ![[../../../Pasted image 20260819012752.png]]
 	- Sanitär
-		- ![[../../../Pasted image 20260819013100.png]] %% fold %%
+		- ![[../../../Pasted image 20260819013100.png]] 
 	- Atmosphäre
-		- hier handelt es sich um ein Gas, was kompressibel ist. ja.... wasser und auch stahl ist kompressibel xD...  %% fold %%
-		- Aber unter den natürlich auftretenden Bedingungen hat das eine klar bemerkbaren effekt: exponential funktion - barometrische höhenformel %% fold %%
-	- Schiffe die Schwimmen %% fold %%
-		- archimedisches prinzip %% fold %%
-		- ![[../../../Pasted image 20260819012547.png]] %% fold %%
-		- ![[../../../Pasted image 20260819012601.png]] %% fold %%
+		- hier handelt es sich um ein Gas, was kompressibel ist. ja.... wasser und auch stahl ist kompressibel xD...  
+		- Aber unter den natürlich auftretenden Bedingungen hat das eine klar bemerkbaren effekt: exponential funktion - barometrische höhenformel 
+	- Schiffe die Schwimmen 
+		- archimedisches prinzip 
+		- ![[../../../Pasted image 20260819012547.png]] 
+		- ![[../../../Pasted image 20260819012601.png]] 
 		- ![[../../../Pasted image 20260819012618.png]]
 		- ![[../../../Pasted image 20260819012712.png]]
 	- Kommunizierende Röhren
@@ -653,7 +653,7 @@ Auf der Oberfläche des Fass lastest also ungefähr eine Masse von $21,6$ Tonnen
 	- -> wir bauen uns einen U-rohr manometer
 	- Reifendruck
 	- ![[../../../Pasted image 20260819012303.png]]
-	- ![[../../../Pasted image 20260819012330.png]] %% fold %%
+	- ![[../../../Pasted image 20260819012330.png]] 
 - Kapillare
 	- pflanzen
 	- Bäume mit negativen Drücken
@@ -667,20 +667,20 @@ Auf der Oberfläche des Fass lastest also ungefähr eine Masse von $21,6$ Tonnen
 
 - schul.cloud Einladungscode anschreiben
 
-- Breite x Höhe x Tiefe (B x H x T) %% fold %%
+- Breite x Höhe x Tiefe (B x H x T) 
 
-<u>Lösung der Aufgabe 2:</u> %% fold %%
-- Dichte $\rho=\frac{m}{V}$, $[\rho]=\pu{\frac{kg}{m ^3}}$ %% fold %%
-- $m_{\text{Abrissbirne}}=\rho_{\text{Eisen}}\cdot V_{\text{Abrissbirne}}$ %% fold %%
-- Dichte von Eisen recherchieren: $\rho_{\text{Eisen}}=\pu{7,87 \frac{g}{cm^3}  }$ %% fold %%
-- Volumen der Abrissbirne: Wir nehmen die Formel für das Volumen einer Kugel: $V_{\text{Kugel}}=\frac{4}{3}\pi r^{3}$ %% fold %%
-- Einheit des Volumens: $[V]=\pu{ m^3 }$ %% fold %%
-  Da hier der Radius $r=\pu{ 18cm }$ ist, ist die Einheit des Volumens $[V]=\pu{cm\cdot cm\cdot cm}=\pu{cm^3}$ %% fold %%
-- $m_{\text{Abrissbirne}}=\rho_{\text{Eisen}}\cdot V_{\text{Abrissbirne}}$ %% fold %%
-- $=\rho_{\text{Fe}}\cdot V_{\text{Kugel}}$ %% fold %%
-- $=\rho_{\text{Fe}}\cdot \frac{4}{3}\pi r^{3}$ %% fold %%
-- $=\frac{4}{3}\pi \cdot \pu{7,87 \frac{g}{\cancel{ cm^3 }}  }\cdot (\pu{ 18\cancel{ cm } })^{3}$ %% fold %%
-- $=\pu{192256g  }\approx\pu{192,26kg  }$ %% fold %%
+<u>Lösung der Aufgabe 2:</u> 
+- Dichte $\rho=\frac{m}{V}$, $[\rho]=\pu{\frac{kg}{m ^3}}$ 
+- $m_{\text{Abrissbirne}}=\rho_{\text{Eisen}}\cdot V_{\text{Abrissbirne}}$ 
+- Dichte von Eisen recherchieren: $\rho_{\text{Eisen}}=\pu{7,87 \frac{g}{cm^3}  }$ 
+- Volumen der Abrissbirne: Wir nehmen die Formel für das Volumen einer Kugel: $V_{\text{Kugel}}=\frac{4}{3}\pi r^{3}$ 
+- Einheit des Volumens: $[V]=\pu{ m^3 }$ 
+  Da hier der Radius $r=\pu{ 18cm }$ ist, ist die Einheit des Volumens $[V]=\pu{cm\cdot cm\cdot cm}=\pu{cm^3}$ 
+- $m_{\text{Abrissbirne}}=\rho_{\text{Eisen}}\cdot V_{\text{Abrissbirne}}$ 
+- $=\rho_{\text{Fe}}\cdot V_{\text{Kugel}}$ 
+- $=\rho_{\text{Fe}}\cdot \frac{4}{3}\pi r^{3}$ 
+- $=\frac{4}{3}\pi \cdot \pu{7,87 \frac{g}{\cancel{ cm^3 }}  }\cdot (\pu{ 18\cancel{ cm } })^{3}$ 
+- $=\pu{192256g  }\approx\pu{192,26kg  }$ 
 - ⤷ im letzten Schritt wurde auf die 2te Nachkommastelle gerundet.
 
 <u>Gleichung umstellen:</u>
@@ -692,11 +692,11 @@ Folgende Gleichung soll nach $x$ umgestellt werden
 - Beim Teilen Distributivgesetz beachten, deshalb ist es sinnvoll Brüche zu verwenden, denn $({\color{green}+}y{\color{green}-b}){\color{orange}:m} {\color{red}\ne}{\color{orange}m:}({\color{green}+}y{\color{green}-b})$
 - $\frac{{\color{green}+}y{\color{green}-b}}{\color{green}m}=x \quad$
 # Handout
-## 8te  %% fold %%
+## 8te  
 ### Worum geht es in der Physik? (nochmal Video von dem russischen Prof schauen)
 [Physiker lösen keine Gleichungen](https://www.youtube.com/watch?v=O-YXXxFaIwI&list=PL1u-zzk6SurZrva064nEiJX8-IFb5cNd7&index=53)
 - Modellierung
-	- es geht nicht um Formeln, Formeln sind das stark reduzierte Ergebnis des Modells in Form der Sprache der Mathematik %% fold %%
+	- es geht nicht um Formeln, Formeln sind das stark reduzierte Ergebnis des Modells in Form der Sprache der Mathematik 
 - UNwichtiges weglassen
 	- ⤷ damit das Wichtige übrig bleibt
 	- ⤷ "Wichtig" hängt immer von Situation und dem Problem ab
@@ -730,23 +730,23 @@ Die Amerikaner geben ihre Körpergrößen halt in foot und inch an. Da sagt man 
 - Zeitpunkt:
 	- $t_{0}=$ 10:30 Uhr (Startzeitpunkt oder Anfangswert- wird häufig mit 0 angegeben)
 	- $t_{1}=\pu{ 5min }$ dieser Zeitpunkt ist relativ zum Startzeitpunkt
-	- $t_{2}= \pu{ 23 min }$ %% fold %%
-	- $t_{\text{End}}=\pu{ 5h 30 min }$  %% fold %%
-- Zeitdifferenz: %% fold %%
-	- $\Delta t_{2-1}=t_2-t_{1}= \pu{ 23min } - \pu{ 5min }=\pu{ 18 min }$  %% fold %%
-	- $\Delta$ markiert eine Differenz. Gilt auch für Geschwindigkeiten %% fold %%
+	- $t_{2}= \pu{ 23 min }$ 
+	- $t_{\text{End}}=\pu{ 5h 30 min }$  
+- Zeitdifferenz: 
+	- $\Delta t_{2-1}=t_2-t_{1}= \pu{ 23min } - \pu{ 5min }=\pu{ 18 min }$  
+	- $\Delta$ markiert eine Differenz. Gilt auch für Geschwindigkeiten 
 - Momentangeschwindigkeit:
 	- $v_{1} = \pu{ 21 \frac{km}{h} }$ 
 - Durchschnittsgeschwindigkeit:
 	- $\overline{v}_{1}=\pu{ 8 \frac{km}{h} }$
 - Notation der Einheit bei einer bestimmten Aufgabenstellung separat von Zahlenwerten:
-	- $[v]=\pu{ \frac{km}{h} }$ %% fold %%
+	- $[v]=\pu{ \frac{km}{h} }$ 
 - Geschwindigkeit als Vektor:
 	- Im Alltag geben wir Geschwindigkeiten meistens als Durchschnittsgeschwindigkeit und nicht als Momentangeschwindigkeit an.
 	- Bei der Beschreibung von physikalischen Problem ist es sinnvoll Geschwindigkeiten zu einem 
-		- gewissen Zeitpunkt %% fold %%
-		- und mit der Aufteilung der Komponenten entlang gewisser Richtungen anzugeben %% fold %%
-		- ⤷ Warum? Da man die verschiedenen Richtungen x und y oder entlang des Radius oder tangential zur Kreisbewegung, separat betrachten kann %% fold %%
+		- gewissen Zeitpunkt 
+		- und mit der Aufteilung der Komponenten entlang gewisser Richtungen anzugeben 
+		- ⤷ Warum? Da man die verschiedenen Richtungen x und y oder entlang des Radius oder tangential zur Kreisbewegung, separat betrachten kann 
 	- Dazu dienen Vektoren:
 		- $\vec{v}_{1}=\begin{pmatrix}v_{x}\\ v_{y}\end{pmatrix}=\begin{pmatrix}2\\ 5\end{pmatrix} \pu{ m/s }$ 
 		- Dies bedeutet, dass die Geschwindigkeit zum Zeitpunkt 1, in x-Richtung $\pu{ 2 m/s }$ und in y-Richtung $\pu{ 5 m/s }$ war.

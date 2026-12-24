@@ -2,7 +2,7 @@
 - [x] fön (falls im Aldi )
 	- yay, der ist mega
 - [ ] halloween kostüm
-- [ ] Bügelbrettbezug %% fold %%
+- [ ] Bügelbrettbezug 
 # Stadt
 - [ ] Elmex Gel
 - [ ] schicke jacke

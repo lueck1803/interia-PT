@@ -34,5 +34,6 @@
   "callout-copy-buttons",
   "copy-inline-code",
   "easy-copy",
-  "foldstate"
+  "creases",
+  "sync-folds"
 ]

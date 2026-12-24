@@ -2,7 +2,7 @@
 - [x] Dropbox Link verkürzen 
 	- Physik 10 Material: https://short-url.cc/Physik10Material
 	- Physik Literatur: https://short-url.cc/PhysikLiteratur
-	- Physik 8 Material: https://short-url.cc/Physik8 %% fold %%
+	- Physik 8 Material: https://short-url.cc/Physik8 
 	- Mathe 8 Material: https://short-url.cc/Mathe8
 
 # Prüfungsbestimmungen 
@@ -211,14 +211,14 @@ B3Rnh@Rd
 	- versucht Konflikte zu deeskalieren
 	- Unterstützt euch gegenseitig
 	- versucht bei frau Rothemayer etwas kooperativer umzugehen.
-		- sie ist nunmal nicht so flexibel %% fold %%
+		- sie ist nunmal nicht so flexibel 
 		- sie hat ihre festgefahrenen Muster ⟹ einfach akzeptieren und mit machen, umso schneller geht es vorbei
 	- Lautstärke in der Klasse
 	- Trinken und Toilettengänge: 
 		- möglichst in den Pausen
 		- nacheinander 
 		- maximal zu zweit
-		- ~={DeepPink}Namen an die Tafel schreiben -> danach wegwischen!=~ damit es für alle klar ist %% fold %%
+		- ~={DeepPink}Namen an die Tafel schreiben -> danach wegwischen!=~ damit es für alle klar ist 
 		- wenn ihr gehen wollt, dann
 			- kurz auf die Tafel schauen, ist die Person da?
 			- wenn ja, dann mir bescheid geben, dass ihr gehen wollt, dann dürft ihr in der Regel auch ohne Diskussion gehen
@@ -233,20 +233,20 @@ B3Rnh@Rd
 	- möglichst energieeffizient
 - sich gegenseitig zuhören. und versuchen die position des anderen so ~={LawnGreen}positiv wie möglich=~ auszulegen
 - ⤷ gilt insbesondere auch für meine Aussagen und Erklärungen beispielsweise ~={RedRed}Opfer Aussage bzgl Sara=~ (~={DeepSkyBlue}Sara vorher fragen, ob ich das ansprechen darf=~)
- %% fold %%
-- massin kam wegen des streiks 40 min zu spät, er musste von Kranichstein laufen  %% fold %%
-- finnlay und glordi haben gefehlt  %% fold %%
- %% fold %%
-## GL %% fold %%
+ 
+- massin kam wegen des streiks 40 min zu spät, er musste von Kranichstein laufen  
+- finnlay und glordi haben gefehlt  
+ 
+## GL 
 - andrej und burak haben mich unterstützt
- %% fold %%
-- Das ist der Sitzplan.  %% fold %%
-  ![[Soziale_Interaktion/6b-Sitzplan-Verlauf.jpg]] %% fold %%
- %% fold %%
-	Andrej und eine Person saßen auf dem Platz wo laut Sitzplan nur Yazen sitzen sollte. %% fold %%
- %% fold %%
+ 
+- Das ist der Sitzplan.  
+  ![[Soziale_Interaktion/6b-Sitzplan-Verlauf.jpg]] 
+ 
+	Andrej und eine Person saßen auf dem Platz wo laut Sitzplan nur Yazen sitzen sollte. 
+ 
 	Die habe ich dann auf ihre Plätze versetzt.
- %% fold %%
+ 
 	Andrej ist ohne Stuhl zu seinem Platz gegangen.
 
 	Die andere Person hat ihren Stuhl mitgenommen und dabei über den Boden geschleift, statt ihn hochzuheben.
@@ -352,7 +352,7 @@ In dem Satz **"Das Mädchen kümmert sich um das Pony."** steht **"Pony"** im **
 - **Akkusativ:** _das Pony_ (Objekt, z. B. _"Sie streichelt das Pony."_)
 ##### 6. *Wir fahren mit dem Schiff zu einer Insel*
 In dem Satz _"Wir fahren mit dem Schiff zu einer Insel"_ steht das Wort "Insel" im **Dativ**. [1](https://www.verbformen.de/deklination/substantive/Insel.htm), [2](https://berlinoschule.com/prepositions-of-time-and-place/)
- %% fold %%
+ 
 Hier sind die grammatikalischen Gründe:
 
 - **Präposition:** Das Wort "zu" ist eine feste Dativpräposition. Sie verlangt immer den dritten Fall (Wem-Fall).
@@ -373,15 +373,15 @@ In dem Satz **"Ich helfe der Mutter bei der Hausarbeit."** stehen die Wörter wi
 
 - **"der Mutter"** → **Dativ**
 - **"der Hausarbeit"** → **Dativ**
- %% fold %%
+ 
 ###### Warum?
 
 Das Verb **"helfen"** verlangt immer den **Dativ** für die Person, der geholfen wird.
- %% fold %%
+ 
 - **"der Mutter"** ist das **indirekte Objekt** (Dativobjekt), also die Person, der geholfen wird.
 
 Die Präposition **"bei"** verlangt ebenfalls den **Dativ**.
- %% fold %%
+ 
 - **"der Hausarbeit"** ist das **Objekt der Präposition "bei"** und steht daher auch im Dativ.
 
 In dem Satz „Ich helfe der Mutter bei der Hausarbeit“ stehen beide Wörter ==im **Dativ** (dem 3. Fall)==. [1](https://www.grundschulkoenig.de/die-4-faelle/?srsltid=AfmBOopWSYOGbQjmONILAl0plv-lYIQnqhNzW1FfYqsGWdHuNR1LBg-C)
@@ -390,7 +390,7 @@ In dem Satz „Ich helfe der Mutter bei der Hausarbeit“ stehen beide Wörter =
 - **der Hausarbeit**: Der Dativ wird durch die Präposition „bei“ ausgelöst, auf die immer der Dativ folgt (Frage: _Bei was_ / _Bei wem_ helfe ich?). [1](https://www.studienkreis.de/deutsch/vier-faelle-kasus-bestimmen/), [2](https://www.elternwissen.com/erziehung-entwicklung/trotzphase/dativ-oder-genitiv-die-vier-faelle-ihrem-kind-richtig-erklaeren/), [3](https://www.perfekt-deutsch.de/wissen/kasus/), [4](https://www.grammatikdeutsch.de/html/falle-info.html), [5](https://www.grundschulkoenig.de/die-4-faelle/?srsltid=AfmBOopWSYOGbQjmONILAl0plv-lYIQnqhNzW1FfYqsGWdHuNR1LBg-C)
 
 - **Nominativ (Wer-Fall)**: _Wer_ hilft hier? → Ich
-- **Akkusativ (Wen-Fall)**: Kommt in diesem Satz nicht vor %% fold %%
+- **Akkusativ (Wen-Fall)**: Kommt in diesem Satz nicht vor 
 
 ##### 9. *Peter sortiert die Briefmarken in sein Album.*
 ==In dem Satz „Peter sortiert die Briefmarken in **sein Album**“ stehen die Substantive in folgenden Fällen:==
@@ -406,14 +406,14 @@ In dem Satz „Ich helfe der Mutter bei der Hausarbeit“ stehen beide Wörter =
 ---
 
 ### Warum?
- %% fold %%
+ 
 Das Verb **"helfen"** verlangt immer den **Dativ** für die Person, der geholfen wird.
 
-- **"der Mutter"** ist das **indirekte Objekt** (Dativobjekt), also die Person, der geholfen wird. %% fold %%
+- **"der Mutter"** ist das **indirekte Objekt** (Dativobjekt), also die Person, der geholfen wird. 
 
 Die Präposition **"bei"** verlangt ebenfalls den **Dativ**.
 
-- **"der Hausarbeit"** ist das **Objekt der Präposition "bei"** und steht daher auch im Dativ. %% fold %%
+- **"der Hausarbeit"** ist das **Objekt der Präposition "bei"** und steht daher auch im Dativ. 
 #### 26-05-21
 Personalpronomen in den Vier Fällen
 ![[Images/BAS/Deu/Personalpronomen.jpg]]
@@ -479,45 +479,45 @@ Handschriftliche Anmerkung:
 **Kurzform passt wunderbar im Kasten unter: 3. Fall**
 <u>sg:</u> der/das -> dem       die    -> der
 <u>pl:</u> die -> den +n
- %% fold %%
+ 
 ~={Gold}Akkusativ=~
 <u>sg:</u> der -> den 
- %% fold %%
+ 
 in den anderen Fällen bleibt der Artikel erhalten
  
 #### 26-05-04
-- Begrüßung %% fold %%
+- Begrüßung 
 - Anwesenheit
 - Märchen habt ihr gemacht und auch dazu eins selbst geschrieben. 
 	- Ich Möchte mal einige hören, wer es mir vorträgt, bekommt ein bonus eingetragen 
 - Blätter zeigen lassen, die zuletzt in Deutsch gemacht wurden
 - paul D:
 	- Seite 93 Aufgabe 1
-	- Seite 95 Aufgabe 2 %% fold %%
+	- Seite 95 Aufgabe 2 
 	- Seite 96 Alle Aufgaben
 	- Seite 97 Aufgabe 7
 - das Buch was die Klasse nutzt ist älter
 - Meros Sammlung: die ersten 4 Seiten 20 mal kopieren
- %% fold %%
+ 
 - gemacht: 
 	- 211 nr 5
 	- 212 nr 1+2
 	-  Rest Hausaufgabe 
 - Mitarbeit:
 	- noble, sara, daisy, ömer, lisa marie gut
-	- hasenat und sherin haben hefte draußen gehabt, haben aber nichts gemacht  %% fold %%
+	- hasenat und sherin haben hefte draußen gehabt, haben aber nichts gemacht  
 	- rest Katastrophe:
 		- finlay: bewirft mich und andere 
 		- anas
 		- rayan und glordi bewerfen delsa
 		- massin, finlay und rayan sind am Fenster und rufen Beleidigungen 
 
-#### Bisher %% fold %%
+#### Bisher 
 - Märchen:
 	- es wurde eins selbst geschrieben in der Gruppe
 	- Dazu ~={red}Klassenarbeit=~
-	- ⤷ also noch eine ~={MediumTurquoise}Klassenarbeit offen=~ %% fold %%
-- ein bisschen Wortarten wiederholt: Nomen, Verben konjugieren im Präsenz, Präteritum und Futur, aber das noch nicht intensiv. %% fold %%
+	- ⤷ also noch eine ~={MediumTurquoise}Klassenarbeit offen=~ 
+- ein bisschen Wortarten wiederholt: Nomen, Verben konjugieren im Präsenz, Präteritum und Futur, aber das noch nicht intensiv. 
 ### Material
 - P.A.U.L. D., ist das Deutsch Buch, dazu gibt es viel Material
 	- Die Wunderbare Welt der Wörter: 90
@@ -525,7 +525,7 @@ in den anderen Fällen bleibt der Artikel erhalten
 		- Verben: 103
 			- Zeitformen: 107
 				- Präsenz: 107
-				- Präteritum: 109 %% fold %%
+				- Präteritum: 109 
 				- Perfekt: 110
 				- Plusquamperfekt: 112
 				- Futur 1 und 2: 113
@@ -625,7 +625,7 @@ Falls Vortrag gehalten wird, ändert sich das nochmal.
 	- [ ] darf man die AfD wählen? darf man Vertretern der AfD eine "Bühne bieten"? Ist rechts sein teil es demokratischen Spektrums? Ist es Links sein? was ist das überhaupt?
 	- [ ] medizinische studien:
 		- [ ] ist es ethisch vertretbar einer gruppe ein Placebo zu geben
-		- [ ] Wann ist das ok, wann ist das nicht ok? %% fold %%
+		- [ ] Wann ist das ok, wann ist das nicht ok? 
 	- [ ] ein film / ausschnitt aus einer diskussion zeigen
 - [ ] Ethik Arbeit anschauen
 ### Gedankenexperimente
@@ -650,7 +650,7 @@ Falls Vortrag gehalten wird, ändert sich das nochmal.
 - [LIEBESPILLE - Ist Liebe eine Entscheidung?](https://www.youtube.com/watch?v=eqr75CUQUL8)
   Lässt sich Liebe begründen? Und macht sie blind? Ein Ausflug ins philosophische Wunderland der Liebe.
 - [GAUGUIN - Gibt Erfolg immer recht?](https://www.youtube.com/watch?v=f-xme0sHTu8)
-  Das philosophische Gedankenexperiment «Gauguin» Der Maler Paul Gauguin verliess seine Familie, um sich der Kunst zu widmen. Mit Erfolg. Aber Rechtfertigt der Erfolg auch sein Verhalten? Und welche Rolle spielt der Zufall für die Moral? Mit diesen Fragen beschäftigt sich das philosophische Gedankenexperiment «Gauguin». %% fold %%
+  Das philosophische Gedankenexperiment «Gauguin» Der Maler Paul Gauguin verliess seine Familie, um sich der Kunst zu widmen. Mit Erfolg. Aber Rechtfertigt der Erfolg auch sein Verhalten? Und welche Rolle spielt der Zufall für die Moral? Mit diesen Fragen beschäftigt sich das philosophische Gedankenexperiment «Gauguin». 
 - [Die Illusion des Freien Willens](https://www.youtube.com/watch?v=T8xqZp5a_Wo)
 - [Gavagai - Sprachen verstehen/Missverständnisse](https://www.youtube.com/watch?v=JfPJIAewi_8) Die Sprache hat ihre Tücken. Missverständnisse lauern überall. Können wir jemals sicher sein, andere Menschen richtig zu verstehen? Um diese Frage kreist das Gedankenexperiment «Gavagai». Sein Erfinder glaubt, für ein gelingendes Verstehen braucht es Wohlwollen.
 - [GROSSVATERPARADOX -  Sind Zeitreisen denkbar?](https://www.youtube.com/watch?v=RXk-RUKv6G8&t=1s) Zeitreisen sind ein alter Menschheitstraum. Einige moderne Physiker halten sie sogar für möglich. Aber Vorsicht: Es lauern überall Widersprüche und Paradoxien, wie das berüchtigte «Grossvaterparadox». Ein Gedankenexperiment für Scharfsinnige.
@@ -2618,7 +2618,7 @@ Deshalb ging die Sirene 3 mal!
 Das ist eine Pausenaufsicht zwischen der 4/5 Stunde auf dem Hofbereich 3.
 
 # Archiv
- %% fold %%
+ 
 # Elterngespräche
 ## 8b
 
@@ -2636,11 +2636,11 @@ Das ist eine Pausenaufsicht zwischen der 4/5 Stunde auf dem Hofbereich 3.
 		- <font color="#ff0000">⟹</font> <font color="#ff0000">nicht raus geben</font>
 		- ⤷ kommt in die Akte
 		- ⤷ auch die zielscheiben kommen in die Akte
-#### saif <font color="#7cfc00">8:15</font> %% fold %%
-- kann auf jedenfall was %% fold %%
-	- ⤷ ruht sich darauf aus %% fold %%
-	- ⤷ reicht ihm wenn er auf die letzte Sekunde etwas abliefert, ist ihm gut genug %% fold %%
-	- ⤷ das geht auf Dauer nicht gut %% fold %%
+#### saif <font color="#7cfc00">8:15</font> 
+- kann auf jedenfall was 
+	- ⤷ ruht sich darauf aus 
+	- ⤷ reicht ihm wenn er auf die letzte Sekunde etwas abliefert, ist ihm gut genug 
+	- ⤷ das geht auf Dauer nicht gut 
 	- er ist zu mehr fähig 
 	- schlauerkopf, sagt auch frau güldner
 - jüngster von 8?
@@ -2649,7 +2649,7 @@ Das ist eine Pausenaufsicht zwischen der 4/5 Stunde auf dem Hofbereich 3.
 	- warum lässt er sich von so einem kleinen provozieren 
 	- mason hat doch eh genug Schwierigkeiten 
 	- einfach seine dämlichkeit ignorieren 
-	- Ja mason hat eine riesige klappe und provoziert massiv %% fold %%
+	- Ja mason hat eine riesige klappe und provoziert massiv 
 	- Aber da musst du drüber stehen
 	- Du schadest alleine dir damit
 	- Die situation eskaliert
@@ -2681,7 +2681,7 @@ Das ist eine Pausenaufsicht zwischen der 4/5 Stunde auf dem Hofbereich 3.
 	- Tutorenrolle
 	- Verantwortung übernehmen
 	- Polizei für Anuar und yahya...
-#### 9:00 Abdullah: %% fold %%
+#### 9:00 Abdullah: 
 - unbedingt den eltern sagen, dass die zum Kinderarzt gehen und adhs testen lassen?? 
 - ⤷ finde ich ja gaaaaaar nicht xD, eher bei Anuar... xD
 - ⤷ Kinderarzt soll ihn nach Reinheim oder Arheilgen zum Kinder psychologen überweisen 
@@ -2699,18 +2699,18 @@ Das ist eine Pausenaufsicht zwischen der 4/5 Stunde auf dem Hofbereich 3.
 - [ ] Bei Xenia sagen:
 	- sehr sehr sehr still
 	- mehr aus sich heraus kommen soll
-#### 15:45 Salma mit Mutter Frau Mira %% fold %%
-- Material %% fold %%
-	- Sachen dabei haben %% fold %%
+#### 15:45 Salma mit Mutter Frau Mira 
+- Material 
+	- Sachen dabei haben 
 	- Mathewettbewerbs Sachen - waren nicht dabei
 	- <font color="#7cfc00">Geodreieck</font> für die Mathewettbewerbsaufgaben
 	- In Physik hast du das Blatt an die Jungs weiter gegeben - sehr nett von dir, aber die sind doch selbst dafür verantwortlich.
-		- Ich habe allen ein Blatt gegeben, wenn die es zerknüllen und herum werfen, ist das <font color="#7cfc00">nicht</font> DEIN PROBLEM %% fold %%
+		- Ich habe allen ein Blatt gegeben, wenn die es zerknüllen und herum werfen, ist das <font color="#7cfc00">nicht</font> DEIN PROBLEM 
 		- Kümmere du dich um deine Sachen
 - Disziplin
 	- zwischendrin mal länger weg und ich denke mir wo bist du
 	- Konstellation in Physik: Du solltest eher dafür sorgen, dass Zaynaba und Rohiv aufmerksam sind.
-- Anwesenheit %% fold %%
+- Anwesenheit 
 - Motivation schwank extrem
 	- gerade in Physik ist die momentan total im Keller
 	- Bei Xenia habe ich heute im Gespräch festgestellt, dass sie sich fast alles gemerkt hat und die Experimente auch zu Hause vorgezeigt hat
@@ -2737,14 +2737,14 @@ Das ist eine Pausenaufsicht zwischen der 4/5 Stunde auf dem Hofbereich 3.
 - wir können es als Team den anderen Klassen zeigen, dass wir besser sind!
 ### Salma Zoubaa
 #### 2026-11-03 E-mail
-Sehr geehrte Frau Hanan Mira, %% fold %%
- %% fold %%
-Ich bin der Mathe- und Physiklehrer von Salma. Ich wollte Ihnen mitteilen, dass sich Ihre Tochter seit den Sommerferien in ihrem Arbeitsverhalten, Sozialverhalten und fachlich deutlich gebessert und positiv hervorgetan hat. %% fold %%
+Sehr geehrte Frau Hanan Mira, 
+ 
+Ich bin der Mathe- und Physiklehrer von Salma. Ich wollte Ihnen mitteilen, dass sich Ihre Tochter seit den Sommerferien in ihrem Arbeitsverhalten, Sozialverhalten und fachlich deutlich gebessert und positiv hervorgetan hat. 
 
 Ich habe sie bereits mehrfach bei ihrer Klassenlehrerin Frau Güldner gelobt.
 Salma hatte zwar einen leichten Einbruch bei ihrer Mitarbeit und Anwesenheit vor und kurz nach den Herbstferien zu verzeichnen, ich denke aber, dass dies der Situation mit dem Verloren gegangenen Schlüssel von Frau Oettel zu tun hatte, welche Salmas Motivation etwas einbrechen lies.
 
-Leider war ich auch vor den Herbstferien 3 Wochen krank. %% fold %%
+Leider war ich auch vor den Herbstferien 3 Wochen krank. 
 
 In letzter Zeit bessert sich ihr Verhalten und ihre Mitarbeit wieder deutlich.
 Sie sorgt mit ihrer Gewissenhaftigkeit und ihrem sozialen Engagement in der Klasse um sie herum für eine positive Arbeitsatmosphäre.
@@ -2784,7 +2784,7 @@ Lukas Walter
 - Vater freut sich über den Matheförder
 - versucht sich stur zustellen
 - umsetzen definitiv
-- darf ruhig etwas härter sein %% fold %%
+- darf ruhig etwas härter sein 
 - drei Geschwister und Ilayda ist die Älteste
 ### ✅Yusuf Çoşar
 - mehr Hausaufgaben und Kontrolle

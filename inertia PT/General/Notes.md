@@ -2,7 +2,7 @@
 - Biraz Türkçe konusabiliyorum ama şu sıralar pratik yapmadığım için pek bilmiyorum.
 - Biraz Türkçe konusabiliyorum ama şu anda bu konuda yeterli pratiğe sahip değilim.
 - alıştırma - Übung
- %% fold %%
+ 
 # Planung
 - Schule mache ich jetzt so lange bis ich meinen Master habe, ich investiere darin nicht mehr so viel zeit
 - der Master ist die <u><font color="#00b0f0">Priorität</font></u>
@@ -697,7 +697,7 @@ Ich sehe jeden Moment in dem ich faul, jähzornig, müde, unruhig, gemein, ängs
 
 Denn die 100%ige Schuld bzw. Besser Verantwortung für sein Leben trägt man selbst. 
 
-Gott und alles drum herum sind nur Ausreden. Natürlich im Rahmen der eigenen Möglichkeiten.  %% fold %%
+Gott und alles drum herum sind nur Ausreden. Natürlich im Rahmen der eigenen Möglichkeiten.  
 Aber jedenfalls nie jemand anderes.
 
 Diese Schuld/Verantwortung zu akzeptieren ist hart und braucht Zeit. Ich bin in letzter Zeit mal wieder davor gefohlen. 
@@ -709,18 +709,18 @@ Lernen durch Schmerz.
 Und doch ja ich habe es verdient. Das ist ja keine Strafe, sondern ein Hinweis, ein Erkenntnisgewinn, eine Möglichkeit zu lernen. 
 
 Mal schauen ob ich den schon hatte bzw. Noch haben werde. 
- %% fold %%
-Es ist jedenfalls immer etwas bemerkenswertes wenn man eines Sinnes oder einer sonst gewohnten Fähigkeit beraubt wird.  %% fold %%
+ 
+Es ist jedenfalls immer etwas bemerkenswertes wenn man eines Sinnes oder einer sonst gewohnten Fähigkeit beraubt wird.  
 
 Man lernt so unglaublich viel. 
 
 Und doch ja ich habe es verdient. Das ist ja keine Strafe, sondern ein Hinweis, ein Erkenntnisgewinn, eine Möglichkeit zu lernen. 
- %% fold %%
+ 
 Mal schauen ob ich den schon hatte bzw. Noch haben werde. 
 
-Es ist jedenfalls immer etwas bemerkenswertes wenn man eines Sinnes oder einer sonst gewohnten Fähigkeit beraubt wird.  %% fold %%
+Es ist jedenfalls immer etwas bemerkenswertes wenn man eines Sinnes oder einer sonst gewohnten Fähigkeit beraubt wird.  
 
-Man lernt so unglaublich viel.  %% fold %%
+Man lernt so unglaublich viel.  
 ### mia
 Ist schon ein Wunder dass ich nicht mehr alle paar Stunden nicht mehr leben will, dass ich beim Gedanken an die Vergangenheit total traurig werde und sie vermisse, in Schuldgefühlen versinke. 
 
@@ -729,10 +729,10 @@ Kommt jetzt komischerweise nur noch alle zwei bis drei Wochen so ein Moment... �
 Die letzten Tage hatte ich aber wieder gehäuft Tendenzen
 ## 2026-09-13
 
-Ich meine da sehr viel mit...  %% fold %%
- %% fold %%
+Ich meine da sehr viel mit...  
+ 
 Ich kann es schwer ausdrücken. 
- %% fold %%
+ 
 In erster Linie will ich damit Mitgefühl ausdrücken. 
 
 Fühl dich wertgeschätzt 
@@ -758,8 +758,8 @@ Am tragischten dann wenn man eigentlich etwas Gutes möchte.
 ---
 
 Du hast "ist kompliziert" geschrieben. 
- %% fold %%
-Ich hätte jetzt nachgefragt. Aber ich hatte ja schon drei Fragen gestellt.  %% fold %%
+ 
+Ich hätte jetzt nachgefragt. Aber ich hatte ja schon drei Fragen gestellt.  
 
 Wenn du gewollt hättest zu antworten, hättest du es ja tun können. 
 
@@ -768,20 +768,20 @@ Ich hab gemerkt, dass ich zu viel nachfrage und wissen will.
 Es ist für mich ein Stoppsignal dass ich mehr Frage und schreibe, aber ein Zeichen "ich bin da". 
 ## 2026-09-13
 Tut mir leid so viel geschrieben, diskutieren und gefragt zu haben. 
- %% fold %%
-Ich denke ich kann die ganze Flut an sozialen Interaktionen in der Woche nicht verarbeiten und ich komme mit der vielen Aufmerksamkeit nicht so ganz klar.  %% fold %%
- %% fold %%
-Mir fällt es schwer davon abzuschalten, ich bin dann wie in einem Rausch und handle nur nach Gefühl, Impuls und dem ersten Gedanken der mir kommt.  %% fold %%
- %% fold %%
-Ich denke nicht über die Auswirkungen und den Eindruck nach den dieses kurzfristige Handeln im Moment hat, ich tue einfach.  %% fold %%
- %% fold %%
-Danach ärgere ich mich darüber, dass ich so viel und was ich geschrieben habe.  %% fold %%
- %% fold %%
-Es war für mich eine so lange Zeit mit null bis wenig sozialen Interaktionen, da ich über lange Zeit immer mehr das Gefühl hatte, dabei ständig etwas falsch zu machen/darin zu scheitern und eine Katastrophale Auswirkung auf Menschen zu haben.  %% fold %%
- %% fold %%
-Die Schule ist bei mir eher ein sich von einer sozialen Interaktion zur nächsten treiben und hingelenkt werden lassen, als ein von mir aktiv gesteuerter Prozess.  %% fold %%
- %% fold %%
-Wenn so liebe Leute wie ihr dann von mir etwas wissen oder mit mir in Interaktion treten wollen, dann freut mich das natürlich und ich versuche dem bestmöglich nachzukommen.  %% fold %%
+ 
+Ich denke ich kann die ganze Flut an sozialen Interaktionen in der Woche nicht verarbeiten und ich komme mit der vielen Aufmerksamkeit nicht so ganz klar.  
+ 
+Mir fällt es schwer davon abzuschalten, ich bin dann wie in einem Rausch und handle nur nach Gefühl, Impuls und dem ersten Gedanken der mir kommt.  
+ 
+Ich denke nicht über die Auswirkungen und den Eindruck nach den dieses kurzfristige Handeln im Moment hat, ich tue einfach.  
+ 
+Danach ärgere ich mich darüber, dass ich so viel und was ich geschrieben habe.  
+ 
+Es war für mich eine so lange Zeit mit null bis wenig sozialen Interaktionen, da ich über lange Zeit immer mehr das Gefühl hatte, dabei ständig etwas falsch zu machen/darin zu scheitern und eine Katastrophale Auswirkung auf Menschen zu haben.  
+ 
+Die Schule ist bei mir eher ein sich von einer sozialen Interaktion zur nächsten treiben und hingelenkt werden lassen, als ein von mir aktiv gesteuerter Prozess.  
+ 
+Wenn so liebe Leute wie ihr dann von mir etwas wissen oder mit mir in Interaktion treten wollen, dann freut mich das natürlich und ich versuche dem bestmöglich nachzukommen.  
 
 Ich weiß dann aber häufig nicht womit ich die Grenzen der Anderen und auch meine überschreite. 
 
@@ -789,25 +789,25 @@ Ich weiß dann aber häufig nicht womit ich die Grenzen der Anderen und auch mei
 Was die vocals angeht ist der song aber auch echt fair. 
 
 Text ist größtenteils an Stellen an denen die Gitarre "einfach" ist. 
- %% fold %%
+ 
 Das hab ich auch schon angetestet. 
 
 Auch die Stelle die mit Text schwer ist. Letzteres aber nicht auf 100%. Immerhin ist der Text da einfach 😅.
 
 Zur Not kann mein Kumpel da vocals machen. 
 
-Aber das bekomme ich mit Übung hin.  %% fold %%
+Aber das bekomme ich mit Übung hin.  
 
 Aber intro und solo. 
 
 Wobei ich beim harten Teil vom solo unglaublicherweise schon bei 50% war. 
 
-Für den Auftritt haben wir es dann aber verworfen.  %% fold %%
+Für den Auftritt haben wir es dann aber verworfen.  
 
 Zumal da eh erstmal kein wir war... 
 
 Ich stand ja alleine da, da der da Urlaub gebucht hatte. 
- %% fold %%
+ 
 Wir hatten mal wieder aneinander vorbei geredet... 
 
 Und am Ende standen wir durch Zufall doch auf der Bühne. 
@@ -852,7 +852,7 @@ Sie hat erzählt,dass Lehrer bisher gar nicht gut darauf reagiert haben.
 Ja ein bisschen weniger stur könnte sie sein. Aber diese Eigenschaft ist erstmal extrem gut. 
 Als sie am Anfang die Brüche knallhart ausdividiert hat und ich meinte, dass es nen eleganteren Weg gibt. 😅
 
-Ich fand das gut. Das ist ihre Art zu lernen, sie muss selbst merken, dass sie mit ihrem gerade eingeschlagenen Weg scheitert  %% fold %%
+Ich fand das gut. Das ist ihre Art zu lernen, sie muss selbst merken, dass sie mit ihrem gerade eingeschlagenen Weg scheitert  
 Sie hinterfragt erstmal alles knallhart und findet es unlogisch.
 Sie lernt durch sich an Dingen stoßen und anecken.
 
@@ -863,7 +863,7 @@ Du bist da anders. Du bist sehr kompatibel, fügst dich ein, bist zurück halten
 Mia juckt das glaube ich erstmal gar nicht, sie will fair behandelt werden und sein dürfen wie sie ist. 
 
 Das darfst du auch. Ich weiß es ist überhaupt nicht leicht zu wissen wer man ist, wo man hingehört und wie man sein "soll".
- %% fold %%
+ 
 Das "wer bin ich" hat mich auch sehr lange verfolgt. Das Gefühl nicht richtig zu sein, nirgendwo hinzugehören, lieber wieder weg als hier Raum einzunehmen und etwas für mich beanspruchen.
 
 Sich erst in einer Situation wieder zufinden, sich dort wahrzunehmen und festzustellen, "was mach ich hier, ich bin hier falsch, ich bin hier nicht richtig, was denken die anderen, ich bin nicht gut genug, was ist über mich gekommen hier hingelangt zu sein, schnell wegducken, entschuldigen und dann wieder ins verträumte weg retten" 
@@ -887,7 +887,7 @@ Du bist der der du sein möchtest.
 Alleine du legst das fest wer du bist. 
 
 Das braucht lange Zeit das zu erkennen. Es ist ein Prozess.
- %% fold %%
+ 
 Du kannst auch jederzeit entscheiden wie du sein willst. 
 
 Dafür musst du deine überaus liebenswerte Höflichkeit gar nicht ablegen. Die ist ein Teil von dir. Das macht dich aus und wertvoll.
@@ -1020,7 +1020,7 @@ Hi Samiha,
 
 einen schönen Sonntag wünsche ich dir und entschuldige Bitte, dass ich Deine Sonntagsruhe störe.
 
-Es wäre vorteilhaft, wenn wir über schul.cloud kommunizieren könnten. %% fold %%
+Es wäre vorteilhaft, wenn wir über schul.cloud kommunizieren könnten. 
 
 Ich habe Euch drei, also Du, Lina und Elias dort nicht gefunden.
 
@@ -1144,12 +1144,12 @@ Auch der Vergleich des innerchristlichen Konflikts mit dem innerislamischen Konf
 
 Ich meine der 30 jährige Krieg der wirklich eine krasse Katastrophe war und massive Auswirkungen hatte, ist ja oberflächlich schon irgendwie eine Art Glaubenskrieg gewesen. Auch wenn es irgendwie eine "Konsolidierung" (falsches Wort) der vielen kleinen Herrschaftsgebiete war, die vielfältigste Bündnisse schlossen.
 
-Der inner christliche Konflikt hat sich meiner Wahrnehmung nach seitdem nicht mehr in gewalttätigen Konflikten geäußert. Ah okay naja Nordirland wäre ein Gegenbeispiel. %% fold %%
+Der inner christliche Konflikt hat sich meiner Wahrnehmung nach seitdem nicht mehr in gewalttätigen Konflikten geäußert. Ah okay naja Nordirland wäre ein Gegenbeispiel. 
 
 Ich meine aber generell ist zumindest zwischen der evangelischen und katholischen Kirche eher ein zusammenwachsen zu beobachten.
- %% fold %%
+ 
 Der über tausendjährige gewalttätige Konflikt zwischen Schiiten und Sunniten kennt aber kein Ende. 
- %% fold %%
+ 
 Wirklich "einig" (nicht mal auf politischer Ebene) sind die sich nur wenn es gegen Israel/die Juden/ den Zustand bzgl Gaza  geht.
 ## 2026-07-23
 https://www.n-tv.de/politik/Brosius-Gersdorf-kritisiert-Haltung-der-Union-zur-Leihmutterschaft-Laschet-kontert-id31110162.html?shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4
@@ -1158,7 +1158,7 @@ Ja gut dass sie kein Verfassungsrichter geworden ist.
 
 Leihmutterschaft ist nichts anderes als Prostitution und dazu deutlich lebensgefährlicher.
 ## 2026-07-21 flo
-### 1 %% fold %%
+### 1 
 Ja nach außen meinte ich...
 
 Die reden Recht wenig darüber wie christlich sie seien.
@@ -1196,7 +1196,7 @@ Jo hart, was er da über die Verbindungen erzählt.
 Kampf gegen die Westliche Dekadenz 
 
 🫣
- %% fold %%
+ 
 Ich hab natürlich mal bei der AfD zu "die Rechte Ordnung der Liebe" nachgeschaut.
 
 Der David Engels war da tatsächlich Gastredner.
@@ -1214,7 +1214,7 @@ Gilt auch für Hindus oder Sikhs.
 Was die dann manchmal von sich geben mag befremdlich wirken.
 
 ---
-Was die Leute auf der AfD Veranstaltung erzählen geht, aber tatsächlich in die Richtung Gottesstaat 🫣🤯. %% fold %%
+Was die Leute auf der AfD Veranstaltung erzählen geht, aber tatsächlich in die Richtung Gottesstaat 🫣🤯. 
 
 Man glaubt es echt nicht. 
 
@@ -1227,33 +1227,33 @@ Also Ideologien die sich rein auf das weltliche und scheinbar wissenschaftliche 
 Und im Prinzip hat er ja Recht.
 
 Die schlimmsten und Menschenfeindlichsten Ideologien waren "gottlos".
- %% fold %%
+ 
 Das hat bisher keine andere Ideologie geschafft.
- %% fold %%
-Gut vorher gab's aber auch nicht die Mittel dazu... %% fold %%
-1. Gab's vorher nicht diese Bevölkerungsexplosion wie zum Ende des 19. Auf das 20. Jh  %% fold %%
-2. Gab's nicht die industriellen Mittel Menschen in der Menge umzubringen. (Ok in Ruanda haben sie es auch ohne diese geschafft in 100 Tagen 1mio Menschen umzubringen) %% fold %%
- %% fold %%
-### 3 %% fold %%
+ 
+Gut vorher gab's aber auch nicht die Mittel dazu... 
+1. Gab's vorher nicht diese Bevölkerungsexplosion wie zum Ende des 19. Auf das 20. Jh  
+2. Gab's nicht die industriellen Mittel Menschen in der Menge umzubringen. (Ok in Ruanda haben sie es auch ohne diese geschafft in 100 Tagen 1mio Menschen umzubringen) 
+ 
+### 3 
 Ich hab natürlich mal bei der AfD zu "die Rechte Ordnung der Liebe" nachgeschaut.
- %% fold %%
+ 
 
 Die wollen gerade keinen Gottesstaat.
- %% fold %%
-Die sehen eher dass die Gottlosigkeit, der Materialismus und die angebliche Objektivität der Wissenschaft auf die sich Ideologien wie der Kommunismus, der Nationalsozialismus, aber auch der Neoliberalismus berufen haben und berufen zu den menschenfeindlichsten Systemen geführt haben. %% fold %%
- %% fold %%
-Die sind der Ansicht dass es viele Ersatzreligionen gibt und den Leuten Selbsttranszendenz fehlt.  %% fold %%
+ 
+Die sehen eher dass die Gottlosigkeit, der Materialismus und die angebliche Objektivität der Wissenschaft auf die sich Ideologien wie der Kommunismus, der Nationalsozialismus, aber auch der Neoliberalismus berufen haben und berufen zu den menschenfeindlichsten Systemen geführt haben. 
+ 
+Die sind der Ansicht dass es viele Ersatzreligionen gibt und den Leuten Selbsttranszendenz fehlt.  
 
-Die Hinwendung zu einem übermateriellen Streben. %% fold %%
+Die Hinwendung zu einem übermateriellen Streben. 
 
-### 4 %% fold %%
-Ich hab natürlich mal bei der AfD zu "die Rechte Ordnung der Liebe" nachgeschaut. %% fold %%
- %% fold %%
+### 4 
+Ich hab natürlich mal bei der AfD zu "die Rechte Ordnung der Liebe" nachgeschaut. 
+ 
 
 Die wollen gerade keinen Gottesstaat.
 
 Die sehen eher dass die Gottlosigkeit, der Materialismus und die angebliche Objektivität der Wissenschaft auf die sich Ideologien wie der Kommunismus, der Nationalsozialismus, aber auch der Neoliberalismus/Libertäre berufen haben und berufen zu den menschenfeindlichsten Systemen geführt haben.
- %% fold %%
+ 
 Die sind der Ansicht dass es viele Ersatzreligionen gibt und den Leuten Selbsttranszendenz fehlt. 
 
 Die Hinwendung zu einem übermateriellen Streben.
@@ -1261,14 +1261,14 @@ Die Hinwendung zu einem übermateriellen Streben.
 "Das Wahre, das Gute und das Schöne"
 Soll der Leitstern sein. 
 
---- %% fold %%
+--- 
 
 Mir fällt es schwer solche Menschen als extrem problematisch einzuschätzen.
 
 Der David Engels und der Christian Machek sind da auf der Veranstaltung.
 
 Ich würde denen prinzipiell schon zu trauen dass zumindest diese AfD Gruppierung als ganzes sich von diesen Verbindungen zum Iran erwehren kann. 
- %% fold %%
+ 
 Ich denke dass deren Welt und Menschenbild nicht mit der Ideologie des Islams vereinbar ist. 
 
 Da sie sich ja eher als Gegenentwurf zum sich in Europa ausbreitenden Islam sehen. 
@@ -1278,12 +1278,12 @@ Die Kirchen bieten wie die auch selbst sagen keinen Platz mehr für viele Christ
 Das kann ich so von meiner Beobachtung auch bestätigen.
 ## 2026-07-18 E-Mail Arooj
 Hey
- %% fold %%
+ 
 🤭Oh typisch Arooj so fleißig, prompt und emsig, dass du direkt ne Briefmarke gekauft hast. 
 
 Ich nehme die dann. 😉
 
-Ich hätte sie dir auch in den Briefkasten geworfen. %% fold %%
+Ich hätte sie dir auch in den Briefkasten geworfen. 
 
 3. Person ist Quatsch.
 
@@ -1298,7 +1298,7 @@ Ich bin dir wirklich dankbar dass du so stark warst ,zu dir und deinem Unwohlsei
 So hart, schmerzhaft, schade es und in der Zeit letztes Jahr unverständlich der Schritt für mich auch war.
 
 Ich hab diese harte Zäsur, den Schmerz, die tiefe Einsamkeit, Ausweglosigkeit und Verlorenheit gebraucht.
- %% fold %%
+ 
 Um zu merken, dass ich auf mich allein gestellt bin, ich mich da alleine heraus holen und mein Leben wieder selbst in die Hand nehmen muss und das auch kann. 
 
 Ich war wirklich irgendwas zu tief in der Hilf- und Machtlosigkeit drin und habe mich dieser ergeben, mich dieser unterworfen und mich dann zu sehr von dir emotional abhängig gemacht.
@@ -1312,7 +1312,7 @@ Seitdem ich zu mir stehe, auch für meine Positionen und für meine Eltern aber 
 
 Ich hätte das gerne mit dir zusammen geschafft und auch so vieles mit dir zusammen erlebt.
 
-Ich bin dir wirklich sehr dankbar, dass du über die intensive und wertvolle Zeit die ich mit dir verbringen durfte, immer wieder mein Rückgrat gestärkt hast und mir aus getrieben hast (auch wenn es sehr sehr lange gebraucht hat), dass ich selbst mit mir so abwertend um gehe und für mich und meinen Platz einstehe. %% fold %%
+Ich bin dir wirklich sehr dankbar, dass du über die intensive und wertvolle Zeit die ich mit dir verbringen durfte, immer wieder mein Rückgrat gestärkt hast und mir aus getrieben hast (auch wenn es sehr sehr lange gebraucht hat), dass ich selbst mit mir so abwertend um gehe und für mich und meinen Platz einstehe. 
 
 Das habe ich von dir gelernt. Auch wenn du es mir vielleicht nicht glaubst, ich hab es dir zwar auch immer wieder gesagt mich leider auch gleichzeitig darüber immer wieder beschwert, daher war die Botschaft dass ich das als eine hohe Qualität von dir angesehen habe und ich immer sehr zu dir auf geblickt habe nicht so an. 
 Ich hab graduell von dir gelernt und hab mich halt immer auch wieder dagegen gewehrt, im Endeffekt war es mein innerer Kampf gegen meine Glaubenssätze und Scham.
@@ -1375,12 +1375,12 @@ Ich musste lernen wieder auf eigenen Beinen zu stehen.
 
 Es war am Ende wirklich nicht mehr mit mir auszuhalten. Ich habe es ja selbst nicht mit mir ausgehalten.
 Und dass ich dir und auch mir gerne das geben wollte, was du und ich so dringend wollten, es aber in meiner Paralyse nicht konnte, hat das Leid, den Druck und die Paralyse nur noch größer gemacht.
- %% fold %%
-Ich hab dich leiden gesehen, ich hab darunter auch gelitten, nicht so sein zu können wie ich sein wollte.  %% fold %%
+ 
+Ich hab dich leiden gesehen, ich hab darunter auch gelitten, nicht so sein zu können wie ich sein wollte.  
 Das weißt du ja auch. Mir hat es immer auch leid getan wie unerträglich ich bei meiner Familie war und auch mit dir in einigen Situationen.
 
 Ich war da extrem gefangen, ich hab um Hilfe gebettelt und sie auch von dir bekommen, ich bin dir dafür wirklich sehr dankbar, du hast dich wirklich sehr auf geopfert, ich hab das auch angenommen und geschätzt, ich konnte leider vieles nicht so schnell umsetzen und verstehen wie ich es wollte. 
- %% fold %%
+ 
 Meine Inneren Hürden waren sehr groß, es hat Zeit und viel Erkenntnis durch die Ereignisse der letzten Jahre gebraucht, um daran zu wachsen und sie durchbrechen zu können.
 Da waren zu viele starre Muster durch die ich alleine durch musste. 
 
@@ -2326,7 +2326,7 @@ Ich gehe aber auch mal davon aus dass ich den Übergang einfach erst nochmal lan
 ## 26-03-24
 
 #### Email Benno
-Hallo Benno, %% fold %%
+Hallo Benno, 
 
 wäre es möglich, dass wir zusammen mit dem Studienbüro sprechen könnten?
 
@@ -5242,11 +5242,11 @@ Das o wird wie ein a ausgesprochen, da es in einer unbetonten silbe steht.
 Es bedeutet Gewitter/Unwetter.
 
 Kann aber auch im Kontext schrecken, grauen oder bedrohlichkeit bedeuten.
- %% fold %%
+ 
 Aber eher im übertragenen Sinne.
 
 Die Band verwendet aber ausschließlich diese Bedeutung. Für diese bedeutungen gibt es aber eher andere Worte.
- %% fold %%
+ 
 # Geschichte / History
 - <u>Reinhard Scheer:</u>
 	- https://de.wikipedia.org/wiki/Reinhard_Scheer
@@ -5260,21 +5260,21 @@ Die Band verwendet aber ausschließlich diese Bedeutung. Für diese bedeutungen 
 		- kein linksliberaler demokratischer Kandidat, aber auf jeden Fall willens, potenziell mit der SPD zusammenzuarbeiten, was Hindenburg nicht so wirklich war
 		- der stirbt dann einfach, der hat dann einfach nen Herzinfarkt (laut wiki ne Lungenembolie), ein paar Wochen nachdem er mit Hindenburg gesprochen hat
 		- Roosevelt ist mit der gleichen Krise anders umgegangen
-		 %% fold %%
+		 
 # Biologie
-## Tier und Pflanzen Bestimmungen %% fold %%
-- [x] kleine braune weiß gepunktete Spinne bestimmen %% fold %%
-	- Weißpunkt-Fettspinne / Dreiecksfettspinne  %% fold %%
-- [x] Pflanze beim majoran bestimmen %% fold %%
-	- kleinblütiges Franzosenkraut  %% fold %%
+## Tier und Pflanzen Bestimmungen 
+- [x] kleine braune weiß gepunktete Spinne bestimmen 
+	- Weißpunkt-Fettspinne / Dreiecksfettspinne  
+- [x] Pflanze beim majoran bestimmen 
+	- kleinblütiges Franzosenkraut  
 ## Evolution und DNA 🧬
 ### RNA - [Älter als das Leben?](https://youtu.be/4eRdmamHBpc?is=lyy2evRfv9D4uZ46)
 
-Joa ach.  %% fold %%
+Joa ach.  
 Ich bin Physiker und checke es/komme mit.
 Man darf ja auch ausdrücklich Pausen machen und zurück spulen 😅.
 Das ist ja keine Schande.
- %% fold %%
+ 
 Ich denke es kommt auf die Essenz an. Man muss sich ja nicht alle RNA Arten merken.
 
 1.
@@ -5282,12 +5282,12 @@ Ich denke es kommt auf die Essenz an. Man muss sich ja nicht alle RNA Arten merk
 
 2. Ribosome dienen der Protein Translation (weiß man vielleicht noch aus dem Bio Unterricht, ich zumindest)
 
-3. RNA und DNA unterscheiden sich in nur wenigen Bestandteilen. Dem Zucker (ohne desoxy), einer Base (U statt T) und der Doppelhelix  %% fold %%
+3. RNA und DNA unterscheiden sich in nur wenigen Bestandteilen. Dem Zucker (ohne desoxy), einer Base (U statt T) und der Doppelhelix  
 
 # Heilpflanzen
-## Schafgarbe / Yarrow %% fold %%
+## Schafgarbe / Yarrow 
 Um Blutungen zu stillen 
- %% fold %%
+ 
 ## Weiden Rinde
 Als Schmerzmittel 
 
@@ -5312,9 +5312,9 @@ Where:
 - $A$: Surface area in contact with the fluid (m²)
 - $\Delta T$: Temperature difference between the surface and the fluid (K or °C)
 
-### Key Insight: %% fold %%
-- Linear dependence on $\Delta T$. %% fold %%
-- Strongly dependent on fluid flow (higher $ h $ for turbulent flow or higher velocities). %% fold %%
+### Key Insight: 
+- Linear dependence on $\Delta T$. 
+- Strongly dependent on fluid flow (higher $ h $ for turbulent flow or higher velocities). 
 
 
 ### Radiation Heat Transfer Rate
@@ -5331,7 +5331,7 @@ Where:
 - $T_1$ and $T_2$: Absolute temperatures of the two surfaces (K)
 #### Key Insight:
 - Non-linear dependence on temperature ($T^4$).
-- Dominates at high temperatures (e.g., sun, industrial furnaces). %% fold %%
+- Dominates at high temperatures (e.g., sun, industrial furnaces). 
 - No medium required—works in a vacuum.
 
 ## Comparison of Rates

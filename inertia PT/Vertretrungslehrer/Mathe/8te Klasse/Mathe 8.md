@@ -2,7 +2,7 @@
 
 - [ ] Klassenarbeitstermine festlegen
 	- [ ] 8b Mathe
-		- [ ] GL 14/9  %% fold %%
+		- [ ] GL 14/9  
 		- [ ] Deutsch 18/9
 		- [ ] <font color="#ff0000">Vorschlag Mathe: Do 24.9.</font> <font color="#7cfc00">⟹ ist eingetragen</font>
 	- [ ] 8a Mathe
@@ -16,7 +16,7 @@ ___
 - [ ] division nochmal anschreiben 
 - [ ] addition anschreiben 
 - [ ] addition besprechen 
-- [ ] gemischte Buchschreibweise  %% fold %%
+- [ ] gemischte Buchschreibweise  
 - [ ] Erklärung letzte Aufgabe 
 - [ ] Arbeitsblatt rechenweg kontrollieren 
 	- [ ] einsammeln 
@@ -29,16 +29,16 @@ ___
 	- [ ] Arbeitsblatt 
 
 
-- [ ] lernkontrolle bzw. wissenstandskontroll erstellen %% fold %%
-	- [ ] bruchrechnung %% fold %%
-	- [ ] punkt vor strich rechnung %% fold %%
-	- [ ] klammern %% fold %%
-	- [ ] prozentrechnung %% fold %%
-	- [ ] dreisatz %% fold %%
+- [ ] lernkontrolle bzw. wissenstandskontroll erstellen 
+	- [ ] bruchrechnung 
+	- [ ] punkt vor strich rechnung 
+	- [ ] klammern 
+	- [ ] prozentrechnung 
+	- [ ] dreisatz 
 	- [ ] geometrie
 	- [ ] koordinatensystem
 - [ ] arbeitsblatt mit
-	- [ ] durchschnittbrechnung %% fold %%
+	- [ ] durchschnittbrechnung 
 
 ## <font color="#8db3e2">8a</font> Lisa-Marie Rohr (roh)
 ### 2026-09-04
@@ -120,17 +120,17 @@ ___
 - [ ] Assoziativgesetz
 - [ ] Distributivgesetz
 ### 2026-08-31
-- [ ] Lösung des Aufgabenblatts besprochen insbesondere die Aufgabe mit der Periodenumwandlung in einen Bruch %% fold %%
-### 2026-08-24 %% fold %%
-- [ ] sagen dass ich Arbeitsblatt am Ende der Stunde einsammel %% fold %%
- %% fold %%
+- [ ] Lösung des Aufgabenblatts besprochen insbesondere die Aufgabe mit der Periodenumwandlung in einen Bruch 
+### 2026-08-24 
+- [ ] sagen dass ich Arbeitsblatt am Ende der Stunde einsammel 
+ 
 - [ ] division nochmal anschreiben 
 - [ ] addition anschreiben 
 - [ ] addition besprechen 
 - [ ] gemischte Buchschreibweise 
 - [ ] Erklärung letzte Aufgabe 
 - [ ] Arbeitsblatt rechenweg kontrollieren 
-	- [ ] einsammeln  %% fold %%
+	- [ ] einsammeln  
 
 - [ ] Potenzgesetze und deren Verbindung zur Bruchrechnung
 ### 2026-08-18
@@ -148,7 +148,7 @@ ___
 
 - Größenvergleich  halber Liter, 0,33 L, ein viertel Liter ein Drittel Liter, 0,75 L, 0,2 L, ein achtel Liter, 200 milli Liter von einem Liter wurden getrunken, 40 Zentiliter.
 	- jeweils ne 1Liter Flasche ausmalen 
-- 3/5 vs 2/3 $\frac{3}{5}\fbox{|\quad |} \frac{2}{3}$ $\frac{3}{5}\;\fbox{\phantom{6}}\;\frac{2}{3}$ %% fold %%
+- 3/5 vs 2/3 $\frac{3}{5}\fbox{|\quad |} \frac{2}{3}$ $\frac{3}{5}\;\fbox{\phantom{6}}\;\frac{2}{3}$ 
 - 3/4 vs 5/8
 - 2/3 vs 5/8
 - 2/3 vs 6/8
@@ -230,7 +230,7 @@ ___
 - Geometrie im Koordinatensystem
 - Geometrische Terme
 - Gleichungen (nur das)
-- Gleichungen und Terme %% fold %%
+- Gleichungen und Terme 
 - Gleichungen und Ungleichungen
 - Kombinatorik
 - Proportionale Zuordnungen
@@ -283,7 +283,7 @@ ___
 	- $a^{1/3}=\sqrt[3]{ a }$
 	- $a^{-1/2}=\frac{1}{\sqrt{ a }}$
 - Additon böse... xD ⟹ binomische Formeln
-	- das ist ok: $a^{3} + a^{3} = 2(a^{3})=2a^{3}$ %% fold %%
+	- das ist ok: $a^{3} + a^{3} = 2(a^{3})=2a^{3}$ 
 	-  $a^{3} + a^{3}  + a^{3}+ a^{3}+ a^{3} = 5(a^{3})=5a^{3}$
 	- <u>Beachte</u>
 		- gleiche Potenz und gleiche Basis
@@ -292,10 +292,10 @@ ___
 		- $a^{3} + a^{3} \ne (a+a)^{3}$
 		- $a^{3} + a^{3} \ne (2a)^{3}$
 		- auch <font color="#ff0000">nicht</font> $(a+b)^{2}\ne a^{2} + b^{2}$
-		- insbesondere <font color="#ff0000">nicht</font> $(a+b)^{3}\ne a^{3} + b^{3}$ %% fold %%
-# Quersummenregel %% fold %%
-==Die Quersummenregel hilft dir zu prüfen, ob eine Zahl ohne Rest durch **3** oder **9** teilbar ist==. Du rechnest alle Ziffern der Zahl zusammen. Ist diese Quersumme durch 3 oder 9 teilbar, ist es die große Zahl auch. %% fold %%
- %% fold %%
+		- insbesondere <font color="#ff0000">nicht</font> $(a+b)^{3}\ne a^{3} + b^{3}$ 
+# Quersummenregel 
+==Die Quersummenregel hilft dir zu prüfen, ob eine Zahl ohne Rest durch **3** oder **9** teilbar ist==. Du rechnest alle Ziffern der Zahl zusammen. Ist diese Quersumme durch 3 oder 9 teilbar, ist es die große Zahl auch. 
+ 
 So funktioniert die Regel
 
 - **Quersumme bilden:** Du addierst alle einzelnen Ziffern einer Zahl. Beispiel: Bei der Zahl 387 rechnest du 3 + 8 + 7 = 18.
@@ -304,9 +304,9 @@ So funktioniert die Regel
 
 - **Teilbarkeit durch 9:** Wenn die Quersumme durch 9 teilbar ist, ist die ganze Zahl durch 9 teilbar (18 : 9 = 2, also ist 387 auch durch 9 teilbar).
 # Wiederholung Bruchrechnung
- %% fold %%
+ 
 Was sind die rationalen Zahlen?
-$$ %% fold %%
+$$ 
 \mathbb{Q}=\left\{ \frac{p}{q}:p,q\in\mathbb{Z} \text{ und } q\ne 0 \right\} 
 $$
 Addition, Subtraktion, Multiplikation und Division von Brüchen an schreiben
@@ -377,7 +377,7 @@ $x=\frac{\pu{ 123}}{90}$
 Quersummenregel $1+2+3=6$ ist durch 3 teilbar
 $x=\frac{\pu{ 41}}{30}$
 
-# Einheiten umrechnen %% fold %%
+# Einheiten umrechnen 
 - $1~\mathrm{inch} =2.54~\mathrm{ cm}$ 
 	- $1=\frac{\pu{ 1 inch }}{\pu{ 2.54cm }}=\frac{\pu{ 2.54cm }}{\pu{ 1 inch }}$
 	- $\pu{ 64cm }=\pu{ 64 \cancel{cm} } \cdot \frac{\pu{ 1inch }}{\pu{ 2.54\cancel{cm} }}= \frac{64}{2.54}\pu{ inch }=\pu{ 25.19685 inch }=\pu{ 25.2 inch }$
@@ -430,16 +430,16 @@ $\frac{9}{27}\fbox{>}\frac{3}{18}$\\
 $18, 36,{\color{orange}54},72,\dots$\\
  $27,{\color{orange} 54 },81,...$  \\
 ⟹ $\frac{3}{18}\cdot \frac{3}{3}=\frac{9}{54}$\\
-⟹$\frac{9}{27}\cdot \frac{2}{2}=\frac{18}{54}$\\ %% fold %%
+⟹$\frac{9}{27}\cdot \frac{2}{2}=\frac{18}{54}$\\ 
 
 #### e)
 $\frac{6}{18}\fbox{=} \frac{9}{27}$
-$\frac{6}{18}=\frac{6\cdot \color{cyan}3}{18\cdot \color{cyan} 3}=\frac{18}{54}$ %% fold %%
+$\frac{6}{18}=\frac{6\cdot \color{cyan}3}{18\cdot \color{cyan} 3}=\frac{18}{54}$ 
 $\frac{9}{27}=\frac{9\cdot \color{cyan}2}{27\cdot \color{cyan}2}=\frac{18}{54}$
 
 #### f)
 $-\frac{11}{12}\fbox{>} -\frac{34}{36}$
-$-\frac{11}{12}=\frac{11\cdot \color{cyan}3}{12 \cdot \color{cyan}3}=-\frac{33}{36}$ %% fold %%
+$-\frac{11}{12}=\frac{11\cdot \color{cyan}3}{12 \cdot \color{cyan}3}=-\frac{33}{36}$ 
 
 #### g)
 $\frac{4}{9}\fbox{} \frac{5}{11}$
@@ -459,7 +459,7 @@ $-\frac{18}{7}=-\frac{18\cdot \color{cyan} 2}{7\cdot \color{cyan}2}=-\frac{36}{1
 #### a)
 $\frac{3}{5}+\frac{5}{4}$
 $=\frac{3\cdot \color{cyan}4}{5\cdot \color{cyan}4}+\frac{5\cdot \color{orange}5}{4\cdot\color{orange}5}$ 
-$=\frac{12+25}{20}$ %% fold %%
+$=\frac{12+25}{20}$ 
 $=\frac{37}{20}=1,85$
 #### b) 
 $\frac{8}{3}-\frac{7}{2}+\frac{13}{5}$
@@ -468,7 +468,7 @@ Reihenfolge ausgerechnet werden!:
 $\left( \frac{8}{3}-\frac{7}{2} \right)+\frac{13}{5} \ne\frac{8}{3}-\left( \frac{7}{2}+\frac{13}{5} \right)$
 $\underset{ \small \text{ kgV}(3,2)=6 }{ = }\left( \frac{8\cdot \color{cyan}2 }{3\cdot \color{cyan}2}-\frac{7\cdot \color{orange}3}{2\cdot \color{orange}3} \right)+\frac{13}{5}$ 
 $=\frac{16-21}{6} +\frac{13}{5}\underset{ \text{kgV}(6,5)=30 }{ = } \frac{-5\cdot {\color{cyan}5}+13\cdot \color{orange}6}{30}$
-$=\frac{-25+78}{30}=\frac{53}{30}=1,7\overline{6}$ %% fold %%
+$=\frac{-25+78}{30}=\frac{53}{30}=1,7\overline{6}$ 
 
 ---
 Hier muss in der richtigen\\
@@ -487,7 +487,7 @@ $=\frac{16-21}{6} +\frac{13}{5}$\\
 
 $= \frac{-5\cdot {\color{cyan}5}+13\cdot \color{orange}6}{30}$\\
 
-$=\frac{-25+78}{30}=\frac{53}{30}=1,7\overline{6}$ %% fold %%
+$=\frac{-25+78}{30}=\frac{53}{30}=1,7\overline{6}$ 
 
 ---
 
@@ -511,10 +511,10 @@ $=\frac{21 \cdot  \cancel{ 7 }} {\cancelto{ 7 }{ 49 } \cdot 9}=\frac{\cancelto{ 
 $\frac{21 \cdot 3 \cdot 35}{49 \cdot 15 \cdot 9}$
 $=\frac{63\cdot 35}{735\cdot 9}$
 $=\frac{2205}{6615}=\frac{1}{3}$
-oder %% fold %%
+oder 
 $\frac{21 \cdot \cancel{ 3 } \cdot 35}{49 \cdot \cancelto{ 5 }{ 15 } \cdot 9}=\frac{21 \cdot \cancelto{ 7 }{ 35 }}{49\cdot \cancel{ 5 } \cdot 9}$
 $=\frac{21 \cdot  \cancel{ 7 }} {\cancelto{ 7 }{ 49 } \cdot 9}=\frac{\cancelto{ 3 }{ 21 }}{\cancel{ 7 }\cdot 9}$
-$=\frac{3}{9}=\frac{1}{3}=0.\bar{3}$ %% fold %%
+$=\frac{3}{9}=\frac{1}{3}=0.\bar{3}$ 
 #### e) 
 $\frac{75}{36} \cdot \frac{144}{125}=$
 $=\frac{\cancel{ 25 }\cdot 3}{\cancel{ 12 }\cdot 3} \cdot \frac{12\cdot \cancel{ 12 }}{\cancel{ 25 } \cdot 5}=\frac{\cancel{ 3 }\cdot  12 }{\cancel{ 3 } \cdot 5}$
@@ -568,7 +568,7 @@ $\mathrm{II}\quad 10x=\pu{ 08.8888\dots }$
 
 
 
-$2,35\overline{7}$ %% fold %%
+$2,35\overline{7}$ 
 $x=\pu{ 2,357777\dots }$
 $\mathrm{I}\quad100x=\pu{ 235,7777\dots }$
 $\mathrm{II}\quad1000x=\pu{ 2357,777\dots }$
@@ -588,8 +588,8 @@ $x=\frac{\pu{ 41}}{30}$
 ## Dreisatz
 ## Prozentrechnung + Vergleich mit Promille & Parts per million
 # Gleichungen umstellen <font color="#92d050">Blick ins Buch</font>
-- Klammer auflösen - Distributivgesetz %% fold %%
-- Minuszeichen vor der Klammer %% fold %%
+- Klammer auflösen - Distributivgesetz 
+- Minuszeichen vor der Klammer 
 - Ausklammern von gemeinsamen Faktoren
 
 ## Kommutativgesetz
