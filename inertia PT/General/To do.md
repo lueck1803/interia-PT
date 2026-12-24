@@ -308,8 +308,9 @@
 - [ ] Decken ordentlich
 - [ ] stab wieder auf Klohalter
 - [ ] scrolling plugin mac
-- [ ] creases raus
-- [ ] fold sync testen
+- [x] creases raus
+	- [ ] auch am Mac
+- [x] fold sync testen
 - [x] foldstate raus, sieht hässlich aus
 - [x] Maulwurf einscannen
 - [x] im Aldi Einkaufen
