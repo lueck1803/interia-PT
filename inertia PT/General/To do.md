@@ -306,6 +306,7 @@
 
 - [ ] Decken ordentlich
 - [ ] stab wieder auf Klohalter
+- [ ] fertig kochen
 - [x] scrolling plugin mac
 - [x] creases raus
 	- [x] auch am Mac
