@@ -312,6 +312,7 @@
 - [ ] pilze waschen 
 - [ ] Pizza in den Keller 
 - [ ] Entfernungsmesser testen 
+- [ ] Inventur 
 - [ ] Kaffeesatz 
 - [ ] Einkaufswagen weg 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
