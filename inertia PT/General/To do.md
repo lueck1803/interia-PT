@@ -390,11 +390,6 @@
 - [ ] was sind die wichtigsten Informationen eines Streifen Diagramms
 	- [ ] was sind die beiden arten eines Streifen Diagramms, wie heißen und unterscheiden sie sich
 
-- [x] Physik in andere Datei rüber 
-- [x] wie viele tr sollen bestellt werden
-	- [x] alle 8a
-	- [x] 8b mit Amela und Viktoria aber ohne Fynn
-- [x] Aus der 8d schul.cloud raus löschen?
 
 - [ ] 30°C Wäsche
 	- [x] anstellen 
@@ -444,9 +439,6 @@
 
 
 - [ ] yusufs Mutter schreiben dass Yusuf so ein Mysterium ist😅
-- [ ] Alexia 
-	- [ ] tipp schicken, wie sie Töne finden kann und Chord progression
-	- [ ] Chords 
 - [ ] Gitarre
 	- [ ] 8 saiter chords anschauen
 	- [ ] 8 saiter scales anschauen
@@ -459,7 +451,6 @@
 	- [ ] Gitarrenkabel ausprobieren
 	- [ ] minotaur Gitarregurt richtig anbringen 
 	- [ ] gurt am Bass anbringen 
-- [ ] Obsidian, welches Plugin macht bugs, wenn ich zweimal die gleiche md file in zwei tabs in der split ansicht aufhabe?
 - [ ] rechtschreiberkennung in schul.cloud
 - [ ] großen Karton wegwerfen+kleinen Karton archivieren 
 - [ ] Wörter aus wh40k notieren 
@@ -472,17 +463,11 @@
 - [ ] Auftriebskraft Tafelaufschrieb vorbereiten 
 - [ ] Aufgaben zum hydrostatischen druck+Denksport Physik+Arbeitsblatt 
 - [ ] Physik 10a meine 3. Hand mitnehmen+waage
-- [x] Xenias Mutter anrufen/Telefonnummer suchen
-	- egal
 - was kosten die Karten für die klangphonics + Arthur und mir ne Karte kaufen+ Donnerstag 
 	- [x] live session anschauen und Arthur schicken 
 	- karten mit Arthur gekauft 
-- [x] Nach krtek stickern schauen und in whatsapp + signal hochladen
 - [ ] andreas Folien anschauen 
 - [ ] Kraftsport 
-- [x] 10 a Schulportal+schul.cloud Prüfung+ Mitarbeit samiha und Lina+ candis+2026-12-08zarar+imran
-	- [x] Hausaufgabe dort eintragen Arbeitsblatt nr5 + Videos Schauen 
-	- [x] foto von Tafel 
 - [ ] video mit waage und archimedischem Prinzip 
 - [ ] Aufschrieb zum Unterricht 10er Physik
 - [ ] Trae und Anouar Hausmeisterdienst
