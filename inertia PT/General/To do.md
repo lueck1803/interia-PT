@@ -305,6 +305,8 @@
 		- [ ] zusammen legen
 
 - [ ] Decken ordentlich
+- [ ] Nudeln kochen 
+- [ ] Essen in den Kühlschrank
 - [ ] 8saiter gp sachen wieder raus werfen
 - [ ] stab wieder auf Klohalter
 - [ ] fertig kochen
