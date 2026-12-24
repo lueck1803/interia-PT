@@ -311,7 +311,8 @@
 - [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font>
 	- [ ] nochmal testen in dem ich die unteren 6 Saiten auf D und dann auf C tune
 	- [ ] Tonabnehmer etwas höher drehen 
-	- [ ] Batterie notwendig?
+	- [x] Batterie notwendig?
+	- [ ] Video zu 7 saiter, warum beliebt 
 	- [ ] die Saiten auch zurück.
 	- [ ] mir vorher nochmal das eine video zum sound der 8 saiter anschauen/hören...
 	- [ ] gitarrenkabel und werkzeug was dabei war nicht vergessen
