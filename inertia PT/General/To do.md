@@ -307,6 +307,7 @@
 
 - [ ] Decken ordentlich
 - [ ] stab wieder auf Klohalter
+- [ ] Maulwurf einscannen
 - [x] im Aldi Einkaufen
 - [ ] Nähmaschine einpacken 
 - [ ] Pfandflaschen Sammler aufstellen 
