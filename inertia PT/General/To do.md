@@ -308,7 +308,7 @@
 - [ ] stab wieder auf Klohalter
 - [x] scrolling plugin mac
 - [x] creases raus
-	- [ ] auch am Mac
+	- [x] auch am Mac
 - [x] fold sync testen
 - [x] foldstate raus, sieht hässlich aus
 - [x] Maulwurf einscannen
@@ -317,7 +317,7 @@
 - [ ] Pfandflaschen Sammler aufstellen 
 - [ ] Laptop aus
 - [ ] pilze waschen 
-- [ ] Pizza in den Keller 
+- [x] Pizza in den Keller 
 - [ ] Entfernungsmesser testen 
 - [x] Inventur 
 - [ ] Äpfel waschen 
