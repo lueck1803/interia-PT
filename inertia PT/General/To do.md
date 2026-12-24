@@ -1,7 +1,7 @@
 - ich <font color="#ff0000">will meine Arbeit Publikations fähig machen</font>
 - regelmäßig den <font color="#00fa9a">Blutdruck</font> messen
 - ohr eincremen /Teebaumöl test
-# Mantra
+# Mantra %% fold %%
 -  wer am <font color="#92d050">Schlaf spart</font>, <font color="#ff0000">zahlt</font> mit dem <font color="#ff0000">ganzen Tag.</font> 
 	- Schlafquantität 
 	- Schlafqualität
@@ -260,7 +260,7 @@
 - ⟹❌ Keine Schwäche 
 	- <font color="#00b0f0">⤷ intelligenteste Form der Stärke</font>
 
-### 6 - Wabi - Sabi 
+### 6 - Wabi - Sabi  %% fold %%
 - <font color="#7cfc00">Das Unvollkommene hat seinen Wert</font>
 - Tiefverankerte Ästhetische Haltung
 - ⤷ <font color="#00b0f0">Die Schönheit erkennen im </font>
@@ -284,7 +284,7 @@
 	- <font color="#ff69b4">schlägt</font> ⚡
 	- <font color="#92d050">perfektes</font> <font color="#ff0000">Nichtstun</font> 😴
 
-### Fazit 
+### Fazit  %% fold %%
 - Verhaltensänderung scheitert selten im Kern an zu wenig Willenskraft im Moment 
 - Sie scheitert daran, dass wir uns überhaupt in die Lage bringen, dauernd gegen uns Selbst kämpfen zu müssen.
 - Leute mit der besten Selbstkontrolle nutzen sie, in dem sie Versuchungen von Vorneherein aus dem Weg räumen
@@ -293,7 +293,7 @@
 - Warm annehmen ⟸ ❌ Perfektionismus
 - Winzige Schritte ⟸ ❌ großer Wurf
 - Freundlichkeit gegenüber uns selbst ⟸ ❌ Kampf gegen sich selbst
-# unsortiert 
+# unsortiert %% fold %%
 - <font color="#e36c09">Produktiv?</font>
 - <font color="#7cfc00">Selbstbefreiung hören</font> 
 - <font color="#00fa9a">Geschnipselte Äpfel</font> sind immer so <font color="#ff3d3d">schnell weg gefuttert</font>
@@ -2292,17 +2292,17 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 
 # tägliches
 
-## Wohnbereich 
+## Wohnbereich  %% fold %%
 - [ ] Esstisch wischen 
 - [ ] Sofa saugen 
 - [ ] Boden saugen
 - [ ] Boden wischen 
-## Schlafbereich 
+## Schlafbereich  %% fold %%
 - [x] Bettwäsche wechseln 
 - [x] Boden saugen 
 - [x] Klamottenfach aufräumen 
 
-## Küche
+## Küche %% fold %%
 - [x] Camembert Tomaten Essen machen 
 - Arbeitsplatte
 	- [x] saugen
@@ -2330,14 +2330,14 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- [ ] mit genug Wasser aufkochen 
 	- [ ] etwas abkühlen lassen
 	- [ ] in Dose füllen und in den Kühlschrank 
-## Bad
+## Bad %% fold %%
 - [x] Bart schneiden
 - [x] Bart Halsregion rasieren
 - [ ] saugen und wischen
 - [ ] Toilette putzen
 - [ ] Toilettendeckel/sitz tauschen 
 - [x] Dusche schrubben 
-## technisches
+## technisches %% fold %%
 - Obsidian 
 	- [x] text wrapper size in shortcut einbauen 
 		-  <span style="color:red;font-size:120%">test</span>
@@ -2350,12 +2350,12 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- [x] deinstall the old git version in windows 
 		- <span style="color:gold">⟹nicht nötig</span>
 
-## Wäsche, Kleidung und Stoffe
+## Wäsche, Kleidung und Stoffe %% fold %%
 - [x] Bettwäsche wechseln
 	- [x] Kopfkissen und Bettdecke 
 	- [x] Spannbettlaken 
 - [x] neuen Schlafanzug 
-## sonstiges
+## sonstiges %% fold %%
 - [x] Kartons wegräumen 
 - [x] wann ist der Vortrag im hessischen Landesmuseum 
 	- war ein toller Vortrag und ich habe Laura kennengelernt 
@@ -2367,7 +2367,7 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 
 
 
-# Masterarbeit
+# Masterarbeit %% fold %%
 - [x] susceptibility 
 	- [x] L extract
 	- [x] berechnen 
@@ -2382,14 +2382,14 @@ Nosfe-Arthur ⇔ Nosfe-Rita
 	- [ ] Theorie 
 - [ ] Code fertig aufräumen 
 
-# Gesundheit
+# Gesundheit %% fold %%
 - [x] beim nächsten Arzt Besuch bei Herrn lojko die Patienten akte wieder mitnehmen 
 ## körperlich
 
 ## mental
 - [x] Notizen zu *why you can't finish simple tasks* machen
 - [x] Notizen zur Kommunikation Friedemann schulz von Thun 
-# Arbeit
+# Arbeit %% fold %%
 - [ ] mir überlegen was ich anders mache. Lehrer werde ich nicht
 	- [ ] sind zu viele Namen 
 	- [ ] zu viele Persönlichkeiten
@@ -2559,7 +2559,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 	- [x] pw in heylogin eintragen 
 - [x] Outlook task planner zeug eintragen was mir Mischa aufgetragen und nicht selbst schon eingetragen hat 
 - [ ] 
-# Papierkram
+# Papierkram %% fold %%
 - [x] Zählerstand eintragen 
 	- [x] Mail an Bauverein geschickt 
 	- [x] in den Briefkasten schauen 
@@ -2607,7 +2607,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] neuen Drucker aufbauen 
 - [ ] 
  
-# Ahl
+# Ahl %% fold %%
 - [ ] nach Granatapfelpflanzen schauen 
 - [ ] Fahrrad auspacken und fahren 
 - [ ] Maronen in den Wald setzen
@@ -2635,7 +2635,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] Holz holen
 - [x] Papa zeigen wie er gerade und ungerade Seiten eines scans merged
 	- hat mit scan Gear viel besser geklappt als mit pdftk
-# wenn ich lust und zeit habe
+# wenn ich lust und zeit habe %% fold %%
 - [x] Fenster putzen 
 - Carcassonne 
 	- [ ] Eclipse Updaten
@@ -2669,7 +2669,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] Klarspüler clip zurecht schneiden/schleifen 
 	- hat ganz gut geklappt mit der kleinen Akkuflex 
 
-# Nähen, Malen, Basteln und Reparieren 
+# Nähen, Malen, Basteln und Reparieren  %% fold %%
 - [ ] Uhr reparieren 
 - [ ] Chiphalter reparieren 
 	- metall 2 Komponenten Kleber verwenden 
@@ -2709,7 +2709,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x]  Schlafanzughose flicken
 - [x] Jack Wolfskin Schuhe Schnürsenkel reparieren
 - [x] graue hose Knopf reparieren 
-# Pflanzen 
+# Pflanzen  %% fold %%
 - [x] tieferes basin für Lotus 
 - [ ] spät herbst/Winter neue Maronen stratifizieren 
 	- [ ] dafür die Hydrokultur Töpfe nehmen 
@@ -2750,7 +2750,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 	- [ ] 5 tropfen Apfelessig in auf eine halbe Tasse Wasser ⟹ nur dippen 
 	- [ ] Bananenschalen (bio) wasser 24h einweichen 
 - [x] carnivoren umsetzen 
-# Musik
+# Musik %% fold %%
 
 - [ ] tapping ⟹ romance is dead zu gp üben
 - [ ] ⟹ anasasis (xenophontis)
@@ -2830,13 +2830,13 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] pod go neben sofa stellen und dort an den strom anschließen 
 - [ ] mal ne flying V anschauen 
 	- [ ] ESP SV-STD WH
-# Lesen und Hören
+# Lesen und Hören %% fold %%
 - [ ] Universum in einem einzigen Atom 
 - [ ] Einführung in die Charakterkunde 
-# Filme, Serien und Dokus 
+# Filme, Serien und Dokus  %% fold %%
 - [x] <span style="color:gold">ghostbusters runterladen</span> 
 - [x] <span style="color:coral">paartherapie S3 runterladen</span> 
-# Alt
+# Alt %% fold %%
 - [x] zeit stoppen wie lange ich zum Schulgarten gießen brauche 
 	- ⤷~ 30 min 
 - [x] Handyhalterung an Fahrrad anbringen und ne Testfahrt machen 
@@ -3237,7 +3237,7 @@ Für beide Plattformen (mit weniger Code): Flutter (Dart) oder React Native (Jav
 - [x] Wetterstation Batterien tauschen
 - [x] job news letter deabonnieren
 
-# Wanderung 26-07-11 mit Freddie
+# Wanderung 26-07-11 mit Freddie %% fold %%
 ## Daten/Infos
 - Treffen
 	- am Hbf in DA 
