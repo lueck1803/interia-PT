@@ -307,7 +307,7 @@
 - [ ] Decken ordentlich
 - [ ] Nudeln kochen 
 - [ ] Essen in den Kühlschrank
-- [ ] Duftkerze leeren 
+- [ ] Duftkerze leeren und spülen 
 - [ ] 8saiter gp sachen wieder raus werfen
 - [ ] stab wieder auf Klohalter
 - [ ] fertig kochen
