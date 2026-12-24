@@ -307,6 +307,7 @@
 
 - [ ] Decken ordentlich
 - [ ] stab wieder auf Klohalter
+- [ ] scrolling plugin mac
 - [x] Maulwurf einscannen
 - [x] im Aldi Einkaufen
 - [ ] Nähmaschine einpacken 
