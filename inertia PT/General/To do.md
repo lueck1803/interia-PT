@@ -1,7 +1,7 @@
 - ich <font color="#ff0000">will meine Arbeit Publikations fähig machen</font>
 - regelmäßig den <font color="#00fa9a">Blutdruck</font> messen
 - ohr eincremen /Teebaumöl test
-# Mantra
+# Mantra %% fold %%
 -  wer am <font color="#92d050">Schlaf spart</font>, <font color="#ff0000">zahlt</font> mit dem <font color="#ff0000">ganzen Tag.</font> 
 	- Schlafquantität 
 	- Schlafqualität
@@ -320,7 +320,7 @@
 - [ ] Kaffeesatz 
 - [ ] Einkaufswagen weg 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
-- [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font>
+- [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font> %% fold %%
 	- [ ] nochmal testen in dem ich die unteren 6 Saiten auf D und dann auf C tune
 	- [ ] Tonabnehmer etwas höher drehen 
 	- [x] Batterie notwendig?
@@ -332,17 +332,10 @@
 	- [ ] den rest behalte ich denke ich..
 	- [ ] den anderen gurt mal anschauen und das gitarren kabel ausprobieren
 	- [ ] schonmal auf session nach der 6 oder 7 saiter ibanez schauen 
-- [x] Spülmaschine  anstellen 
 - [ ] Spülmaschine ausräumen 
-- [x] Essen 
-- [x] essen kochen 
-- [x] <font color="#ff6e6e">Messer abziehen</font> 
 - [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
 - [ ] ==🟠Kaffeesatz== 
 - [ ] ==🟢Krafttraining== 
-- [x] neuen Obsidian stil am handy zurück ändern?
-	- [x] nö ist eigentlich ganz geil so^^
-- [x] apfel schneiden und essen
 
 - [ ] in annas one drive schauen 
 - [ ] jede unentschuldigte Stunde ist eine 6
