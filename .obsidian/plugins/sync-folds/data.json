@@ -1,0 +1,13 @@
+{
+  "enableSync": true,
+  "folds": {
+    "inertia PT/General/To do.md": {"folds":[{"from":300,"to":304},{"from":306,"to":307},{"from":324,"to":335}],"lines":3267},
+    "inertia PT/Masterthesis/To Do (Masterthesis).md": {"folds":[{"from":786,"to":827}],"lines":1710},
+    "inertia PT/Vertretrungslehrer/Images/BAS/Mathe/8te Klasse/Bruchrechnung - Rationale Zahlen.md": {"folds":[{"from":6,"to":27},{"from":28,"to":36}],"lines":95},
+    "inertia PT/Vertretrungslehrer/Mathe/8te Klasse/Bruchrechnung - Rationale Zahlen.md": {"folds":[{"from":28,"to":36}],"lines":218},
+    "inertia PT/Vertretrungslehrer/Mathe/8te Klasse/Mathe 8.md": {"folds":[{"from":379,"to":402}],"lines":631},
+    "inertia PT/Vertretrungslehrer/Physik 8.md": {"folds":[{"from":17,"to":70},{"from":395,"to":397}],"lines":425},
+    "inertia PT/Vertretrungslehrer/Physik/Physik 8.md": {"folds":[{"from":17,"to":70},{"from":409,"to":411},{"from":409,"to":411}],"lines":439},
+    "inertia PT/Vertretrungslehrer/Vertretungslehrer.md": {"folds":[{"from":246,"to":247},{"from":248,"to":255},{"from":1455,"to":1679},{"from":2683,"to":2694}],"lines":3062}
+  }
+}
