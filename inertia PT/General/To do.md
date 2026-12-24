@@ -308,6 +308,8 @@
 - [ ] Nudeln kochen 
 - [ ] Essen in den Kühlschrank
 - [ ] Duftkerze leeren und spülen 
+- [ ] Papiermüll 
+- [ ] Gelben Sack 
 - [ ] 8saiter gp sachen wieder raus werfen
 - [ ] stab wieder auf Klohalter
 - [ ] fertig kochen
