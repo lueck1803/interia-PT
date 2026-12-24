@@ -312,6 +312,8 @@
 	- [x] auch am Mac
 - [x] fold sync testen
 	- scheint nicht zu funktionieren?
+	- da muss man das gitignore hinzufügen, das mag ich nicht
+	- [ ] wieder deinstallieren
 - [x] foldstate raus, sieht hässlich aus
 - [x] Maulwurf einscannen
 - [x] im Aldi Einkaufen
