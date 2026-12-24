@@ -126,9 +126,8 @@
 - kein Medienkonsum
 - Achtsamkeit 
 - Körperpflege 
-- frische Luft %% fold %%
-- mich und mein Leben im Griff haben %% fold %%
- %% fold %%
+- frische Luft 
+- mich und mein Leben im Griff haben 
 ## japanische 1-Minutenregel 
 ### 1 - Kaizen
 - <font color="#7cfc00">jeden Tag ein kleiner Schritt </font>
@@ -261,7 +260,7 @@
 - ⟹❌ Keine Schwäche 
 	- <font color="#00b0f0">⤷ intelligenteste Form der Stärke</font>
 
-### 6 - Wabi - Sabi %% fold %%
+### 6 - Wabi - Sabi 
 - <font color="#7cfc00">Das Unvollkommene hat seinen Wert</font>
 - Tiefverankerte Ästhetische Haltung
 - ⤷ <font color="#00b0f0">Die Schönheit erkennen im </font>
