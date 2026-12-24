@@ -306,6 +306,7 @@
 	- [ ] zusammen legen
 
 - [ ] im Aldi Einkaufen
+- [ ] Kaffeesatz 
 - [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font>
 	- [ ] nochmal testen in dem ich die unteren 6 Saiten auf D und dann auf C tune
 	- [ ] Tonabnehmer etwas höher drehen 

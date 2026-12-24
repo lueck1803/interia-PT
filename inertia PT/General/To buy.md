@@ -24,6 +24,9 @@
 - [ ] Nudeln 
 - [ ] tofu
 - [ ] Hafermilch 
+- [ ] saft
+- [ ] kohl
+- [ ] hummus
 - [x] Äpfel 
 - [x] Toast 
 - [x] Pizza
