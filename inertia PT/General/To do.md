@@ -308,6 +308,7 @@
 - [x] im Aldi Einkaufen
 - [ ] Nähmaschine einpacken 
 - [ ] Pfandflaschen Sammler aufstellen 
+- [ ] Laptop aus
 - [ ] Kaffeesatz 
 - [ ] Einkaufswagen weg 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
