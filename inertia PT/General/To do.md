@@ -306,14 +306,11 @@
 
 - [ ] Decken ordentlich
 - [ ] 8saiter gp sachen wieder raus werfen
-- [x] foldstate raus
-- [x] sync folds
 - [ ] stab wieder auf Klohalter
 - [ ] fertig kochen
 - [ ] Nähmaschine einpacken 
 - [ ] Pfandflaschen Sammler aufstellen 
-- [x] Laptop aus
-- [ ] pilze waschen 
+- [x] pilze waschen 
 - [ ] Entfernungsmesser testen 
 - [ ] Äpfel waschen 
 - [ ] Brokkoli 
@@ -332,9 +329,7 @@
 	- [ ] den rest behalte ich denke ich..
 	- [ ] den anderen gurt mal anschauen und das gitarren kabel ausprobieren
 	- [ ] schonmal auf session nach der 6 oder 7 saiter ibanez schauen 
-- [x] Spülmaschine ausräumen 
 - [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
-- [x] ==🟠Kaffeesatz== 
 - [ ] ==🟢Krafttraining== 
 
 - [ ] in annas one drive schauen 
