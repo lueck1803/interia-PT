@@ -307,6 +307,8 @@
 - [ ] Decken ordentlich
 	- [ ] test
 - [ ] 8saiter gp sachen wieder raus werfen
+- [ ] foldstate raus
+- [ ] sync folds
 - [ ] stab wieder auf Klohalter
 - [ ] fertig kochen
 - [ ] Nähmaschine einpacken 
