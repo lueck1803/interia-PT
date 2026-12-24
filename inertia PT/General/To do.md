@@ -320,7 +320,7 @@
 - [ ] Kaffeesatz 
 - [ ] Einkaufswagen weg 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
-- [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font> %% fold %%
+- [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font>
 	- [ ] nochmal testen in dem ich die unteren 6 Saiten auf D und dann auf C tune
 	- [ ] Tonabnehmer etwas höher drehen 
 	- [x] Batterie notwendig?
