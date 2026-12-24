@@ -309,6 +309,7 @@
 - [ ] stab wieder auf Klohalter
 - [ ] scrolling plugin mac
 - [ ] fold sync testen
+- [ ] foldstate raus, sieht hässlich aus
 - [x] Maulwurf einscannen
 - [x] im Aldi Einkaufen
 - [ ] Nähmaschine einpacken 
