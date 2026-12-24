@@ -309,6 +309,8 @@
 - [ ] Nähmaschine einpacken 
 - [ ] Pfandflaschen Sammler aufstellen 
 - [ ] Laptop aus
+- [ ] pilze waschen 
+- [ ] Pizza in den Keller 
 - [ ] Kaffeesatz 
 - [ ] Einkaufswagen weg 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
