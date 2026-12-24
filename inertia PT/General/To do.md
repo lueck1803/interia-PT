@@ -305,7 +305,6 @@
 	- [ ] zusammen legen
 
 - [ ] Decken ordentlich
-	- [ ] test
 - [ ] 8saiter gp sachen wieder raus werfen
 - [x] foldstate raus
 - [x] sync folds
