@@ -307,19 +307,18 @@
 - [ ] Decken ordentlich
 	- [ ] test
 - [ ] 8saiter gp sachen wieder raus werfen
-- [ ] foldstate raus
-- [ ] sync folds
+- [x] foldstate raus
+- [x] sync folds
 - [ ] stab wieder auf Klohalter
 - [ ] fertig kochen
 - [ ] Nähmaschine einpacken 
 - [ ] Pfandflaschen Sammler aufstellen 
-- [ ] Laptop aus
+- [x] Laptop aus
 - [ ] pilze waschen 
 - [ ] Entfernungsmesser testen 
 - [ ] Äpfel waschen 
 - [ ] Brokkoli 
 - [ ] Keller Schlüsselloch 
-- [ ] Kaffeesatz 
 - [ ] Einkaufswagen weg 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
 - [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font> 
