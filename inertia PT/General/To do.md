@@ -306,9 +306,9 @@
 
 
 - [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
-- [x] Spülmaschine einräumen 
+- [ ] Spülmaschine einräumen 
 - [ ] Nudeln in den Kühlschrank 
-- [ ] Zähne putzen 
+- [x] Zähne putzen 
 - [ ] duschen
 - [ ] Kaffeesatz
 - [ ] brühgruppe 
@@ -316,7 +316,7 @@
 	- [ ] weg
 - [ ] französisch aufschreiben 
 - [ ] Duolingo 
-- [ ] Hustensaft 
+- [x] Hustensaft 
 - [ ] hereos to us ausdrucken und timemarker hinzufügen 
 - [ ] Papiermüll 
 - [ ] Gelben Sack 
