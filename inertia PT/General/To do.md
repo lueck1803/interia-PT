@@ -306,7 +306,10 @@
 
 
 - [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
-- [ ] Spülmaschine einräumen 
+- [x] Spülmaschine einräumen 
+- [ ] Nudeln in den Kühlschrank 
+- [ ] Zähne putzen 
+- [ ] duschen
 - [ ] hereos to us ausdrucken und timemarker hinzufügen 
 - [ ] Papiermüll 
 - [ ] Gelben Sack 
