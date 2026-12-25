@@ -305,6 +305,7 @@
 		- [ ] zusammen legen
 
 
+- [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
 - [ ] Papiermüll 
 - [ ] Gelben Sack 
 - [ ] Essen in den Kühlschrank
@@ -336,7 +337,6 @@
 	- [ ] den rest behalte ich denke ich..
 	- [ ] den anderen gurt mal anschauen und das gitarren kabel ausprobieren
 	- [ ] schonmal auf session nach der 6 oder 7 saiter ibanez schauen 
-- [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
 - [ ] ==🟢Krafttraining== 
 
 - [ ] in annas one drive schauen 
