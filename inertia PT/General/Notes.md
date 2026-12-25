@@ -270,7 +270,7 @@ Mein Foto war doch schon 1 Jahr alt. Ich seh auf dem Foto aber irgendwie aufgedu
 
 Du musst dich jetzt 
 Es besteht doch daraus keinerlei Druck für dich eines zu haben. 
-Es wäre natürlich schön, damit ich etwas zum Anschauen habe :P. Ich kann mir dein schönes Antlitz aber schon merken^^.
+Es wäre natürlich schön, damit ich etwas zum Anschauen habe :P. Ich kann mir dein schönes und anmutiges Antlitz aber schon merken^^.
 
 Früher gab's das ja auch nicht mit den Fotos.
 ## 2026-12-24 Arthur 
