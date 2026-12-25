@@ -310,6 +310,8 @@
 - [ ] Nudeln in den Kühlschrank 
 - [ ] Zähne putzen 
 - [ ] duschen
+- [ ] Kaffeesatz
+- [ ] brühgruppe 
 - [ ] hereos to us ausdrucken und timemarker hinzufügen 
 - [ ] Papiermüll 
 - [ ] Gelben Sack 
