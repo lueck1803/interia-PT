@@ -306,6 +306,7 @@
 
 
 - [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
+- [ ] Spülmaschine einräumen 
 - [ ] Papiermüll 
 - [ ] Gelben Sack 
 - [ ] Essen in den Kühlschrank
