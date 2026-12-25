@@ -304,16 +304,17 @@
 		- [ ] aufhängen 
 		- [ ] zusammen legen
 
-- [ ] Decken ordentlich
-- [ ] Nudeln kochen 
-- [ ] Essen in den Kühlschrank
-- [ ] Duftkerze leeren und spülen 
+
 - [ ] Papiermüll 
 - [ ] Gelben Sack 
-- [ ] Essen salzen 
+- [ ] Essen in den Kühlschrank
+- [ ] Decken ordentlich
+- [x] Nudeln kochen 
+- [ ] Duftkerze leeren und spülen 
+- [x] Essen salzen 
 - [ ] 8saiter gp sachen wieder raus werfen
 - [ ] stab wieder auf Klohalter
-- [ ] fertig kochen
+- [x] fertig kochen
 - [ ] Nähmaschine einpacken 
 - [ ] Pfandflaschen Sammler aufstellen 
 - [x] pilze waschen 
