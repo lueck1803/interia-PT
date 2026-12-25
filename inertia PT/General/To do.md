@@ -305,21 +305,21 @@
 		- [ ] zusammen legen
 
 
-- [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
-- [ ] Spülmaschine einräumen 
+- [x] <font color="#7cfc00">Dampfdruck</font> Kochtopf
+- [ ] Spülmaschine ausräumen
 - [ ] Nudeln in den Kühlschrank 
 - [x] Zähne putzen 
 - [ ] duschen
 - [ ] Kaffeesatz
 - [ ] brühgruppe 
 - [x] Fingernägel 
-	- [ ] weg
+	- [x] weg
 - [ ] französisch aufschreiben 
 - [ ] Duolingo 
 - [x] Hustensaft 
 - [ ] hereos to us ausdrucken und timemarker hinzufügen 
-- [ ] Papiermüll 
-- [ ] Gelben Sack 
+- [x] Papiermüll 
+- [x] Gelben Sack 
 - [ ] Essen in den Kühlschrank
 - [ ] Decken ordentlich
 - [x] Nudeln kochen 
@@ -335,7 +335,7 @@
 - [ ] Äpfel waschen 
 - [ ] Brokkoli 
 - [ ] Keller Schlüsselloch 
-- [ ] Einkaufswagen weg 
+- [x] Einkaufswagen weg 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
 - [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font> 
 	- [ ] nochmal testen in dem ich die unteren 6 Saiten auf D und dann auf C tune
