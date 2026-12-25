@@ -312,6 +312,9 @@
 - [ ] duschen
 - [ ] Kaffeesatz
 - [ ] brühgruppe 
+- [ ] Fingernägel 
+- [ ] französisch aufschreiben 
+- [ ] Duolingo 
 - [ ] hereos to us ausdrucken und timemarker hinzufügen 
 - [ ] Papiermüll 
 - [ ] Gelben Sack 
