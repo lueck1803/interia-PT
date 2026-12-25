@@ -315,6 +315,7 @@
 - [ ] Fingernägel 
 - [ ] französisch aufschreiben 
 - [ ] Duolingo 
+- [ ] Hustensaft 
 - [ ] hereos to us ausdrucken und timemarker hinzufügen 
 - [ ] Papiermüll 
 - [ ] Gelben Sack 
