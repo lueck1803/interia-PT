@@ -307,6 +307,7 @@
 
 - [ ] <font color="#7cfc00">Dampfdruck</font> Kochtopf
 - [ ] Spülmaschine einräumen 
+- [ ] hereos to us ausdrucken und timemarker hinzufügen 
 - [ ] Papiermüll 
 - [ ] Gelben Sack 
 - [ ] Essen in den Kühlschrank
