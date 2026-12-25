@@ -312,7 +312,8 @@
 - [ ] duschen
 - [ ] Kaffeesatz
 - [ ] brühgruppe 
-- [ ] Fingernägel 
+- [x] Fingernägel 
+	- [ ] weg
 - [ ] französisch aufschreiben 
 - [ ] Duolingo 
 - [ ] Hustensaft 
