@@ -306,6 +306,7 @@
 
 
 - [x] <font color="#7cfc00">Dampfdruck</font> Kochtopf
+- [ ] die beste Maulwurf f
 - [ ] Droppedal plugin für line 6 pod?
 - [ ] Spülmaschine ausräumen
 - [ ] Nudeln in den Kühlschrank 
