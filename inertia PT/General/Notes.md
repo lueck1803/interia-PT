@@ -278,7 +278,12 @@ Früher gab's das ja auch nicht mit den Fotos.
 Ja unter anderem den Film bzw. Zweiteiler meinte ich. Dort kam der Spruch mit Hektar vs. Liebe vor.
 Im zweiten Teil geht es aber kaum um die Kleider, eigentlich auch schon im ersten Teil nicht mehr so wirklich.
 Die hätten dem ganzen ruhig mehr Zeit geben können.
-Aber ich gehe davon aus, dass der Plan war das an den beiden Weihnachtsfeiertagen zu zeigen, dann kann man da keine richtige 
+Aber ich gehe davon aus, dass der Plan war das an den beiden Weihnachtsfeiertagen zu zeigen, dann kann man da keine richtige Serie draus machen.
+
+Den Film oder die Serie zu Aenne Burda fand ich da gelungener, da ging es mehr um die Kleidung und was sie so als Unternehmer ausgemacht hat.
+Gut ist halt auch ein Biopic.
+
+Den anderen Film mit den schönen Kleidern den ich meinte, ist die Glasbläserin. Die Story ist insgesamt recht schön, auch wenn der durch zwei Ereignisse echt hart getrübt wird, aber so waren die Zeiten nunmal.
 ## 2026-12-24 Arthur 
 Ich werde wohl nach ner 7 saiter oder bariton Gitarre Ausschau halten. 
 
