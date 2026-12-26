@@ -434,7 +434,7 @@
 - [ ] 5a Mathearbeit Termin eintragen 
 - [ ] ali und dastan ärgern ilayda
 - [ ] akteneintrag elias
-- [ ] Anna wegen onedrive Link fragen
+- [x] Anna wegen onedrive Link fragen
 - [x] andere Bilder für die Bandlücke finden 
 - [ ] Metallbindung/Kovaltente Bindung 
 
