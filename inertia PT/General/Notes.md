@@ -273,6 +273,12 @@ Es besteht doch daraus keinerlei Druck für dich eines zu haben.
 Es wäre natürlich schön, damit ich etwas zum Anschauen habe :P. Ich kann mir dein schönes und anmutiges Antlitz aber schon merken^^.
 
 Früher gab's das ja auch nicht mit den Fotos.
+
+---
+Ja unter anderem den Film bzw. Zweiteiler meinte ich. Dort kam der Spruch mit Hektar vs. Liebe vor.
+Im zweiten Teil geht es aber kaum um die Kleider, eigentlich auch schon im ersten Teil nicht mehr so wirklich.
+Die hätten dem ganzen ruhig mehr Zeit geben können.
+Aber ich gehe davon aus, dass der Plan war das an den beiden Weihnachtsfeiertagen zu zeigen, dann kann man da keine richtige 
 ## 2026-12-24 Arthur 
 Ich werde wohl nach ner 7 saiter oder bariton Gitarre Ausschau halten. 
 
