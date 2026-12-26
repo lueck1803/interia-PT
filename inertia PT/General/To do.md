@@ -307,6 +307,7 @@
 
 - [x] <font color="#7cfc00">Dampfdruck</font> Kochtopf
 - [ ] die beste Maulwurf Folge https://youtu.be/su45Azjz-FY?feature=shared
+- [ ] noch ne tolle Folge https://youtu.be/IWDNbU5qmIs?feature=shared
 - [ ] Droppedal plugin für line 6 pod?
 - [ ] Spülmaschine ausräumen
 - [ ] Nudeln in den Kühlschrank 
