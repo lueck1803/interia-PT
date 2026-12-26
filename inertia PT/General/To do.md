@@ -306,15 +306,16 @@
 
 
 - [x] <font color="#7cfc00">Dampfdruck</font> Kochtopf
-- [ ] die beste Maulwurf Folge https://youtu.be/su45Azjz-FY?feature=shared
-- [ ] noch ne tolle Folge https://youtu.be/IWDNbU5qmIs?feature=shared
+- [x] die beste Maulwurf Folge https://youtu.be/su45Azjz-FY?feature=shared
+- [x] noch ne tolle Folge https://youtu.be/IWDNbU5qmIs?feature=shared
 - [ ] Droppedal plugin für line 6 pod?
+- [ ] Wasserkocher entkalken 
 - [ ] Spülmaschine ausräumen
-- [ ] Nudeln in den Kühlschrank 
+- [ ] Nudeln kochen 
 - [x] Zähne putzen 
-- [ ] duschen
-- [ ] Kaffeesatz
-- [ ] brühgruppe 
+- [x] duschen
+- [x] Kaffeesatz
+- [x] brühgruppe 
 - [x] Fingernägel 
 	- [x] weg
 - [ ] französisch aufschreiben 
@@ -323,13 +324,13 @@
 - [ ] hereos to us ausdrucken und timemarker hinzufügen 
 - [x] Papiermüll 
 - [x] Gelben Sack 
-- [ ] Essen in den Kühlschrank
+- [x] Essen in den Kühlschrank
 - [ ] Decken ordentlich
 - [x] Nudeln kochen 
 - [ ] Duftkerze leeren und spülen 
 - [x] Essen salzen 
 - [ ] 8saiter gp sachen wieder raus werfen
-- [ ] stab wieder auf Klohalter
+- [x] stab wieder auf Klohalter
 - [x] fertig kochen
 - [ ] Nähmaschine einpacken 
 - [ ] Pfandflaschen Sammler aufstellen 
