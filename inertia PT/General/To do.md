@@ -305,41 +305,26 @@
 		- [ ] zusammen legen
 
 
-- [x] <font color="#7cfc00">Dampfdruck</font> Kochtopf
 - [x] die beste Maulwurf Folge https://youtu.be/su45Azjz-FY?feature=shared
 - [x] noch ne tolle Folge https://youtu.be/IWDNbU5qmIs?feature=shared
 - [ ] Droppedal plugin für line 6 pod?
 - [x] Wasserkocher entkalken 
 - [ ] Spülmaschine ausräumen
 - [x] Nudeln kochen 
-- [x] Zähne putzen 
-- [x] duschen
-- [x] Kaffeesatz
-- [x] brühgruppe 
-- [x] Fingernägel 
-	- [x] weg
+	- [ ] salzen und ölen
+	- [ ] in den Kühlschrank
 - [ ] französisch aufschreiben 
 - [ ] Duolingo 
-- [x] Hustensaft 
 - [ ] hereos to us ausdrucken und timemarker hinzufügen 
-- [x] Papiermüll 
-- [x] Gelben Sack 
-- [x] Essen in den Kühlschrank
 - [ ] Decken ordentlich
-- [x] Nudeln kochen 
 - [ ] Duftkerze leeren und spülen 
-- [x] Essen salzen 
 - [ ] 8saiter gp sachen wieder raus werfen
-- [x] stab wieder auf Klohalter
-- [x] fertig kochen
 - [ ] Nähmaschine einpacken 
 - [ ] Pfandflaschen Sammler aufstellen 
-- [x] pilze waschen 
-- [ ] Entfernungsmesser testen 
+- [x] Entfernungsmesser testen 
 - [ ] Äpfel waschen 
 - [ ] Brokkoli 
 - [ ] Keller Schlüsselloch 
-- [x] Einkaufswagen weg 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
 - [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font> 
 	- [ ] nochmal testen in dem ich die unteren 6 Saiten auf D und dann auf C tune
@@ -370,11 +355,9 @@
 - [ ] Pflanzenecke
 	- [ ] checken und reinigen
 	- [ ] lebt der Lotus noch?
-- [ ] Experimente Beutel ausräumen 
-- [ ] Restmüll 
+- [x] Experimente Beutel ausräumen 
+- [x] Restmüll 
 - [ ] guitar pro leeren
-- [ ] Papiermüll
-- [ ] gelben Sack
 - [ ] Briefkasten
 - [ ] Kittel weg packen
 - [ ] Tisch aufräumen
