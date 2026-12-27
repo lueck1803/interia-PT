@@ -311,7 +311,7 @@
 - [ ] andrea, kelly collins, lorena
 - [x] Wasserkocher entkalken 
 - [ ] Spülmaschine ausräumen
-- [ ] dusc
+- [ ] duschen und rasieren 
 - [x] Nudeln kochen 
 	- [x] salzen und ölen
 	- [x] in den Kühlschrank
