@@ -304,6 +304,8 @@
 		- [ ] aufhängen 
 		- [ ] zusammen legen
 
+- [ ] Nasenhaare 
+- [ ] Zähne putzen 
 - [ ] <font color="#ff0000">meditieren</font> 
 - [ ] Nassrasierer putzen 
 - [ ] staubsaugen 
