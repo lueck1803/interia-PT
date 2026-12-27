@@ -304,6 +304,7 @@
 		- [ ] aufhängen 
 		- [ ] zusammen legen
 
+- [ ] <font color="#ff0000">meditieren</font> 
 - [ ] Nassrasierer putzen 
 - [ ] staubsaugen 
 - [ ] wischen 
@@ -350,7 +351,6 @@
 - [ ] Thunderbird am Laptop und Rechner öffnen 
 - [ ] Küchenflächen wischen 
 - [ ] bis wann geht der aktuelle Vertrag?
-- [ ] meditieren 
 - [ ] aldi Prospekte neues anschauen und alte entsorgen 
 - [ ] aus dpg raus?
 - [ ] wie groß ist der p Ordner? Löschen/archivieren?
