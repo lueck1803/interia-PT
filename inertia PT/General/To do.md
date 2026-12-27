@@ -314,7 +314,7 @@
 - [ ] Waschbecken bad
 - [ ] Waschbecken Küche 
 - [ ] Decken aufhängen 
-- [x] Kaffeesatz
+- [x] Kaffeesatz 
 - [ ] Droppedal plugin für line 6 pod?
 - [ ] Spülmaschine ausräumen
 - [x] duschen und rasieren 
