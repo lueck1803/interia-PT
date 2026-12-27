@@ -305,6 +305,10 @@
 		- [ ] zusammen legen
 
 - [ ] Nassrasierer putzen 
+- [ ] staubsaugen 
+- [ ] wischen 
+- [ ] Waschbecken bad
+- [ ] 
 - [ ] Decken aufhängen 
 - [ ] Kaffeesatz
 - [ ] Droppedal plugin für line 6 pod?
@@ -322,7 +326,7 @@
 - [ ] Pfandflaschen Sammler aufstellen 
 - [ ] Äpfel waschen 
 - [ ] Brokkoli 
-- [ ] Keller Schlüsselloch 
+- [x] Keller Schlüsselloch 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
 - [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font> 
 	- [ ] nochmal testen in dem ich die unteren 6 Saiten auf D und dann auf C tune
