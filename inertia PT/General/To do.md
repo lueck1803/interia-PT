@@ -309,7 +309,7 @@
 - [ ] Spülmaschine ausräumen
 - [ ] duschen und rasieren 
 - [ ] französisch aufschreiben 
-- [ ] Duolingo 
+- [x] Duolingo 
 - [ ] hereos to us 
 	- [x] ausdrucken 
 	- [ ] timemarker hinzufügen 
