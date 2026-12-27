@@ -306,6 +306,7 @@
 
 - [ ] Nasenhaare 
 - [ ] Zähne putzen 
+- [x] Spaziergang 
 - [ ] <font color="#ff0000">meditieren</font> 
 - [ ] Nassrasierer putzen 
 - [ ] staubsaugen 
