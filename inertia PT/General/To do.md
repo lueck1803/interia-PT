@@ -308,7 +308,7 @@
 - [ ] staubsaugen 
 - [ ] wischen 
 - [ ] Waschbecken bad
-- [ ] 
+- [ ] Waschbecken Küche 
 - [ ] Decken aufhängen 
 - [ ] Kaffeesatz
 - [ ] Droppedal plugin für line 6 pod?
