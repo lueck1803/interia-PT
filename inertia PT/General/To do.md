@@ -305,16 +305,9 @@
 		- [ ] zusammen legen
 
 
-- [x] die beste Maulwurf Folge https://youtu.be/su45Azjz-FY?feature=shared
-- [x] noch ne tolle Folge https://youtu.be/IWDNbU5qmIs?feature=shared
 - [ ] Droppedal plugin für line 6 pod?
-- [ ] andrea, kelly collins, lorena
-- [x] Wasserkocher entkalken 
 - [ ] Spülmaschine ausräumen
 - [ ] duschen und rasieren 
-- [x] Nudeln kochen 
-	- [x] salzen und ölen
-	- [x] in den Kühlschrank
 - [ ] französisch aufschreiben 
 - [ ] Duolingo 
 - [ ] hereos to us ausdrucken und timemarker hinzufügen 
@@ -323,7 +316,6 @@
 - [ ] 8saiter gp sachen wieder raus werfen
 - [ ] Nähmaschine einpacken 
 - [ ] Pfandflaschen Sammler aufstellen 
-- [x] Entfernungsmesser testen 
 - [ ] Äpfel waschen 
 - [ ] Brokkoli 
 - [ ] Keller Schlüsselloch 
