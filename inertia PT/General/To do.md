@@ -308,6 +308,7 @@
 - [x] die beste Maulwurf Folge https://youtu.be/su45Azjz-FY?feature=shared
 - [x] noch ne tolle Folge https://youtu.be/IWDNbU5qmIs?feature=shared
 - [ ] Droppedal plugin für line 6 pod?
+- [ ] andrea, kelly collins, lorena
 - [x] Wasserkocher entkalken 
 - [ ] Spülmaschine ausräumen
 - [x] Nudeln kochen 
