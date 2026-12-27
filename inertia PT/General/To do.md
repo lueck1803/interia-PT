@@ -298,11 +298,11 @@
 - <font color="#7cfc00">Selbstbefreiung hören</font> 
 - <font color="#00fa9a">Geschnipselte Äpfel</font> sind immer so <font color="#ff3d3d">schnell weg gefuttert</font>
 - <font color="#00b0f0">den Vertretungsplan checken</font>
-	- [ ] Wäsche
-		- [ ] anstellen 
-		- [ ] schleudern 
-		- [ ] aufhängen 
-		- [ ] zusammen legen
+- [ ] Wäsche
+	- [ ] anstellen 
+	- [ ] schleudern 
+	- [ ] aufhängen 
+	- [ ] zusammen legen
 
 - [ ] Nasenhaare 
 - [ ] Zähne putzen 
@@ -313,16 +313,11 @@
 - [ ] wischen 
 - [ ] Waschbecken bad
 - [ ] Waschbecken Küche 
-- [x] Decken aufhängen 
-- [x] Kaffeesatz 
 - [ ] Droppedal plugin für line 6 pod?
-- [x] Spülmaschine ausräumen
-- [x] duschen und rasieren 
 - [ ] französisch aufschreiben 
-- [x] Duolingo 
 - [ ] hereos to us 
 	- [x] ausdrucken 
-	- [ ] timemarker hinzufügen 
+	- [ ] time marker hinzufügen 
 - [ ] Decken ordentlich
 - [ ] Duftkerze leeren und spülen 
 - [ ] 8saiter gp sachen wieder raus werfen
@@ -330,7 +325,6 @@
 - [ ] Pfandflaschen Sammler aufstellen 
 - [ ] Äpfel waschen 
 - [ ] Brokkoli 
-- [x] Keller Schlüsselloch 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
 - [ ] <font color="#ff0000">Unbedingt die Gitarre zurück schicken...</font> 
 	- [ ] nochmal testen in dem ich die unteren 6 Saiten auf D und dann auf C tune
