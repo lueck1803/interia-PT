@@ -310,7 +310,9 @@
 - [ ] duschen und rasieren 
 - [ ] französisch aufschreiben 
 - [ ] Duolingo 
-- [ ] hereos to us ausdrucken und timemarker hinzufügen 
+- [ ] hereos to us 
+	- [x] ausdrucken 
+	- [ ] timemarker hinzufügen 
 - [ ] Decken ordentlich
 - [ ] Duftkerze leeren und spülen 
 - [ ] 8saiter gp sachen wieder raus werfen
