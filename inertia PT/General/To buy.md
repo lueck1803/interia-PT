@@ -20,7 +20,7 @@
 # Aldi
 ## Jetzt
 - Einkaufswagen 
-- [ ] Elmex Gel
+- [ ] neuen Nassrasierer
 - [x] Nudeln 
 - [ ] tofu
 - [x] Hafermilch 
