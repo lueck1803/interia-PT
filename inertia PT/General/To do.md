@@ -311,9 +311,10 @@
 - [ ] andrea, kelly collins, lorena
 - [x] Wasserkocher entkalken 
 - [ ] Spülmaschine ausräumen
+- [ ] dusc
 - [x] Nudeln kochen 
-	- [ ] salzen und ölen
-	- [ ] in den Kühlschrank
+	- [x] salzen und ölen
+	- [x] in den Kühlschrank
 - [ ] französisch aufschreiben 
 - [ ] Duolingo 
 - [ ] hereos to us ausdrucken und timemarker hinzufügen 
