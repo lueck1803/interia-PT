@@ -308,7 +308,7 @@
 - [ ] Kaffeesatz
 - [ ] Droppedal plugin für line 6 pod?
 - [ ] Spülmaschine ausräumen
-- [ ] duschen und rasieren 
+- [x] duschen und rasieren 
 - [ ] französisch aufschreiben 
 - [x] Duolingo 
 - [ ] hereos to us 
