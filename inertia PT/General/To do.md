@@ -305,6 +305,7 @@
 		- [ ] zusammen legen
 
 - [ ] Decken aufhängen 
+- [ ] Kaffeesatz
 - [ ] Droppedal plugin für line 6 pod?
 - [ ] Spülmaschine ausräumen
 - [ ] duschen und rasieren 
