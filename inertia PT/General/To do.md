@@ -307,16 +307,16 @@
 - [ ] Nasenhaare 
 - [ ] Zähne putzen 
 - [x] Spaziergang 
-- [ ] <font color="#ff0000">meditieren</font> 
+- [x] <font color="#ff0000">meditieren</font> 
 - [ ] Nassrasierer putzen 
 - [ ] staubsaugen 
 - [ ] wischen 
 - [ ] Waschbecken bad
 - [ ] Waschbecken Küche 
-- [ ] Decken aufhängen 
+- [x] Decken aufhängen 
 - [x] Kaffeesatz 
 - [ ] Droppedal plugin für line 6 pod?
-- [ ] Spülmaschine ausräumen
+- [x] Spülmaschine ausräumen
 - [x] duschen und rasieren 
 - [ ] französisch aufschreiben 
 - [x] Duolingo 
