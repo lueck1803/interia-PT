@@ -314,14 +314,14 @@
 - [ ] Fleisch mit Pilzen und Kräutern 
 - [ ] nach den Kartoffeln im Keller schauen 
 - [ ] Nasenhaare 
-- [ ] Zähne putzen 
+- [x] Zähne putzen 
 - [ ] carnivorenwasser 
 - [ ] Klarsicht Behälter putzen 
 - [ ] <font color="#ff1493">Spaziergang</font> 
 - [ ] <font color="#ff0000">meditieren</font> 
 - [x] Nassrasierer putzen 
-- [ ] Aldi (neuen Nassrasierer)
-- [ ] Duolingo
+- [x] Aldi (neuen Nassrasierer)
+- [x] Duolingo
 - [x] staubsaugen 
 - [ ] wischen 
 - [ ] Waschbecken bad
