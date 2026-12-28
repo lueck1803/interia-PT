@@ -312,7 +312,7 @@
 - [x] fahrt zu Session Musik 
 - [ ] Herrenrasierer testen 
 - [ ] Fleisch mit Pilzen und Kräutern 
-- [ ] nach den Kartoffeln im Keller schauen 
+- [x] nach den Kartoffeln im Keller schauen 
 - [ ] Nasenhaare 
 - [x] Zähne putzen 
 - [ ] carnivorenwasser 
