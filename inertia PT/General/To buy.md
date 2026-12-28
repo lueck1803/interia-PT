@@ -24,6 +24,7 @@
 - [ ] saft
 - [ ] Hummus 
 - [ ] tofu
+- [ ] toast 
 - [x] Nudeln 
 - [x] Hafermilch 
 - [x] saft
