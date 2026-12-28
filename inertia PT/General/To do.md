@@ -309,6 +309,7 @@
 	- [ ] was kommt als nächstes im Buch
 	- [ ] Curriculum der BAS
 - [ ] Emails an andere Schule
+- [ ] 
 - [ ] Nasenhaare 
 - [ ] Zähne putzen 
 - [ ] carnivorenwasser 
