@@ -20,7 +20,7 @@
 # Aldi
 ## Jetzt
 - Einkaufswagen 
-- [ ] neuen Nassrasierer
+- [x] neuen Nassrasierer
 - [ ] saft
 - [ ] Hummus 
 - [ ] tofu
