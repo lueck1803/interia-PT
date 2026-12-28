@@ -309,7 +309,8 @@
 	- [ ] was kommt als nächstes im Buch
 	- [ ] Curriculum der BAS
 - [ ] Emails an andere Schule
-- [ ] fahrt zu Session Musik 
+- [x] fahrt zu Session Musik 
+- [ ] Herrenrasierer testen 
 - [ ] Fleisch mit Pilzen und Kräutern 
 - [ ] nach den Kartoffeln im Keller schauen 
 - [ ] Nasenhaare 
