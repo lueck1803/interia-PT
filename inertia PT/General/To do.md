@@ -333,6 +333,8 @@
 - [ ] Nähmaschine einpacken 
 - [x] Pfandflaschen Sammler aufstellen 
 	- geile Idee ^^![[../../1000219674.jpg]]
+	- ![[../../1000219671.jpg]]
+	- ![[../../1000219676.jpg]]
 - [ ] Äpfel waschen 
 - [ ] Brokkoli 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
