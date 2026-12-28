@@ -397,9 +397,9 @@
 - [ ] Mathenote von Viktoria Herrn Brümmer melden ⟹ in der Notenkonferenz 
 - [ ] was soll auf den Spickzettel 
 - [ ] kleinen Mathe test mit einer Tabelle aus graph ablesen
-- [ ] graph zu einer Tabelle erstellen 
-- [ ] was sind die wichtigsten Informationen eines Streifen Diagramms
-	- [ ] was sind die beiden arten eines Streifen Diagramms, wie heißen und unterscheiden sie sich
+	- [ ] graph zu einer Tabelle erstellen 
+	- [ ] was sind die wichtigsten Informationen eines Streifen Diagramms
+		- [ ] was sind die beiden arten eines Streifen Diagramms, wie heißen und unterscheiden sie sich
 
 
 - [ ] Sefs MW korrigieren ⟹ nein, einfach ne 6

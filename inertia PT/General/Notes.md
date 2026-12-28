@@ -265,6 +265,11 @@ Lukas Walter
 ## 2026-12-28 Nadine 
 hast du eigentlich diese Borte mal daran gemacht? bzw. hast du das Engelchen/Hochzeitskleid 😜 mal außerhalb des Hauses und der Weihnachtszeit getragen? 
 
+Ich weiß auch dass du nicht gerne hast, ich vermute sogar sehr gerne. 
+Aber ich denke deine Aussage war ironisch gemeint. Mit einem leichten Ausdruck von Empörung, da ich das so geschrieben habe. 
+Ich wollte ja nur aussagen, dass ich nicht gemeint habe, dass ich daraus schlussfolgere, dass du mich mehr als üblich/normal magst. Das wollte ich nicht behaupten.
+Aber eigentlich war das klar.
+
 ## 2026-12-25 Nadine
 Tja, da sieht man mal, wie unbeständig ich in diesem Punkt im vergleich zu dir bin ;-). Das spricht doch für dich.
 
