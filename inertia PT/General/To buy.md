@@ -21,9 +21,9 @@
 ## Jetzt
 - Einkaufswagen 
 - [x] neuen Nassrasierer
-- [ ] saft
-- [ ] Hummus 
-- [ ] tofu
+- [x] saft
+- [x] Hummus 
+- [x] tofu
 - [x] toast 
 - [ ] Spitzwegerich Hustensaft 
 - [ ] Röstzwiebeln 
