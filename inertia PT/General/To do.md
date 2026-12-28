@@ -331,7 +331,8 @@
 - [ ] Duftkerze leeren und spülen 
 - [ ] 8saiter gp sachen wieder raus werfen
 - [ ] Nähmaschine einpacken 
-- [ ] Pfandflaschen Sammler aufstellen 
+- [x] Pfandflaschen Sammler aufstellen 
+	- geile Idee ^^![[../../1000219674.jpg]]
 - [ ] Äpfel waschen 
 - [ ] Brokkoli 
 - [ ] battle against time / beyond the dark sun sweep an weißer gitarre üben
