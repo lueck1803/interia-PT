@@ -306,7 +306,7 @@
 
 - [ ] harley benton pic ins Portemonnaie 
 - [ ] helle Wäsche mit neuem long sleeve 
-	- [ ] anstellen 
+	- [x] anstellen 
 	- [ ] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
