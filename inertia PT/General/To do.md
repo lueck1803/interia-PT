@@ -315,7 +315,8 @@
 - [ ] Klarsicht Behälter putzen 
 - [ ] <font color="#ff1493">Spaziergang</font> 
 - [ ] <font color="#ff0000">meditieren</font> 
-- [ ] Nassrasierer putzen 
+- [x] Nassrasierer putzen 
+- [ ] Aldi (neuen Nassrasierer)
 - [ ] staubsaugen 
 - [ ] wischen 
 - [ ] Waschbecken bad
