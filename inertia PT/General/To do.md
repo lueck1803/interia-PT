@@ -309,7 +309,7 @@
 	- [ ] was kommt als nächstes im Buch
 	- [ ] Curriculum der BAS
 - [ ] Emails an andere Schule
-- [ ] 
+- [ ] fahrt zu Session Musik 
 - [ ] Nasenhaare 
 - [ ] Zähne putzen 
 - [ ] carnivorenwasser 
