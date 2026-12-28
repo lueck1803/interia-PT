@@ -311,6 +311,7 @@
 - [ ] Emails an andere Schule
 - [ ] fahrt zu Session Musik 
 - [ ] Fleisch mit Pilzen und Kräutern 
+- [ ] nach den Kartoffeln im Keller schauen 
 - [ ] Nasenhaare 
 - [ ] Zähne putzen 
 - [ ] carnivorenwasser 
