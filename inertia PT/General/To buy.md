@@ -27,65 +27,10 @@
 - [ ] toast 
 - [ ] Spitzwegerich Hustensaft 
 - [ ] Röstzwiebeln 
-- [x] Hummus
-- [x] Toast 
-- [x] Nudelsoße
-- [x] 3Liter Gefrierbeutel 
-- [x] Käse 
-- [x] Nudeln 
-- [x] Frischkäse Kräuter 
-- [x] Sonnenblumenkerne 
-- [x] bananen
-- [x] spaghetti Kürbis?
-- [x] 405er mehl
-- [x] Zucker 
-- [x] Birnen 
-- [x] saft
-- [x] Zwiebeln 
-- [x] Äpfel 
-- [x] burger
-- [x] Einmalhandschuhe
-- [x] Tomaten 
-- [x] pizza
-- [x] Knoblauch 
-- [x] Hafermilch
-- [x] Waschpulver 
-- [x] Fusilli
-- [x] Müsli
-- [x] pizza
-- [x] ~~Auberginen~
-- [x] Pilze 
-- [x] Schmelzkäse Scheiben
-- [x] Hartkäse
-- [x] gauda mittelalt
-- [x] toast
-- [x] Bananen
 
 
 ## später mal
-- [ ] white board marker
-## Speicher/Sonst 
-- [x] Nudelsoßen
-- [x] nudeln
-- [x] Pizza
-- [x] Äpfel
-- [x] Saft
-- [x] Protein Zeug
-- [x] pilze
-- [x] Birnen 
-- [x] Hafermilch 
-- [x] Parmesan 
-- [x] Pfand 
-- [x] salz
-- [x] Nudelsoßen 
-- [x] Reis 
-- [x] Olivenöl 
-- [x] Bier
-- [x] Rasierschaum 
-- [x] Zahnpasta 
-- [x] Mundspülung 
-- [x] Damendeo
-- [x] Hafermilch
+- [ ] 
 
 # Türke
 - [ ] kalamata Oliven
