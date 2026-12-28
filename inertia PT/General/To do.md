@@ -310,7 +310,7 @@
 	- [ ] Curriculum der BAS
 - [ ] Emails an andere Schule
 - [x] fahrt zu Session Musik 
-- [ ] Herrenrasierer testen 
+- [x] Herrenrasierer testen 
 - [ ] Fleisch mit Pilzen und Kräutern 
 - [x] nach den Kartoffeln im Keller schauen 
 - [ ] Nasenhaare 
