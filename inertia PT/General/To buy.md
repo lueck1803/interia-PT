@@ -21,6 +21,8 @@
 ## Jetzt
 - Einkaufswagen 
 - [ ] neuen Nassrasierer
+- [ ] saft
+- [ ] Hummus 
 - [x] Nudeln 
 - [ ] tofu
 - [x] Hafermilch 
