@@ -304,6 +304,11 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- [ ] helle Wäsche mit neuem long sleeve 
+	- [ ] anstellen 
+	- [ ] schleudern 
+	- [ ] aufhängen 
+	- [ ] zusammen legen
 - [ ] Lehrplan schauen wegen Mathe
 	- [ ] binomische Formeln?
 	- [ ] was kommt als nächstes im Buch
