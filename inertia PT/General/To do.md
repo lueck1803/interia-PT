@@ -331,7 +331,7 @@
 - [ ] hereos to us 
 	- [x] ausdrucken 
 	- [ ] time marker hinzufügen 
-- [ ] Decken ordentlich
+- [x] Decken ordentlich
 - [ ] Duftkerze leeren und spülen 
 - [ ] 8saiter gp sachen wieder raus werfen
 - [ ] Nähmaschine einpacken 
