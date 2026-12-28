@@ -314,7 +314,7 @@
 	- [ ] binomische Formeln?
 	- [ ] was kommt als nächstes im Buch
 	- [ ] Curriculum der BAS
-- [ ] Emails an andere Schule
+- [ ] Emails an andere Schulen
 - [ ] Fleisch mit Pilzen und Kräutern 
 - [ ] Nasenhaare 
 - [ ] Zähne putzen 
