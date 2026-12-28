@@ -323,6 +323,7 @@
 - [x] Aldi (neuen Nassrasierer)
 - [x] Duolingo
 - [x] staubsaugen 
+- [ ] Spülmaschine ausräumen 
 - [ ] wischen 
 - [ ] Waschbecken bad
 - [ ] Waschbecken Küche 
