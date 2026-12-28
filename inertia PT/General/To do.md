@@ -310,6 +310,7 @@
 	- [ ] Curriculum der BAS
 - [ ] Emails an andere Schule
 - [ ] fahrt zu Session Musik 
+- [ ] Fleisch mit Pilzen und Kräutern 
 - [ ] Nasenhaare 
 - [ ] Zähne putzen 
 - [ ] carnivorenwasser 
