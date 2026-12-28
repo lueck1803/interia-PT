@@ -270,6 +270,21 @@ Aber ich denke deine Aussage war ironisch gemeint. Mit einem leichten Ausdruck v
 Ich wollte ja nur aussagen, dass ich nicht gemeint habe, dass ich daraus schlussfolgere, dass du mich mehr als üblich/normal magst. Das wollte ich nicht behaupten.
 Aber eigentlich war das klar.
 
+---
+Um auch das klarzustellen.
+Mir ist vollkommen bewusst, dass du mich magst. 
+
+Dass wir uns gegenseitig mögen, nehme ich als unverrückbare Basis unserer Freundschaft an 🫂.
+Ich bin was das angeht sicher. Die Freundschaft steht für mich an oberster Stelle.
+Du hast letzte Woche beiläufig gesagt, dass du möchtest, dass ich glücklich bin. Ich bin mir zwar bewusst, dass es einen Sachbezug hatte, aber mir hat dieser kleine Satz trotzdem viel bedeutet. Du hast das so gemeint, da bin ich mir sicher.
+Du sollst wissen, dass ich auch möchte, dass du glücklich bist, aber unabhängig von einem Sachbezug.🫂
+Das ist mir schon sehr wichtig.
+Ich bitte darum, dass du immer ehrlich bist und mir ganz klar deine Meinung sagst, wenn du etwas möchtest und wenn dir etwas nicht passt.
+
+
+
+
+
 ## 2026-12-25 Nadine
 Tja, da sieht man mal, wie unbeständig ich in diesem Punkt im vergleich zu dir bin ;-). Das spricht doch für dich.
 
