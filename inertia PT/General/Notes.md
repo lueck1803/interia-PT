@@ -262,7 +262,8 @@ I look forward to your reply.
 Kind regards 
 Lukas Walter 
 # Nachrichten an Leute
-## 
+## 2026-12-28 Nadine 
+hast du eigentlich diese Borte mal daran gemacht? bzw. hast du das Engelchen/Hochzeitskleid 😜 mal außerhalb des Hauses und der Weihnachtszeit getragen? 
 
 ## 2026-12-25 Nadine
 Tja, da sieht man mal, wie unbeständig ich in diesem Punkt im vergleich zu dir bin ;-). Das spricht doch für dich.
