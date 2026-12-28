@@ -317,7 +317,8 @@
 - [ ] <font color="#ff0000">meditieren</font> 
 - [x] Nassrasierer putzen 
 - [ ] Aldi (neuen Nassrasierer)
-- [ ] staubsaugen 
+- [ ] Duolingo
+- [x] staubsaugen 
 - [ ] wischen 
 - [ ] Waschbecken bad
 - [ ] Waschbecken Küche 
