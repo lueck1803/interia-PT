@@ -315,20 +315,13 @@
 	- [ ] was kommt als nächstes im Buch
 	- [ ] Curriculum der BAS
 - [ ] Emails an andere Schule
-- [x] fahrt zu Session Musik 
-- [x] Herrenrasierer testen 
 - [ ] Fleisch mit Pilzen und Kräutern 
-- [x] nach den Kartoffeln im Keller schauen 
 - [ ] Nasenhaare 
-- [x] Zähne putzen 
+- [ ] Zähne putzen 
 - [ ] carnivorenwasser 
 - [ ] Klarsicht Behälter putzen 
 - [ ] <font color="#ff1493">Spaziergang</font> 
 - [ ] <font color="#ff0000">meditieren</font> 
-- [x] Nassrasierer putzen 
-- [x] Aldi (neuen Nassrasierer)
-- [x] Duolingo
-- [x] staubsaugen 
 - [ ] Spülmaschine ausräumen 
 - [ ] wischen 
 - [ ] Waschbecken bad
@@ -338,7 +331,6 @@
 - [ ] hereos to us 
 	- [x] ausdrucken 
 	- [ ] time marker hinzufügen 
-- [x] Decken ordentlich
 - [ ] Duftkerze leeren und spülen 
 - [ ] 8saiter gp sachen wieder raus werfen
 - [ ] Nähmaschine einpacken 
@@ -376,7 +368,6 @@
 - [ ] Pflanzenecke
 	- [ ] checken und reinigen
 	- [ ] lebt der Lotus noch?
-- [ ] guitar pro leeren
 - [ ] Briefkasten
 - [ ] Kittel weg packen
 - [ ] Tisch aufräumen
@@ -427,8 +418,6 @@
 - [ ] 5a Mathearbeit Termin eintragen 
 - [ ] ali und dastan ärgern ilayda
 - [ ] akteneintrag elias
-- [x] Anna wegen onedrive Link fragen
-- [x] andere Bilder für die Bandlücke finden 
 - [ ] Metallbindung/Kovaltente Bindung 
 
 
