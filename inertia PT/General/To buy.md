@@ -24,7 +24,7 @@
 - [ ] saft
 - [ ] Hummus 
 - [ ] tofu
-- [ ] toast 
+- [x] toast 
 - [ ] Spitzwegerich Hustensaft 
 - [ ] Röstzwiebeln 
 
