@@ -304,6 +304,13 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- 7 string
+	- multiscale 
+	- welche mensur?
+	- ibanez?
+	- gut umstimmbar?
+	- Empfehlung?
 - [x] harley benton pic ins Portemonnaie 
 - [ ] helle Wäsche mit neuem long sleeve 
 	- [x] anstellen 
