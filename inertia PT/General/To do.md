@@ -304,7 +304,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- [ ] harley benton pic ins Portemonnaie 
+- [x] harley benton pic ins Portemonnaie 
 - [ ] helle Wäsche mit neuem long sleeve 
 	- [x] anstellen 
 	- [ ] schleudern 
@@ -326,7 +326,7 @@
 - [ ] wischen 
 - [ ] Waschbecken bad
 - [ ] Waschbecken Küche 
-- [ ] Droppedal plugin für line 6 pod?
+- [ ] Drop pedal plugin für line 6 pod?
 - [ ] französisch aufschreiben 
 - [ ] hereos to us 
 	- [x] ausdrucken 
