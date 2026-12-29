@@ -311,6 +311,9 @@
 - [ ] fliegen wegsaugen
 - [ ] Tuning von heroes to us anpassen auf d anpassen
 - [ ] 8saiter auf d Tuning testen 
+	- [ ] mit 8 saiter den basslauf üben
+	- [ ] presets für die 8saiter anlegen?
+	- [ ] für den clean tone mal das bass preset nutzen
 - [ ] pre solo die verschiedenen Versionen üben. Wie atti mit pull offs spielen 
 - [ ] auf 8saiter üben
 - [ ] haupt Melodie um schreiben, so dass die beiden Teile nah beieinander ges
