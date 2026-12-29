@@ -304,7 +304,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-- ne aufjedenfall 
+- ne aufjedenfall die harley benton zurück schicken 
 - fürs c Standard Tuning die 7 saiter einfach je nen halbton höher stimmen 
 	- B⟹C
 	- E⟹F
