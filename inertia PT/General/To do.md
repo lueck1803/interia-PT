@@ -304,8 +304,11 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] Teebaumöl in die Ohren
 - [ ] black waltz backing tracking extrahieren 
 - [ ] tastur wischen 
+- [ ] fliegen wegsaugen
 - [ ] Tuning von heroes to us anpassen auf d anpassen
 - [ ] 8saiter auf d Tuning testen 
 - [ ] pre solo die verschiedenen Versionen üben. Wie atti mit pull offs spielen 
