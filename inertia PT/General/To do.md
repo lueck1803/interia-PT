@@ -309,7 +309,7 @@
 	- E⟹F
 	- A⟹Bb
 	- D⟹Eb
-	- b⟹g
+	- ⟹g
 	- g⟹
 - 7 string
 	- multiscale 
