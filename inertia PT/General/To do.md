@@ -307,7 +307,7 @@
 
 - [ ] Tuning von heroes to us anpassen auf d anpassen
 - [ ] 8saiter auf d Tuning testen 
-- [ ] pre solo die verschiedenen Versionen üben
+- [ ] pre solo die verschiedenen Versionen üben. Wie atti mit pull offs spielen 
 - [ ] auf 8saiter üben
 - [ ] haupt Melodie um schreiben, so dass die beiden Teile nah beieinander ges
 - https://www.thomann.de/de/fishman_fluence_mod_9_v2_soapb.set_bk.htm
