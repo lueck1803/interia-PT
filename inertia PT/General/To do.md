@@ -332,10 +332,10 @@
 	- [ ] Curriculum der BAS
 - [ ] Emails an andere Schulen
 - [ ] Karte für Nadines Geschenk schreiben 
-	- [ ] erst vorher habesc
+	- [ ] erst vorher handschriftlich auf ein SchmierBlatt 
+	- [ ] schön sauber
+	- [ ] Karte besorgen 
 - [ ] Fleisch mit Pilzen und Kräutern 
-- [x] Nasenhaare 
-- [ ] Zähne putzen 
 - [ ] carnivorenwasser 
 - [ ] Klarsicht Behälter putzen 
 - [ ] <font color="#ff1493">Spaziergang</font> 
