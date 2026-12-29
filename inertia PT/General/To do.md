@@ -309,7 +309,7 @@
 	- E⟹F
 	- A⟹Bb
 	- D⟹Eb
-	- g⟹
+	- g⟹Ab
 - 7 string
 	- multiscale 
 	- welche mensur?
