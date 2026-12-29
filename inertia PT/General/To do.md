@@ -304,6 +304,8 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+
+- [ ] Tuning von heroes to us anpassen 
 - https://www.thomann.de/de/fishman_fluence_mod_9_v2_soapb.set_bk.htm
 - Cort KX507MS Pale Moon Ebony
 - ne aufjedenfall die harley benton zurück schicken 
