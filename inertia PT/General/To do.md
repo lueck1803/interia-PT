@@ -344,7 +344,7 @@
 - [ ] Waschbecken Küche 
 - [ ] Drop pedal plugin für line 6 pod?
 - [ ] französisch aufschreiben 
-- [ ] hereos to us 
+- [ ] heroes to us 
 	- [x] ausdrucken 
 	- [ ] time marker hinzufügen 
 - [ ] Duftkerze leeren und spülen 
