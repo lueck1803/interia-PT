@@ -30,7 +30,6 @@ Sehr geehrtes Team der Stadtteilschule, sehr geehrter Herr Frank,
 Ich habe einen pragmatischen und lösungsorientierten Lehrstil, bei dem ich mit den verschiedenen Perspektiven und Fehlvorstellungen der Schülern arbeite und sie ermuntere ihre Gedanken zu teilen ohne zu verurteilen. Eigene Fehler zu erkennen und eine gesunde Fehlerkultur zu erlernen ist essentiell im eigenständigen Lernen und beim Unterstützen gleichaltriger und jüngerer Mitschüler
 
 Ich habe einen Bachelor in Physik und hatte bis zuletzt an der TU Darmstadt Physik im Master studiert. Hier habe ich viel Erfahrung mit vielen heranwachsenden Studenten verschiedenster Herkünfte und Fachbereiche sammeln können und diese durch allerlei mathematische und physikalische Problemstellungen und Experimente begleiten dürfen.
-
 Ich habe das letzte Dreiviertel Jahr an der BAS mit einem TV-H-Vertrag gearbeitet. Im Letzten halben Jahr habe ich Mathematik in einer 5. und zwei 8. Klassen, sowie Physik in drei 8. Klassen und zwei 10. Klassen unterrichtet.
 Darüber hinaus war ich Mentor von vier 10.-Klässler bei deren Abschlussprojekten.
 
@@ -262,6 +261,19 @@ I look forward to your reply.
 Kind regards 
 Lukas Walter 
 # Nachrichten an Leute
+## 2026-12-29 Arthur 
+Ich werde wohl nach ner 7 saiter oder bariton Gitarre Ausschau halten. 
+
+7 saiter auch mit fanned frets. Das gefällt mir schon. 
+
+Der Sprung zur 8 saiter macht wohl viel am scaling (mensur), Saitenstärke, den pick ups und dem gesamt Setup aus. 
+
+Beim spielen hab ich auch festgestellt dass ich die 7. Saite schon sehr nützlich finde. 
+Gute chords und es klingt gut. 
+Ist nicht so matschig. 
+
+Bei 7saitern gibt's dann auch gut passende dünne Saiten Sätze. 
+War mir jetzt doch schon etwas zu hart. Wobei es ging. Bespielbarkeit ist ja schon geil. Die dickeren Sätze klingen dann aber auch metallischer
 ## 2026-12-28 Nadine 
 hast du eigentlich diese Borte mal daran gemacht? bzw. hast du das Engelchen/Hochzeitskleid 😜 mal außerhalb des Hauses und der Weihnachtszeit getragen? 
 
@@ -270,8 +282,7 @@ Aber ich denke deine Aussage war ironisch gemeint. Mit einem leichten Ausdruck v
 Ich wollte ja nur aussagen, dass ich nicht gemeint habe, dass ich daraus schlussfolgere, dass du mich mehr als üblich/normal magst. Das wollte ich nicht behaupten.
 Aber eigentlich war das klar.
 
----
-Um auch das klarzustellen.
+---Um auch das klarzustellen.
 Mir ist vollkommen bewusst, dass du mich magst. 
 
 Dass wir uns gegenseitig mögen, nehme ich als unverrückbare Basis unserer Freundschaft an 🫂.
@@ -296,8 +307,7 @@ Es wäre natürlich schön, damit ich etwas zum Anschauen habe :P. Ich kann mir 
 
 Früher gab's das ja auch nicht mit den Fotos.
 
----
-Ja unter anderem den Film bzw. Zweiteiler meinte ich. Dort kam der Spruch mit Hektar vs. Liebe vor.
+---Ja unter anderem den Film bzw. Zweiteiler meinte ich. Dort kam der Spruch mit Hektar vs. Liebe vor.
 Im zweiten Teil geht es aber kaum um die Kleider, eigentlich auch schon im ersten Teil nicht mehr so wirklich.
 Die hätten dem ganzen ruhig mehr Zeit geben können.
 Aber ich gehe davon aus, dass der Plan war das an den beiden Weihnachtsfeiertagen zu zeigen, dann kann man da keine richtige Serie draus machen.

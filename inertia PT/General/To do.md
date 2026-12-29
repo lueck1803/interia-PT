@@ -331,6 +331,8 @@
 	- [ ] was kommt als nächstes im Buch
 	- [ ] Curriculum der BAS
 - [ ] Emails an andere Schulen
+- [ ] Karte für Nadines Geschenk schreiben 
+	- [ ] erst vorher habesc
 - [ ] Fleisch mit Pilzen und Kräutern 
 - [x] Nasenhaare 
 - [ ] Zähne putzen 
