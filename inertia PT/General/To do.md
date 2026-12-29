@@ -307,7 +307,8 @@
 
 - [x] Teebaumöl in die Ohren
 - [ ] black waltz backing tracking extrahieren 
-- [ ] tastur wischen 
+- [ ] av und sv bis Freitag 
+- [ ] tastatur wischen 
 - [ ] fliegen wegsaugen
 - [ ] Tuning von heroes to us anpassen auf d anpassen
 - [ ] 8saiter auf d Tuning testen 
