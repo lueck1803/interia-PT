@@ -331,7 +331,7 @@
 	- [ ] Curriculum der BAS
 - [ ] Emails an andere Schulen
 - [ ] Fleisch mit Pilzen und Kräutern 
-- [ ] Nasenhaare 
+- [x] Nasenhaare 
 - [ ] Zähne putzen 
 - [ ] carnivorenwasser 
 - [ ] Klarsicht Behälter putzen 
