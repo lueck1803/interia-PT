@@ -304,6 +304,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
+- https://www.thomann.de/de/fishman_fluence_mod_9_v2_soapb.set_bk.htm
 - Cort KX507MS Pale Moon Ebony
 - ne aufjedenfall die harley benton zurück schicken 
 - fürs c Standard Tuning die 7 saiter einfach je nen halbton höher stimmen 
