@@ -305,7 +305,7 @@
 	- [ ] zusammen legen
 
 
-- [ ] Teebaumöl in die Ohren
+- [x] Teebaumöl in die Ohren
 - [ ] black waltz backing tracking extrahieren 
 - [ ] tastur wischen 
 - [ ] fliegen wegsaugen
