@@ -331,8 +331,9 @@
 	- [ ] was kommt als nächstes im Buch
 	- [ ] Curriculum der BAS
 - [ ] Emails an andere Schulen
-- [ ] nen Mantel in der Stadt besorgen 
-- [ ] Anzug/Jacket 
+- [ ] in der Stadt besorgen 
+	- [ ] Mantel
+	- [ ] Anzug/Jacket 
 - [ ] Karte für Nadines Geschenk schreiben 
 	- [ ] erst vorher handschriftlich auf ein SchmierBlatt 
 	- [ ] schön sauber
