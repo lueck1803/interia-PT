@@ -305,10 +305,11 @@
 	- [ ] zusammen legen
 
 - fürs c Standard Tuning die 7 saiter einfach je nen halbton höher stimmen 
-	- B ⟹C
+	- B⟹C
 	- E⟹F
 	- A⟹Bb
-	- D⟹
+	- D⟹Eb
+	- g⟹
 - 7 string
 	- multiscale 
 	- welche mensur?
