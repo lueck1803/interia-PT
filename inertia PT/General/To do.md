@@ -322,7 +322,7 @@
 - [x] harley benton pic ins Portemonnaie 
 - [ ] helle Wäsche mit neuem long sleeve 
 	- [x] anstellen 
-	- [ ] schleudern 
+	- [x] schleudern 
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 - [ ] Lehrplan schauen wegen Mathe
