@@ -320,6 +320,7 @@
 	- ibanez?
 	- gut umstimmbar?
 	- Empfehlung?
+	- ibanez hatte ne eklige Bridge und der Sound war meh
 - [x] harley benton pic ins Portemonnaie 
 - [ ] helle Wäsche mit neuem long sleeve 
 	- [x] anstellen 
