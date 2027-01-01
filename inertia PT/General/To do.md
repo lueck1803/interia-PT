@@ -306,6 +306,8 @@
 
 
 - [x] Teebaumöl in die Ohren
+- [ ] Taschen aussaugen 
+- [ ] Dosen wegpac
 - [ ] Tomaten waschen 
 - [ ] zeug auf Gitarren Saiten machen 
 - [ ] black waltz backing tracking extrahieren 
