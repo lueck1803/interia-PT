@@ -341,7 +341,7 @@
 - [ ] helle Wäsche mit neuem long sleeve 
 	- [x] anstellen 
 	- [x] schleudern 
-	- [ ] aufhängen 
+	- [x] aufhängen 
 	- [ ] zusammen legen
 - [ ] Lehrplan schauen wegen Mathe
 	- [ ] binomische Formeln?
