@@ -306,7 +306,9 @@
 
 
 - [x] Teebaumöl in die Ohren
-- [x] Taschen aussaugen 
+- [ ] Taschen aussaugen 
+- [x] rasieren
+- [ ] Bettwäsche wechseln
 - [ ] Dosen wegpacken
 - [ ] Tomaten waschen 
 - [ ] zeug auf Gitarren Saiten machen 
@@ -314,14 +316,14 @@
 - [ ] av und sv bis Freitag 
 - [ ] tastatur wischen 
 - [ ] fliegen wegsaugen
-- [ ] Tuning von heroes to us anpassen auf d anpassen
+- [ ] Tuning von heroes to us auf d anpassen
 - [ ] 8saiter auf d Tuning testen 
 	- [ ] mit 8 saiter den basslauf üben
 	- [ ] presets für die 8saiter anlegen?
 	- [ ] für den clean tone mal das bass preset nutzen
 - [ ] pre solo die verschiedenen Versionen üben. Wie atti mit pull offs spielen 
 - [ ] auf 8saiter üben
-- [ ] haupt Melodie um schreiben, so dass die beiden Teile nah beieinander ges
+- [ ] haupt Melodie um schreiben, so dass die beiden Teile nah beieinander gespielt werden können
 - https://www.thomann.de/de/fishman_fluence_mod_9_v2_soapb.set_bk.htm
 - Cort KX507MS Pale Moon Ebony
 - ne aufjedenfall die harley benton zurück schicken 
@@ -353,16 +355,10 @@
 - [ ] in der Stadt besorgen 
 	- [ ] Mantel
 	- [ ] Anzug/Jacket 
-- [ ] Karte für Nadines Geschenk schreiben 
-	- [ ] erst vorher handschriftlich auf ein SchmierBlatt 
-	- [ ] schön sauber
-	- [ ] Karte besorgen 
-- [ ] Fleisch mit Pilzen und Kräutern 
 - [ ] carnivorenwasser 
 - [ ] Klarsicht Behälter putzen 
 - [ ] <font color="#ff1493">Spaziergang</font> 
 - [ ] <font color="#ff0000">meditieren</font> 
-- [ ] Spülmaschine ausräumen 
 - [ ] wischen 
 - [ ] Waschbecken bad
 - [ ] Waschbecken Küche 
