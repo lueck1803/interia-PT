@@ -307,7 +307,7 @@
 
 - [x] Teebaumöl in die Ohren
 - [ ] Taschen aussaugen 
-- [ ] rasieren
+- [x] rasieren
 - [ ] Bettwäsche wechseln
 - [ ] Dosen wegpacken
 - [ ] Tomaten waschen 
