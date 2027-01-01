@@ -3,6 +3,7 @@
 	- yay, der ist mega
 - [ ] halloween kostüm
 - [ ] Bügelbrettbezug 
+- [ ] sparschäler
 # Stadt
 - [ ] Elmex Gel
 - [ ] schicke jacke
