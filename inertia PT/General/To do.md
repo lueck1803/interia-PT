@@ -306,7 +306,7 @@
 
 
 - [x] Teebaumöl in die Ohren
-- [ ] Taschen aussaugen 
+- [x] Taschen aussaugen 
 - [ ] Dosen wegpacken
 - [ ] Tomaten waschen 
 - [ ] zeug auf Gitarren Saiten machen 
@@ -373,7 +373,6 @@
 	- [ ] time marker hinzufügen 
 - [ ] Duftkerze leeren und spülen 
 - [ ] 8saiter gp sachen wieder raus werfen
-- [ ] Nähmaschine einpacken 
 - [x] Pfandflaschen Sammler aufstellen 
 	- geile Idee ^^![[../../1000219674.jpg]]
 	- ![[../../1000219671.jpg]]
