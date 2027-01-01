@@ -306,6 +306,7 @@
 
 
 - [x] Teebaumöl in die Ohren
+- [ ] Tomaten waschen 
 - [ ] zeug auf Gitarren Saiten machen 
 - [ ] black waltz backing tracking extrahieren 
 - [ ] av und sv bis Freitag 
