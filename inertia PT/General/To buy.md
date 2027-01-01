@@ -8,6 +8,7 @@
 - [ ] schicke jacke
 - [ ] Portemonnaie 
 - [ ] mini rasierschaum
+- [ ] Edelstahlpfanne
 # Internet 
 - [x] Usb ⇔ Usb-c Kabel (2m)
 - [ ] Schweißgerät *Parkside PFDS 120 A2*
