@@ -22,8 +22,11 @@
 # Aldi
 ## Jetzt
 - Einkaufswagen 
-- [x] neuen Nassrasierer
-- [x] saft
+- [ ] saft
+- [ ] Käse
+- [ ] veganen Aufstrich
+- [ ] Pilze
+- [ ] Bier
 - [x] Hummus 
 - [x] tofu
 - [x] toast 
