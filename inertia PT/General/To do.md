@@ -306,7 +306,9 @@
 
 
 - [ ] Fingernägel
-- [ ] spazieren 
+- [x] spazieren 
+- [ ] Spülmaschine anstellen 
+- [ ] Staubsaugen
 - [ ] Essen kochen mit Pilzen 
 - [x] av und sv 
 	- [x] 8b
@@ -316,8 +318,8 @@
 	- [x] 8c
 	- [x] 5a
 - [x] Teebaumöl in die Ohren
-- [ ] zähne putzen
-- [ ] duschen und rasieren 
+- [x] zähne putzen
+- [x] duschen und rasieren 
 - [ ] Wohnungstür schloss ölen
 - [x] Decke waschen 
 - [ ] Decke aufhängen 
