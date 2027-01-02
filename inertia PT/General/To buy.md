@@ -22,12 +22,12 @@
 # Aldi
 ## Jetzt
 - Einkaufswagen 
-- [ ] saft
-- [ ] Käse
-- [ ] veganen Aufstrich
+- [x] saft
+- [x] Käse
+- [x] veganen Aufstrich
 - [x] Pilze
 - [x] Bier
-- [ ] Hafermilch 
+- [x] Hafermilch 
 - [x] Hummus 
 - [x] tofu
 - [x] toast 
