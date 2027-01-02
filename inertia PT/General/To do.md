@@ -307,7 +307,8 @@
 
 - [ ] Fingernägel
 - [x] spazieren 
-- [ ] Spülmaschine anstellen 
+- [x] Spülmaschine anstellen 
+- [ ] Spülmaschine ausräumen 
 - [ ] Staubsaugen
 - [ ] Essen kochen mit Pilzen 
 - [x] av und sv 
