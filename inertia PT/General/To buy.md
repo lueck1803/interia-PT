@@ -27,6 +27,7 @@
 - [ ] veganen Aufstrich
 - [ ] Pilze
 - [ ] Bier
+- [ ] Hafermilch 
 - [x] Hummus 
 - [x] tofu
 - [x] toast 
