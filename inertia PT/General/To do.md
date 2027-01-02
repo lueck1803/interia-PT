@@ -305,11 +305,6 @@
 	- [ ] zusammen legen
 
 
-- ==🔴sync am handy klappt jetzt voll gut==
-	- richtig schnell
-- ~={Tomato}Farb sync=~
-- <font color="#48d1cc">Farb sync 2</font>
-
 - [ ] Fingernägel
 - [ ] spazieren 
 - [x] av und sv 
