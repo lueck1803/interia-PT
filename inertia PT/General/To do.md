@@ -304,7 +304,10 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
+- [ ] av und sv 
+	- [ ] 8b
+	- [ ] 10b
+	- [ ] 10a
 - [x] Teebaumöl in die Ohren
 - [ ] Wohnungstür schloss ölen
 - [x] Decke waschen 
@@ -314,7 +317,6 @@
 - [ ] Tomaten waschen 
 - [ ] zeug auf Gitarren Saiten machen 
 - [ ] black waltz backing tracking extrahieren 
-- [ ] av und sv bis Freitag 
 - [ ] tastatur wischen 
 - [ ] fliegen wegsaugen
 - [ ] Tuning von heroes to us auf d anpassen
