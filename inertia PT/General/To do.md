@@ -308,7 +308,7 @@
 - [x] Teebaumöl in die Ohren
 - [ ] Wohnungstür schloss ölen
 - [x] Decke waschen 
-- [ ] Decke aufhängen ![[]]
+- [ ] Decke aufhängen 
 - [ ] Bettwäsche wechseln
 - [ ] Dosen wegpacken
 - [ ] Tomaten waschen 
