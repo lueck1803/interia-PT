@@ -313,6 +313,7 @@
 	- [ ] 8c
 	- [x] 5a
 - [x] Teebaumöl in die Ohren
+- [ ] duschen und rasieren 
 - [ ] Wohnungstür schloss ölen
 - [x] Decke waschen 
 - [ ] Decke aufhängen 
