@@ -306,16 +306,17 @@
 
 
 - ==🔴sync am handy klappt jetzt voll gut==
+	- richtig schnell
 - ~={Tomato}Farb sync=~
 - <font color="#48d1cc">Farb sync 2</font>
 
 - [ ] Fingernägel
-- [ ] av und sv 
+- [x] av und sv 
 	- [x] 8b
 	- [x] 10b
 	- [x] 10a
 	- [x] 8a
-	- [ ] 8c
+	- [x] 8c
 	- [x] 5a
 - [x] Teebaumöl in die Ohren
 - [ ] duschen und rasieren 
