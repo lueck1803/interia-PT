@@ -311,6 +311,7 @@
 - <font color="#48d1cc">Farb sync 2</font>
 
 - [ ] Fingernägel
+- [ ] spazieren 
 - [x] av und sv 
 	- [x] 8b
 	- [x] 10b
@@ -319,6 +320,7 @@
 	- [x] 8c
 	- [x] 5a
 - [x] Teebaumöl in die Ohren
+- [ ] zähne putzen
 - [ ] duschen und rasieren 
 - [ ] Wohnungstür schloss ölen
 - [x] Decke waschen 
