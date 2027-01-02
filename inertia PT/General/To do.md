@@ -304,8 +304,7 @@
 	- [ ] aufhängen 
 	- [ ] zusammen legen
 
-
-- [ ] Test 
+- [ ] Fingernägel
 - [ ] av und sv 
 	- [x] 8b
 	- [x] 10b
