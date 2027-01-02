@@ -25,8 +25,8 @@
 - [ ] saft
 - [ ] Käse
 - [ ] veganen Aufstrich
-- [ ] Pilze
-- [ ] Bier
+- [x] Pilze
+- [x] Bier
 - [ ] Hafermilch 
 - [x] Hummus 
 - [x] tofu
