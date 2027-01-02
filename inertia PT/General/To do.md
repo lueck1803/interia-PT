@@ -307,6 +307,7 @@
 
 - [ ] Fingernägel
 - [ ] spazieren 
+- [ ] Essen kochen mit Pilzen 
 - [x] av und sv 
 	- [x] 8b
 	- [x] 10b
