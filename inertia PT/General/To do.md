@@ -306,12 +306,12 @@
 
 
 - [ ] av und sv 
-	- [ ] 8b
-	- [ ] 10b
-	- [ ] 10a
+	- [x] 8b
+	- [x] 10b
+	- [x] 10a
 	- [ ] 8a
 	- [ ] 8c
-	- [ ] 5a
+	- [x] 5a
 - [x] Teebaumöl in die Ohren
 - [ ] Wohnungstür schloss ölen
 - [x] Decke waschen 
