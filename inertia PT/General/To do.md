@@ -309,7 +309,7 @@
 	- [x] 8b
 	- [x] 10b
 	- [x] 10a
-	- [ ] 8a
+	- [x] 8a
 	- [ ] 8c
 	- [x] 5a
 - [x] Teebaumöl in die Ohren
